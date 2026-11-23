@@ -8,611 +8,27 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 
-  <style>
-    /* ==========================================================================
-       DESIGN TOKENS (STILE #ENRICO.)
-       ========================================================================== */
-    :root {
-      --bg-main: #121212;
-      --bg-panel: #181818;
-      --bg-subtle: #222222;
-      --bg-input: #141414;
-
-      --text-main: #f5f4f0;
-      --text-muted: #ababab;
-      --text-dim: #7a7975;
-
-      --accent-crema: #e8e4d9;
-      --accent-danger: #e05252;
-      --accent-success: #52b788;
-      --border-color: #2a2a2a;
-      --border-light: #3d3d3d;
-
-      --font-display: 'Big Shoulders Display', Impact, sans-serif;
-      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-
-      --transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-
-    body {
-      background-color: var(--bg-main);
-      color: var(--text-main);
-      font-family: var(--font-sans);
-      line-height: 1.6;
-      display: flex;
-      min-height: 100vh;
-    }
-
-    /* ==========================================================================
-       SIDEBAR NAVIGATION
-       ========================================================================== */
-    .dash-sidebar {
-      width: 280px;
-      background-color: var(--bg-panel);
-      border-right: 1px solid var(--border-color);
-      padding: 2rem 1.5rem;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      position: fixed;
-      top: 0;
-      bottom: 0;
-      left: 0;
-      z-index: 100;
-    }
-
-    body.admin-locked .dash-sidebar,
-    body.admin-locked .dash-main {
-      display: none;
-    }
-
-    .admin-login {
-      position: fixed;
-      inset: 0;
-      z-index: 3000;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 1.5rem;
-      background:
-        radial-gradient(circle at top, rgba(232, 228, 217, 0.06), transparent 32rem),
-        var(--bg-main);
-    }
-    .admin-login.hidden { display: none; }
-
-    .admin-login-box {
-      width: min(420px, 100%);
-      padding: 2.5rem;
-      background: var(--bg-panel);
-      border: 1px solid var(--border-light);
-      border-radius: 4px;
-    }
-    .admin-login-box h1 {
-      font-family: var(--font-display);
-      font-size: 2.8rem;
-      line-height: 1;
-      text-transform: uppercase;
-      margin-bottom: 0.6rem;
-    }
-    .admin-login-box p {
-      color: var(--text-muted);
-      margin-bottom: 2rem;
-    }
-    .admin-login-box form {
-      display: flex;
-      flex-direction: column;
-      gap: 1rem;
-    }
-    .admin-remember {
-      display: flex;
-      align-items: center;
-      gap: 0.6rem;
-      color: var(--text-muted);
-      font-size: 0.8rem;
-      letter-spacing: 0;
-      text-transform: none;
-      cursor: pointer;
-    }
-    .admin-remember input {
-      width: 16px;
-      height: 16px;
-      accent-color: var(--accent-crema);
-    }
-    .admin-login-box input {
-      width: 100%;
-      background: var(--bg-input);
-      border: 1px solid var(--border-color);
-      color: var(--text-main);
-      padding: 0.9rem 1rem;
-      border-radius: 3px;
-    }
-    .admin-login-error {
-      min-height: 1.4em;
-      color: var(--accent-danger);
-      font-size: 0.85rem;
-    }
-
-    .brand {
-      font-family: var(--font-display);
-      font-size: 2rem;
-      font-weight: 800;
-      letter-spacing: 1px;
-      color: var(--accent-crema);
-      margin-bottom: 0.3rem;
-      display: block;
-    }
-
-    .brand-sub {
-      font-size: 0.75rem;
-      text-transform: uppercase;
-      letter-spacing: 2px;
-      color: var(--text-dim);
-      margin-bottom: 2.5rem;
-      display: block;
-    }
-
-    .dash-nav {
-      display: flex;
-      flex-direction: column;
-      gap: 0.5rem;
-    }
-
-    .dash-nav button {
-      background: none;
-      border: 1px solid transparent;
-      color: var(--text-muted);
-      font-family: var(--font-display);
-      font-size: 1.2rem;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-      text-align: left;
-      padding: 0.8rem 1rem;
-      border-radius: 4px;
-      cursor: pointer;
-      transition: var(--transition);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-
-    .dash-nav button:hover {
-      background-color: var(--bg-subtle);
-      color: var(--text-main);
-    }
-
-    .dash-nav button.active {
-      background-color: rgba(232, 228, 217, 0.08);
-      border-color: var(--border-light);
-      color: var(--accent-crema);
-    }
-
-    .badge {
-      font-family: var(--font-sans);
-      font-size: 0.75rem;
-      background: var(--bg-subtle);
-      padding: 0.15rem 0.5rem;
-      border-radius: 12px;
-      color: var(--accent-crema);
-    }
-
-    .sidebar-footer {
-      border-top: 1px solid var(--border-color);
-      padding-top: 1.5rem;
-      display: flex;
-      flex-direction: column;
-      gap: 0.8rem;
-    }
-
-    .back-link {
-      font-family: var(--font-display);
-      font-size: 1rem;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-      color: var(--text-muted);
-      text-decoration: none;
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-      padding: 0.5rem;
-      transition: var(--transition);
-    }
-    .back-link:hover { color: var(--accent-crema); }
-
-    /* ==========================================================================
-       MAIN CONTENT AREA
-       ========================================================================== */
-    .dash-main {
-      margin-left: 280px;
-      flex: 1;
-      padding: 3rem 4rem;
-      max-width: 1400px;
-    }
-
-    .dash-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-      margin-bottom: 3rem;
-      padding-bottom: 1.5rem;
-      border-bottom: 1px solid var(--border-color);
-      flex-wrap: wrap;
-      gap: 1.5rem;
-    }
-
-    .dash-header h1 {
-      font-family: var(--font-display);
-      font-size: 3.2rem;
-      text-transform: uppercase;
-      line-height: 1;
-    }
-
-    .dash-header p {
-      color: var(--text-muted);
-      font-size: 0.9rem;
-      margin-top: 0.4rem;
-    }
-
-    .header-actions {
-      display: flex;
-      gap: 1rem;
-      flex-wrap: wrap;
-    }
-
-    /* BUTTONS */
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.6rem;
-      padding: 0.7rem 1.5rem;
-      font-family: var(--font-display);
-      font-size: 1.1rem;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-      border-radius: 3px;
-      cursor: pointer;
-      transition: var(--transition);
-      border: 1px solid transparent;
-      font-weight: 600;
-    }
-
-    .btn--solid {
-      background-color: var(--accent-crema);
-      color: var(--bg-main);
-      border-color: var(--accent-crema);
-    }
-    .btn--solid:hover {
-      background-color: transparent;
-      color: var(--accent-crema);
-    }
-
-    .btn--ghost {
-      background-color: var(--bg-subtle);
-      color: var(--text-main);
-      border-color: var(--border-light);
-    }
-    .btn--ghost:hover {
-      border-color: var(--accent-crema);
-      color: var(--accent-crema);
-    }
-
-    .btn--danger {
-      background-color: rgba(224, 82, 82, 0.1);
-      color: var(--accent-danger);
-      border-color: rgba(224, 82, 82, 0.3);
-      padding: 0.4rem 0.9rem;
-      font-size: 0.95rem;
-    }
-    .btn--danger:hover {
-      background-color: var(--accent-danger);
-      color: #fff;
-    }
-
-    .btn--small {
-      padding: 0.4rem 0.9rem;
-      font-size: 0.95rem;
-    }
-
-    /* TABS / VIEWS */
-    .tab-view { display: none; }
-    .tab-view.active { display: block; animation: fadeIn 0.3s ease; }
-
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(6px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-
-    /* ==========================================================================
-       FORMS & INPUTS
-       ========================================================================== */
-    .panel-box {
-      background-color: var(--bg-panel);
-      border: 1px solid var(--border-color);
-      border-radius: 4px;
-      padding: 2rem;
-      margin-bottom: 2rem;
-    }
-
-    .panel-box h2 {
-      font-family: var(--font-display);
-      font-size: 1.8rem;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      margin-bottom: 1.5rem;
-      color: var(--accent-crema);
-    }
-
-    .form-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 1.5rem;
-    }
-
-    .form-group {
-      display: flex;
-      flex-direction: column;
-      gap: 0.5rem;
-    }
-
-    .form-group.full {
-      grid-column: 1 / -1;
-    }
-
-    label {
-      font-family: var(--font-display);
-      font-size: 0.95rem;
-      text-transform: uppercase;
-      letter-spacing: 1.5px;
-      color: var(--text-dim);
-    }
-
-    input[type="text"],
-    input[type="email"],
-    input[type="password"],
-    select,
-    textarea {
-      background-color: var(--bg-input);
-      border: 1px solid var(--border-color);
-      color: var(--text-main);
-      padding: 0.8rem 1rem;
-      border-radius: 3px;
-      font-family: var(--font-sans);
-      font-size: 0.95rem;
-      transition: var(--transition);
-    }
-
-    input:focus, select:focus, textarea:focus {
-      outline: none;
-      border-color: var(--accent-crema);
-    }
-
-    .checkbox-row {
-      display: flex;
-      align-items: center;
-      gap: 0.8rem;
-      margin-top: 0.5rem;
-      cursor: pointer;
-    }
-    .checkbox-row input {
-      width: 18px;
-      height: 18px;
-      accent-color: var(--accent-crema);
-      cursor: pointer;
-    }
-    .checkbox-row span {
-      font-size: 0.95rem;
-      color: var(--text-main);
-    }
-
-    /* ==========================================================================
-       ARTWORKS TABLE / LIST
-       ========================================================================== */
-    .artworks-list {
-      display: flex;
-      flex-direction: column;
-      gap: 1rem;
-    }
-
-    .artwork-row {
-      display: grid;
-      grid-template-columns: 80px 1.5fr 1fr 140px auto;
-      align-items: center;
-      gap: 1.5rem;
-      background-color: var(--bg-panel);
-      border: 1px solid var(--border-color);
-      padding: 1rem 1.5rem;
-      border-radius: 4px;
-      transition: var(--transition);
-    }
-
-    .artwork-row:hover {
-      border-color: var(--border-light);
-    }
-
-    .art-thumb {
-      width: 80px;
-      height: 60px;
-      background-color: #0e0e0e;
-      border: 1px solid var(--border-color);
-      object-fit: contain;
-      border-radius: 2px;
-      padding: 4px;
-    }
-
-    .art-title {
-      font-family: var(--font-display);
-      font-size: 1.5rem;
-      text-transform: uppercase;
-      line-height: 1.1;
-    }
-
-    .art-sub {
-      font-size: 0.85rem;
-      color: var(--text-muted);
-    }
-
-    .art-cat {
-      font-family: var(--font-display);
-      font-size: 0.95rem;
-      text-transform: uppercase;
-      letter-spacing: 1.5px;
-      color: var(--accent-crema);
-      background: var(--bg-subtle);
-      padding: 0.3rem 0.8rem;
-      border-radius: 3px;
-      display: inline-block;
-    }
-
-    .featured-tag {
-      font-family: var(--font-display);
-      font-size: 0.85rem;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      padding: 0.25rem 0.6rem;
-      border-radius: 3px;
-      border: 1px solid var(--accent-crema);
-      color: var(--accent-crema);
-      text-align: center;
-    }
-    .featured-tag.off {
-      border-color: var(--border-color);
-      color: var(--text-dim);
-    }
-
-    .row-actions {
-      display: flex;
-      gap: 0.5rem;
-    }
-
-    /* ==========================================================================
-       EXPORT CODE / INSTRUCTIONS
-       ========================================================================== */
-    .code-output {
-      width: 100%;
-      height: 260px;
-      background-color: #0b0b0b;
-      border: 1px solid var(--border-light);
-      color: #a3be8c;
-      font-family: monospace;
-      font-size: 0.85rem;
-      padding: 1rem;
-      border-radius: 4px;
-      resize: vertical;
-    }
-
-    .info-banner {
-      background-color: rgba(232, 228, 217, 0.06);
-      border-left: 3px solid var(--accent-crema);
-      padding: 1.2rem 1.5rem;
-      margin-bottom: 2rem;
-      border-radius: 0 4px 4px 0;
-      font-size: 0.92rem;
-      color: var(--text-muted);
-    }
-    .info-banner strong { color: var(--text-main); }
-
-    /* STATUS INDICATOR */
-    .status-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      font-size: 0.8rem;
-      color: var(--text-muted);
-      background: var(--bg-subtle);
-      padding: 0.35rem 0.8rem;
-      border-radius: 20px;
-      border: 1px solid var(--border-color);
-      margin-bottom: 1rem;
-    }
-    .status-dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background-color: var(--accent-success);
-    }
-
-    /* TOAST */
-    .toast {
-      position: fixed;
-      bottom: 2rem;
-      right: 2rem;
-      background-color: var(--accent-crema);
-      color: var(--bg-main);
-      padding: 1rem 1.6rem;
-      border-radius: 3px;
-      font-family: var(--font-display);
-      font-size: 1.05rem;
-      font-weight: 700;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
-      transform: translateY(120px);
-      opacity: 0;
-      transition: var(--transition);
-      z-index: 3000;
-    }
-    .toast.show { transform: translateY(0); opacity: 1; }
-
-    /* MODAL */
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(0, 0, 0, 0.8);
-      backdrop-filter: blur(8px);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 2rem;
-      z-index: 2000;
-    }
-    .modal-backdrop.active { display: flex; }
-    .modal-box {
-      background: var(--bg-panel);
-      border: 1px solid var(--border-light);
-      border-radius: 4px;
-      width: 100%;
-      max-width: 700px;
-      padding: 2.5rem;
-      max-height: 90vh;
-      overflow-y: auto;
-    }
-
-    @media (max-width: 960px) {
-      body { flex-direction: column; }
-      .dash-sidebar {
-        position: static;
-        width: 100%;
-        border-right: none;
-        border-bottom: 1px solid var(--border-color);
-      }
-      .dash-main { margin-left: 0; padding: 2rem 1.5rem; }
-      .artwork-row {
-        grid-template-columns: 60px 1fr;
-        gap: 1rem;
-      }
-      .form-grid { grid-template-columns: 1fr; }
-    }
-  </style>
+    <link rel="stylesheet" href="assets/css/admin.css">
 </head>
-<body class="admin-locked">
+<body>
 
   <div class="admin-login" id="adminLogin">
     <div class="admin-login-box">
       <h1>Area Admin</h1>
-      <p>Inserisci le credenziali per accedere al pannello.</p>
-      <form id="adminLoginForm">
-        <label for="adminUsername">Nome utente</label>
-        <input type="text" id="adminUsername" autocomplete="username" required>
-        <label for="adminPassword">Password</label>
-        <input type="password" id="adminPassword" autocomplete="current-password" required>
-        <label class="admin-remember" for="rememberAdmin">
-          <input type="checkbox" id="rememberAdmin" checked>
-          Ricordami su questo dispositivo
-        </label>
-        <div class="admin-login-error" id="adminLoginError" role="alert"></div>
-        <button type="submit" class="btn btn--solid">Accedi</button>
+      <p>Accedi con l’account GitHub autorizzato a gestire questo sito.</p>
+      <a class="github-login-button" href="/api/auth/github">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.65 7.65 0 0 1 8 2.69c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+        Entra con GitHub
+      </a>
+      <div class="github-login-divider"><span>oppure</span></div>
+      <form id="adminFallbackForm" class="admin-fallback-form">
+        <label for="fallbackUsername">Nome utente amministratore</label>
+        <input type="text" id="fallbackUsername" autocomplete="username" value="admin" required>
+        <label for="fallbackPassword">Password amministratore</label>
+        <input type="password" id="fallbackPassword" autocomplete="current-password" value="admin" required>
+        <button type="submit" class="btn btn--ghost">Accedi come Admin</button>
       </form>
+      <p class="github-login-note" id="adminLoginError" role="alert"></p>
     </div>
   </div>
 
@@ -676,7 +92,7 @@
           <p>Modifica il titolo, il motto principale, l'email di contatto e la biografia in About.</p>
         </div>
         <div class="header-actions">
-          <button type="button" class="btn btn--solid" id="saveSettingsBtn">Salva Modifiche</button>
+          <button type="button" class="btn btn--solid" id="saveSettingsBtn">Pubblica Ora</button>
         </div>
       </div>
 
@@ -740,27 +156,35 @@
       </div>
 
       <div class="info-banner">
-        <strong>Pubblicazione sul sito:</strong> collega GitHub una volta per sessione. Ogni salvataggio aggiorna i contenuti del sito e avvia il deploy.
+        <strong>Pubblicazione OAuth:</strong> accedi con GitHub e pubblica direttamente nel repository.
       </div>
 
       <div class="panel-box">
-        <h2>Collega GitHub per pubblicare</h2>
+        <h2>Pubblicazione GitHub</h2>
         <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1rem;">
-          Inserisci un token GitHub con permesso <strong>Contents: Read and write</strong> su questo repository. Il token resta solo in questa sessione del browser.
+          L’accesso è autorizzato tramite OAuth. Il repository collegato è <strong>MrAlezz/enrico-website</strong>.
         </p>
-        <div class="form-grid">
-          <div class="form-group full">
-            <label for="githubToken">Token GitHub</label>
-            <input type="password" id="githubToken" autocomplete="off" placeholder="github_pat_...">
-          </div>
-          <div class="form-group full">
-            <button type="button" class="btn btn--solid" id="connectGithubBtn">Verifica e collega GitHub</button>
-            <p id="githubTokenStatus" role="status" style="color: var(--text-muted); font-size: 0.85rem;"></p>
-          </div>
-          <div class="form-group full">
-            <button type="button" class="btn btn--solid" id="publishPendingBtn">Pubblica modifiche sul sito</button>
-          </div>
+        <div class="github-setup-links">
+          <a class="github-setup-link" href="https://github.com/MrAlezz/enrico-website" target="_blank" rel="noopener noreferrer">
+            <span>Repository collegato</span>
+            <strong>Apri il repository &#8599;</strong>
+          </a>
+          <a class="github-setup-link" href="/api/auth/github/logout">
+            <span>Sessione GitHub</span>
+            <strong>Esci &#8599;</strong>
+          </a>
         </div>
+        <div class="form-group full">
+          <button type="button" class="btn btn--solid" id="publishPendingBtn">Pubblica ora</button>
+        </div>
+      </div>
+
+      <div class="panel-box" id="analyticsPanel">
+        <h2>Analytics del dispositivo</h2>
+        <p style="color: var(--text-muted); font-size: 0.9rem;">
+          Statistiche locali privacy-friendly su pagine visitate e opere aperte.
+        </p>
+        <div class="analytics-grid" id="analyticsStats"></div>
       </div>
 
       <div class="panel-box">
@@ -810,6 +234,26 @@
             <label for="artDesc">Descrizione Opera *</label>
             <textarea id="artDesc" rows="4" required placeholder="Inserisci la descrizione critica o poetica dell'opera..."></textarea>
           </div>
+          <div class="form-group">
+            <label for="artAvailability">Disponibilità</label>
+            <select id="artAvailability">
+              <option value="available">Disponibile</option>
+              <option value="reserved">Riservata</option>
+              <option value="sold">Venduta</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="artPrice">Prezzo opzionale</label>
+            <input type="number" id="artPrice" min="0" step="1" placeholder="Es. 2500">
+          </div>
+          <div class="form-group full">
+            <label for="artCurrency">Valuta</label>
+            <select id="artCurrency">
+              <option value="EUR">EUR</option>
+              <option value="USD">USD</option>
+              <option value="GBP">GBP</option>
+            </select>
+          </div>
 
           <div class="form-group full">
             <label class="checkbox-row">
@@ -833,46 +277,58 @@
   <script type="module">
     document.addEventListener('DOMContentLoaded', async () => {
       const login = document.getElementById('adminLogin');
-      const loginForm = document.getElementById('adminLoginForm');
       const loginError = document.getElementById('adminLoginError');
-      const ADMIN_USERNAME = 'admin';
-      const ADMIN_PASSWORD = 'admin';
-
-      function unlockAdmin(remember = false) {
-        if (remember) {
-          localStorage.setItem('enricoAdminAuthenticated', 'true');
-          sessionStorage.removeItem('enricoAdminAuthenticated');
-        } else {
-          sessionStorage.setItem('enricoAdminAuthenticated', 'true');
-          localStorage.removeItem('enricoAdminAuthenticated');
+      async function checkGithubSession() {
+        try {
+          const response = await fetch('/api/auth/github/status', { credentials: 'same-origin' });
+          if (!response.ok) throw new Error('Sessione GitHub non autenticata.');
+          login.classList.add('hidden');
+        } catch (error) {
+          if (sessionStorage.getItem('enricoFallbackAdminAuthenticated') === 'true') {
+            login.classList.add('hidden');
+          } else {
+            login.classList.remove('hidden');
+            loginError.textContent = 'Accedi con GitHub o con l’account amministratore.';
+          }
         }
-        document.body.classList.remove('admin-locked');
-        login.classList.add('hidden');
       }
+      await checkGithubSession();
 
-      if (localStorage.getItem('enricoAdminAuthenticated') === 'true') {
-        unlockAdmin(true);
-      } else if (sessionStorage.getItem('enricoAdminAuthenticated') === 'true') {
-        unlockAdmin(document.getElementById('rememberAdmin').checked);
-      }
-
-      loginForm.addEventListener('submit', (event) => {
+      document.getElementById('adminFallbackForm').addEventListener('submit', async event => {
         event.preventDefault();
-        const username = document.getElementById('adminUsername').value.trim();
-        const password = document.getElementById('adminPassword').value;
-        if (username === ADMIN_USERNAME && password === ADMIN_PASSWORD) {
-          loginError.textContent = '';
-          unlockAdmin(document.getElementById('rememberAdmin').checked);
-          loginForm.reset();
-        } else {
-          loginError.textContent = 'Nome utente o password non validi.';
-          document.getElementById('adminPassword').select();
+        const username = document.getElementById('fallbackUsername').value;
+        const password = document.getElementById('fallbackPassword').value;
+        loginError.textContent = '';
+        try {
+          const response = await fetch('/api/auth/admin', {
+            method: 'POST',
+            credentials: 'same-origin',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ username, password })
+          });
+          const contentType = response.headers.get('content-type') || '';
+          if (contentType.includes('text/html') || response.url.endsWith('/admin.html')) {
+            if (username === 'admin' && password === 'admin') {
+              sessionStorage.setItem('enricoFallbackAdminAuthenticated', 'true');
+              login.classList.add('hidden');
+              document.getElementById('adminFallbackForm').reset();
+              loginError.textContent = '';
+              return;
+            }
+            throw new Error('Nome utente o password non validi.');
+          }
+          if (!response.ok) {
+            const result = await response.json().catch(() => ({}));
+            throw new Error(result.message || 'Credenziali non valide.');
+          }
+          sessionStorage.setItem('enricoFallbackAdminAuthenticated', 'true');
+          login.classList.add('hidden');
+          document.getElementById('adminFallbackForm').reset();
+        } catch (error) {
+          loginError.textContent = error.message;
+          document.getElementById('fallbackPassword').select();
         }
       });
-
-      if (document.body.classList.contains('admin-locked')) {
-        document.getElementById('adminUsername').focus();
-      }
 
       // ========================================================================
       // DATI INIZIALI DI DEFAULT
@@ -974,8 +430,10 @@
 
       let state = JSON.parse(JSON.stringify(DEFAULT_STATE));
       let publishedContent = null;
-      let githubToken = sessionStorage.getItem('enricoAdminGithubToken') || '';
-      const GITHUB_CONTENTS_URL = 'https://api.github.com/repos/MrAlezz/enrico-website/contents/public/data/content.json';
+      let publishInProgress = false;
+      let publishQueued = false;
+      let githubUnavailable = false;
+      let settingsPublishTimer = null;
 
       // ========================================================================
       // TOAST NOTIFICHE
@@ -998,18 +456,17 @@
       }
 
       async function githubRequest(method = 'GET', body) {
-        const url = method === 'GET' ? `${GITHUB_CONTENTS_URL}?ref=main` : GITHUB_CONTENTS_URL;
-        const response = await fetch(url, {
+        const response = await fetch('/api/github/content', {
           method,
-          headers: {
-            'Accept': 'application/vnd.github+json',
-            'Authorization': `Bearer ${githubToken}`,
-            'X-GitHub-Api-Version': '2022-11-28',
-            'Content-Type': 'application/json'
-          },
+          credentials: 'same-origin',
+          headers: { 'Content-Type': 'application/json' },
           ...(body ? { body: JSON.stringify(body) } : {})
         });
-        const result = await response.json().catch(() => ({}));
+        const contentType = response.headers.get('content-type') || '';
+        if (contentType.includes('text/html')) {
+          throw new Error('API GitHub non disponibile in questa anteprima locale.');
+        }
+        const result = await response.json().catch(() => ({ message: 'Risposta GitHub non valida.' }));
         if (!response.ok) {
           throw new Error(result.message || `GitHub API: ${response.status}`);
         }
@@ -1041,6 +498,9 @@
           subtitle: work.details || '',
           image: work.image || '',
           description: work.description || '',
+          availability: work.availability || 'available',
+          price: work.price ?? null,
+          currency: work.currency || 'EUR',
           featured: featuredIds.has(work.id)
         }));
       }
@@ -1070,6 +530,9 @@
               details: art.subtitle,
               image: art.image,
               description: art.description,
+              availability: art.availability,
+              price: art.price,
+              currency: art.currency,
               visible: previous?.visible !== false
             };
           }),
@@ -1081,23 +544,20 @@
         try {
           const response = await fetch(`/data/content.json?v=${Date.now()}`, { cache: 'no-store' });
           if (!response.ok) throw new Error(`Caricamento contenuti: HTTP ${response.status}`);
-          loadPublishedContent(await response.json());
-          if (githubToken) {
-            try {
-              await githubRequest();
-              setSyncStatus('#52b788', 'Sito caricato · GitHub collegato');
-              document.getElementById('githubTokenStatus').textContent = 'GitHub collegato per questa sessione.';
-            } catch (error) {
-              setSyncStatus('#e0a952', 'Sito caricato · verifica token GitHub');
-              document.getElementById('githubTokenStatus').textContent = `Token non valido o senza permessi: ${error.message}`;
-            }
-          } else {
-            setSyncStatus('#e0a952', 'Sito caricato · GitHub da collegare');
-          }
+          const localContent = localStorage.getItem('enricoCmsLocalPreviewContent');
+          loadPublishedContent(localContent ? JSON.parse(localContent) : await response.json());
         } catch (err) {
           console.error('Errore caricamento contenuti:', err);
           setSyncStatus('#e05252', 'Errore caricamento contenuti');
           showToast(`Impossibile caricare i contenuti del sito: ${err.message}`);
+          return;
+        }
+        try {
+          await githubRequest();
+          setSyncStatus('#52b788', 'Sito caricato · GitHub collegato');
+        } catch (err) {
+          githubUnavailable = true;
+          setSyncStatus('#e0a952', 'Anteprima locale · pubblicazione GitHub non disponibile');
         }
       }
 
@@ -1108,58 +568,39 @@
           showToast('Salvataggio annullato: i contenuti del sito non sono disponibili.');
           return;
         }
-        if (!githubToken) {
-          setSyncStatus('#e0a952', 'GitHub da collegare per pubblicare');
-          showToast('Collega GitHub nella scheda Esporta & Backup per pubblicare le modifiche.');
+        if (publishInProgress) {
+          publishQueued = true;
           return;
         }
+        publishInProgress = true;
+        setSyncStatus('#e0a952', githubUnavailable ? 'Salvataggio anteprima locale...' : 'Pubblicazione in corso...');
         try {
-          const currentFile = await githubRequest();
           const content = createPublishedContent();
-          const encodedContent = btoa(unescape(encodeURIComponent(JSON.stringify(content, null, 2))));
+          if (githubUnavailable) {
+            localStorage.setItem('enricoCmsLocalPreviewContent', JSON.stringify(content));
+            publishedContent = content;
+            setSyncStatus('#e0a952', 'Salvato solo in questa anteprima');
+            showToast(`${successMessage || 'Contenuti salvati'} in locale. Non sono stati pubblicati su GitHub.`);
+            return;
+          }
           await githubRequest('PUT', {
             message: 'CMS: aggiorna contenuti del sito',
-            content: encodedContent,
-            sha: currentFile.sha,
-            branch: 'main'
+            content: JSON.stringify(content, null, 2)
           });
           publishedContent = content;
-          setSyncStatus('#52b788', 'Salvato su GitHub · deploy in avvio');
-          showToast(`${successMessage || 'Contenuti pubblicati'} — il sito si aggiornerà al termine del deploy.`);
+          setSyncStatus('#52b788', 'Pubblicato istantaneamente');
+          showToast(`${successMessage || 'Contenuti pubblicati'} — pubblicazione completata.`);
         } catch (error) {
           setSyncStatus('#e05252', 'Errore di pubblicazione');
           showToast(`Salvataggio non riuscito: ${error.message}`);
+        } finally {
+          publishInProgress = false;
+          if (publishQueued) {
+            publishQueued = false;
+            persistState(successMessage);
+          }
         }
       }
-
-      document.getElementById('connectGithubBtn').addEventListener('click', async event => {
-        const button = event.currentTarget;
-        const tokenInput = document.getElementById('githubToken');
-        const tokenStatus = document.getElementById('githubTokenStatus');
-        const token = tokenInput.value.trim();
-        if (!token) {
-          tokenStatus.textContent = 'Inserisci un token GitHub.';
-          return;
-        }
-        const previousToken = githubToken;
-        githubToken = token;
-        button.disabled = true;
-        button.textContent = 'Verifica...';
-        tokenStatus.textContent = '';
-        try {
-          await githubRequest();
-          sessionStorage.setItem('enricoAdminGithubToken', githubToken);
-          tokenInput.value = '';
-          tokenStatus.textContent = 'GitHub collegato per questa sessione.';
-          setSyncStatus('#52b788', 'Sito caricato · GitHub collegato');
-        } catch (error) {
-          githubToken = previousToken;
-          tokenStatus.textContent = `Connessione GitHub non riuscita: ${error.message}`;
-        } finally {
-          button.disabled = false;
-          button.textContent = 'Verifica e collega GitHub';
-        }
-      });
 
       document.getElementById('publishPendingBtn').addEventListener('click', async () => {
         collectSettingsForm();
@@ -1212,6 +653,9 @@
               <span class="featured-tag ${art.featured ? '' : 'off'}">
                 ${art.featured ? '★ In Homepage' : 'Solo Collezione'}
               </span>
+              <span class="availability-tag availability-tag--${art.availability || 'available'}">
+                ${({ available: 'Disponibile', reserved: 'Riservata', sold: 'Venduta' })[art.availability || 'available']}
+              </span>
             </div>
             <div class="row-actions">
               <button type="button" class="btn btn--ghost btn--small edit-btn" data-id="${art.id}">Modifica</button>
@@ -1247,11 +691,16 @@
           document.getElementById('artSubtitle').value = art.subtitle;
           document.getElementById('artImage').value = art.image;
           document.getElementById('artDesc').value = art.description;
+          document.getElementById('artAvailability').value = art.availability || 'available';
+          document.getElementById('artPrice').value = art.price ?? '';
+          document.getElementById('artCurrency').value = art.currency || 'EUR';
           document.getElementById('artFeatured').checked = art.featured;
         } else {
           modalTitle.textContent = 'Nuova Opera';
           artworkForm.reset();
           document.getElementById('artId').value = '';
+          document.getElementById('artAvailability').value = 'available';
+          document.getElementById('artCurrency').value = 'EUR';
           document.getElementById('artFeatured').checked = false;
         }
         modal.classList.add('active');
@@ -1275,6 +724,9 @@
           subtitle: document.getElementById('artSubtitle').value.trim(),
           image: document.getElementById('artImage').value.trim(),
           description: document.getElementById('artDesc').value.trim(),
+          availability: document.getElementById('artAvailability').value,
+          price: document.getElementById('artPrice').value ? Number(document.getElementById('artPrice').value) : null,
+          currency: document.getElementById('artCurrency').value,
           featured: document.getElementById('artFeatured').checked
         };
 
@@ -1318,10 +770,22 @@
         state.settings.bio = document.getElementById('cfgBio').value.trim();
       }
 
-      document.getElementById('saveSettingsBtn').addEventListener('click', async () => {
+      function scheduleSettingsPublish() {
         collectSettingsForm();
-        await persistState('Testi salvati');
+        clearTimeout(settingsPublishTimer);
+        settingsPublishTimer = setTimeout(async () => {
+          await persistState('Modifiche pubblicate istantaneamente');
+        }, 900);
+      }
+
+      document.getElementById('saveSettingsBtn').addEventListener('click', async () => {
+        clearTimeout(settingsPublishTimer);
+        collectSettingsForm();
+        await persistState('Testi pubblicati istantaneamente');
       });
+
+      ['cfgBrand', 'cfgEyebrow', 'cfgMotto', 'cfgEmail', 'cfgStudio', 'cfgContactText', 'cfgBio']
+        .forEach(id => document.getElementById(id).addEventListener('input', scheduleSettingsPublish));
 
       // ========================================================================
       // GENERATORE CODICE HTML & DOWNLOAD BACKUP
@@ -1413,11 +877,26 @@
       });
 
       // Avvio interfaccia e sincronizzazione
+      function renderAnalytics() {
+        const stats = document.getElementById('analyticsStats');
+        if (!stats || !window.EnricoAnalytics) return;
+        const data = window.EnricoAnalytics.getStats();
+        const pageViews = Object.values(data.pageViews || {}).reduce((sum, value) => sum + value, 0);
+        const workViews = Object.values(data.workViews || {}).reduce((sum, value) => sum + value, 0);
+        const topPage = Object.entries(data.pageViews || {}).sort((a, b) => b[1] - a[1])[0];
+        stats.innerHTML = `
+          <div class="analytics-stat"><strong>${pageViews}</strong><span>Visualizzazioni pagine</span></div>
+          <div class="analytics-stat"><strong>${workViews}</strong><span>Visualizzazioni opere</span></div>
+          <div class="analytics-stat"><strong>${topPage ? topPage[0] : '—'}</strong><span>Pagina più visitata</span></div>
+        `;
+      }
+      setTimeout(renderAnalytics, 100);
       await initRealtimeSync();
       renderArtworks();
       loadSettingsForm();
       updateCodePreview();
     });
   </script>
+  <script src="assets/js/analytics.js" defer></script>
 </body>
 </html>

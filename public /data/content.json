@@ -14,43 +14,56 @@
   "works": [
     {
       "id": "work-visus",
-      "title": "Visus",
+      "title": "VISUS",
       "category": "olio",
       "technique": "Olio",
-      "details": "Olio su tela — 120 x 140 cm",
+      "details": "Olio su Tela — 56 x 30 cm",
       "description": "Indagine pittorica sulle profondità dello sguardo e sulla percezione formale.",
-      "image": "Images/test.jpg",
-      "visible": true
+      "image": "Images/VISUS.PNG",
+      "visible": true,
+      "availability": "available",
+      "price": null,
+      "currency": "EUR"
     },
     {
       "id": "work-structure-deck",
-      "title": "Structure deck",
+      "title": "STRUCTURE DECK",
       "category": "olio",
       "technique": "Olio",
-      "details": "Olio su tavola — 100 x 100 cm",
+      "details": "Olio su Altro substrato — 30 x 20 cm",
       "description": "Geometrie rigorose e strati sovrapposti di colore materico.",
-      "image": "Images/test.jpg",
-      "visible": true
+      "image": "Images/STRUCTURE DECK.PNG",
+      "visible": true,
+      "availability": "available",
+      "price": 1620,
+      "priceUrl": "https://www.artmajeur.com/it/wcearte/artworks/15356440/structure-deck",
+      "currency": "EUR"
     },
     {
       "id": "work-thierry-de-martel",
-      "title": "Thierry de Martel",
+      "title": "THIERRY DE MARTEL",
       "category": "olio",
       "technique": "Olio",
-      "details": "Olio su tela — 130 x 150 cm",
+      "details": "Olio su Metallo — 30 x 20 cm",
       "description": "Studio di volumi e contrasti luminosi in equilibrio sospeso.",
-      "image": "Images/test.jpg",
-      "visible": true
+      "image": "Images/THIERRY DE MARTEL.PNG",
+      "visible": true,
+      "availability": "available",
+      "price": null,
+      "currency": "EUR"
     },
     {
       "id": "work-super",
-      "title": "Super",
+      "title": "SUPER",
       "category": "olio",
       "technique": "Olio",
-      "details": "Olio su tavola — 110 x 110 cm",
+      "details": "Olio su Cartone — 105 x 72 cm",
       "description": "Campiture monocrome e tensione percettiva ai confini della forma.",
-      "image": "Images/test.jpg",
-      "visible": true
+      "image": "Images/SUPER.PNG",
+      "visible": true,
+      "availability": "available",
+      "price": null,
+      "currency": "EUR"
     },
     {
       "id": "work-altum",
@@ -60,7 +73,10 @@
       "details": "Olio su tela — 140 x 180 cm",
       "description": "Heavy beat ritmico di pennellate dense e profonde.",
       "image": "Images/test.jpg",
-      "visible": true
+      "visible": true,
+      "availability": "available",
+      "price": null,
+      "currency": "EUR"
     },
     {
       "id": "work-heavy-beat",
@@ -70,47 +86,75 @@
       "details": "Olio su tela — 120 x 160 cm",
       "description": "Variazione cromatica su frequenze visive strutturate.",
       "image": "Images/test.jpg",
-      "visible": true
+      "visible": true,
+      "availability": "available",
+      "price": null,
+      "currency": "EUR"
+    },
+    {
+      "id": "work-altum-heavy-beat",
+      "title": "ALTUM-HEAVY BEAT",
+      "category": "olio",
+      "technique": "Olio",
+      "details": "Olio su Cartone — 110 x 75 cm",
+      "description": "",
+      "image": "Images/ALTUM-HEAVY BEAT.PNG",
+      "visible": true,
+      "availability": "available",
+      "price": null,
+      "currency": "EUR"
     },
     {
       "id": "work-intra-fluctus",
-      "title": "Intra fluctus",
+      "title": "INTRA FLUCTUS-MIND ABYSS",
       "category": "olio",
       "technique": "Olio",
-      "details": "Olio su tavola — 100 x 120 cm",
+      "details": "Olio su Cartone — 110 x 72 cm",
       "description": "Mind abyss e flussi interni in quiete apparente.",
-      "image": "Images/test.jpg",
-      "visible": true
+      "image": "Images/INTRA FLUCTUS-MIND ABYSS.PNG",
+      "visible": true,
+      "availability": "available",
+      "price": null,
+      "currency": "EUR"
     },
     {
       "id": "work-festina-lente",
-      "title": "Festina lente",
+      "title": "FESTINA LENTE- DEEP SEROTONALITY",
       "category": "olio",
       "technique": "Olio",
-      "details": "Olio su tela — 150 x 150 cm",
+      "details": "Olio su Cartone — 100 x 70 cm",
       "description": "Deep serotonality e armonie formali di grande intensità.",
-      "image": "Images/test.jpg",
-      "visible": true
+      "image": "Images/FESTINA LENTE- DEEP SEROTONALITY.PNG",
+      "visible": true,
+      "availability": "available",
+      "price": null,
+      "currency": "EUR"
     },
     {
       "id": "work-urbe",
-      "title": "Urbe",
+      "title": "URBE-SOLID WORKOUT",
       "category": "grafite",
       "technique": "Grafite",
-      "details": "Grafite su carta — 90 x 120 cm",
+      "details": "Grafite su Cartone — 100 x 74 cm",
       "description": "Solid workout di segni sovrapposti e texture architettoniche.",
-      "image": "Images/test.jpg",
-      "visible": true
+      "image": "Images/URBE-SOLID WORKOUT.PNG",
+      "visible": true,
+      "availability": "available",
+      "price": null,
+      "currency": "EUR"
     },
     {
       "id": "work-mediolanum",
-      "title": "Mediolanum",
+      "title": "MEDIOLANUM-MILANO-HIDE AND SEEK",
       "category": "grafite",
       "technique": "Grafite",
-      "details": "Grafite su carta — 100 x 100 cm",
+      "details": "Grafite su Legno — 120 x 70 cm",
       "description": "Milano hide and seek attraverso tracciati millimetrici.",
-      "image": "Images/test.jpg",
-      "visible": true
+      "image": "Images/MEDIOLANUM-MILANO-HIDE AND SEEK.PNG",
+      "visible": true,
+      "availability": "available",
+      "price": null,
+      "currency": "EUR"
     },
     {
       "id": "work-judex",
@@ -119,58 +163,77 @@
       "technique": "Grafite",
       "details": "Grafite su tavola preparata — 80 x 110 cm",
       "description": "Rigore grafico e chiaroscuri di assoluta precisione.",
-      "image": "Images/test.jpg",
-      "visible": true
+      "image": "Images/JUDEX (EVERYTHING WITH NORMAL APPEARANCES).PNG",
+      "visible": true,
+      "availability": "available",
+      "price": null,
+      "currency": "EUR"
     },
     {
       "id": "work-second-floor",
-      "title": "Second floor",
+      "title": "SECOND FLOOR",
       "category": "grafite",
       "technique": "Grafite",
-      "details": "Grafite e carboncino su carta — 100 x 140 cm",
+      "details": "Grafite su Carta — 30 x 21 cm",
       "description": "Prospettive mentali e stratificazioni tonali.",
-      "image": "Images/test.jpg",
-      "visible": true
+      "image": "Images/SECOND FLOOR.PNG",
+      "visible": true,
+      "availability": "available",
+      "price": null,
+      "currency": "EUR"
     },
     {
       "id": "work-heart-sequence",
-      "title": "Heart Sequence",
+      "title": "HEART SEQUENCE",
       "category": "aerografo",
       "technique": "Aerografo",
-      "details": "Aerografo su alluminio — 100 x 130 cm",
+      "details": "Aerografo su Legno — 220 x 120 cm",
       "description": "Sfumature impalpabili e transizioni cromatiche continue.",
-      "image": "Images/test.jpg",
-      "visible": true
+      "image": "Images/HEART SEQUENCE.PNG",
+      "visible": true,
+      "availability": "available",
+      "price": null,
+      "currency": "EUR"
     },
     {
       "id": "work-greek-statue-sunrise",
-      "title": "Greek statue at sunrise",
+      "title": "GREEK STATUE AT SUNRISE-STATUAM LUX-FREEDOM OF FEAR",
       "category": "aerografo",
       "technique": "Aerografo",
-      "details": "Aerografo e acrilico su tela — 120 x 150 cm",
+      "details": "Aerografo su Altro substrato — 220 x 140 cm",
       "description": "Luce radente e volumi classici reinterpretati in chiave contemporanea.",
-      "image": "Images/test.jpg",
-      "visible": true
+      "image": "Images/GREEK STATUE AT SUNRISE-STATUAM LUX-FREEDOM OF FEAR.PNG",
+      "visible": true,
+      "availability": "available",
+      "price": null,
+      "currency": "EUR"
     },
     {
       "id": "work-thats-got-your-back",
-      "title": "That’s got your back",
+      "title": "THAT’S GOT YOUR BACK",
       "category": "pigmenti",
       "technique": "Pigmenti",
-      "details": "Pigmenti naturali su tela — 130 x 130 cm",
+      "details": "Pigmenti su Cartone — 70 x 50 cm",
       "description": "Consistenze terrose e vibrazioni cromatiche pure.",
-      "image": "Images/test.jpg",
-      "visible": true
+      "image": "Images/THAT’S GOT YOUR BACK.PNG",
+      "visible": true,
+      "availability": "available",
+      "price": 1652,
+      "priceUrl": "https://www.artmajeur.com/it/wcearte/artworks/14606414/that-s-got-your-back",
+      "currency": "EUR"
     },
     {
       "id": "work-cognito",
-      "title": "Cognito",
+      "title": "COGNITO-DETOX 5 MINUTES",
       "category": "pigmenti",
       "technique": "Pigmenti",
-      "details": "Pigmenti minerali su tavola — 100 x 140 cm",
+      "details": "Pigmenti su Cartone — 110 x 74 cm",
       "description": "Detox 5 minutes di quiete visiva e sintesi materica.",
-      "image": "Images/test.jpg",
-      "visible": true
+      "image": "Images/COGNITO-DETOX 5 MINUTES.PNG",
+      "visible": true,
+      "availability": "available",
+      "price": null,
+      "currency": "EUR"
     },
     {
       "id": "work-arche-2023",
@@ -180,7 +243,10 @@
       "details": "Olio su tela — 120 x 140 cm",
       "description": "Indagine pittorica sulle origini e sulla percezione formale.",
       "image": "Images/Arche 2023.webp",
-      "visible": true
+      "visible": true,
+      "availability": "available",
+      "price": null,
+      "currency": "EUR"
     },
     {
       "id": "work-il-ricordo-degli-eterni",
@@ -190,7 +256,10 @@
       "details": "Olio su tavola — 100 x 100 cm",
       "description": "Geometrie rigorose e strati sovrapposti di colore materico.",
       "image": "Images/Il ricordo degli eterni.webp",
-      "visible": true
+      "visible": true,
+      "availability": "available",
+      "price": null,
+      "currency": "EUR"
     },
     {
       "id": "work-la-nascita-del-mito",
@@ -200,7 +269,10 @@
       "details": "Grafite su carta — 90 x 120 cm",
       "description": "Solid workout di segni sovrapposti e texture architettoniche.",
       "image": "Images/La nascita del mito.webp",
-      "visible": true
+      "visible": true,
+      "availability": "available",
+      "price": null,
+      "currency": "EUR"
     },
     {
       "id": "work-lo-squartamento-del-mito",
@@ -210,7 +282,10 @@
       "details": "Aerografo su alluminio — 100 x 130 cm",
       "description": "Sfumature impalpabili e transizioni cromatiche continue.",
       "image": "Images/Lo squartamento del Mito.webp",
-      "visible": true
+      "visible": true,
+      "availability": "available",
+      "price": null,
+      "currency": "EUR"
     }
   ],
   "featuredWorkIds": [
