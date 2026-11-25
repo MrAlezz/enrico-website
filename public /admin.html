@@ -234,27 +234,6 @@
             <label for="artDesc">Descrizione Opera *</label>
             <textarea id="artDesc" rows="4" required placeholder="Inserisci la descrizione critica o poetica dell'opera..."></textarea>
           </div>
-          <div class="form-group">
-            <label for="artAvailability">Disponibilità</label>
-            <select id="artAvailability">
-              <option value="available">Disponibile</option>
-              <option value="reserved">Riservata</option>
-              <option value="sold">Venduta</option>
-            </select>
-          </div>
-          <div class="form-group">
-            <label for="artPrice">Prezzo opzionale</label>
-            <input type="number" id="artPrice" min="0" step="1" placeholder="Es. 2500">
-          </div>
-          <div class="form-group full">
-            <label for="artCurrency">Valuta</label>
-            <select id="artCurrency">
-              <option value="EUR">EUR</option>
-              <option value="USD">USD</option>
-              <option value="GBP">GBP</option>
-            </select>
-          </div>
-
           <div class="form-group full">
             <label class="checkbox-row">
               <input type="checkbox" id="artFeatured">
@@ -498,9 +477,6 @@
           subtitle: work.details || '',
           image: work.image || '',
           description: work.description || '',
-          availability: work.availability || 'available',
-          price: work.price ?? null,
-          currency: work.currency || 'EUR',
           featured: featuredIds.has(work.id)
         }));
       }
@@ -530,9 +506,6 @@
               details: art.subtitle,
               image: art.image,
               description: art.description,
-              availability: art.availability,
-              price: art.price,
-              currency: art.currency,
               visible: previous?.visible !== false
             };
           }),
@@ -653,9 +626,6 @@
               <span class="featured-tag ${art.featured ? '' : 'off'}">
                 ${art.featured ? '★ In Homepage' : 'Solo Collezione'}
               </span>
-              <span class="availability-tag availability-tag--${art.availability || 'available'}">
-                ${({ available: 'Disponibile', reserved: 'Riservata', sold: 'Venduta' })[art.availability || 'available']}
-              </span>
             </div>
             <div class="row-actions">
               <button type="button" class="btn btn--ghost btn--small edit-btn" data-id="${art.id}">Modifica</button>
@@ -691,16 +661,11 @@
           document.getElementById('artSubtitle').value = art.subtitle;
           document.getElementById('artImage').value = art.image;
           document.getElementById('artDesc').value = art.description;
-          document.getElementById('artAvailability').value = art.availability || 'available';
-          document.getElementById('artPrice').value = art.price ?? '';
-          document.getElementById('artCurrency').value = art.currency || 'EUR';
           document.getElementById('artFeatured').checked = art.featured;
         } else {
           modalTitle.textContent = 'Nuova Opera';
           artworkForm.reset();
           document.getElementById('artId').value = '';
-          document.getElementById('artAvailability').value = 'available';
-          document.getElementById('artCurrency').value = 'EUR';
           document.getElementById('artFeatured').checked = false;
         }
         modal.classList.add('active');
@@ -724,9 +689,6 @@
           subtitle: document.getElementById('artSubtitle').value.trim(),
           image: document.getElementById('artImage').value.trim(),
           description: document.getElementById('artDesc').value.trim(),
-          availability: document.getElementById('artAvailability').value,
-          price: document.getElementById('artPrice').value ? Number(document.getElementById('artPrice').value) : null,
-          currency: document.getElementById('artCurrency').value,
           featured: document.getElementById('artFeatured').checked
         };
 

@@ -11,14 +11,9 @@
     }
   };
   function card(w, home){
-    const availability = w.availability || 'available';
-    const labels = { available: 'Disponibile', reserved: 'Riservata', sold: 'Venduta' };
-    const price = w.price ? new Intl.NumberFormat('it-IT', { style: 'currency', currency: w.currency || 'EUR', maximumFractionDigits: 0 }).format(w.price) : '';
-    const priceUrl = safeExternalUrl(w.priceUrl);
-    const priceMarkup = price ? (priceUrl ? `<a class="work-price" href="${esc(priceUrl)}" target="_blank" rel="noopener noreferrer" aria-label="View on Artmajeur: ${esc(price)}">${esc(price)}</a>` : `<p class="work-price">${esc(price)}</p>`) : '';
     return `<article class="work-card" id="${esc(w.id)}" data-category="${esc(w.category)}">
-      <div class="work-image-wrapper"><img class="work-image" src="${esc(w.image||'')}" alt="${esc(w.title)}" loading="lazy"><div class="work-fallback"><span>${esc(w.title)}</span></div><span class="availability-badge availability-badge--${esc(availability)}">${esc(labels[availability] || labels.available)}</span></div>
-      <div class="work-info"><p class="panel__eyebrow">${esc(w.technique||w.category)}</p><h3 class="panel__title">${esc(w.title)}</h3><p class="panel__sub" lang="it">${esc(w.details)}</p>${priceMarkup}<p class="work-desc" lang="it">${esc(w.description)}</p><div><a class="btn btn--ghost" href="${home?'#contatti':'index.html#contatti'}">Inquire</a></div></div>
+      <div class="work-image-wrapper"><img class="work-image" src="${esc(w.image||'')}" alt="${esc(w.title)}" loading="lazy"><div class="work-fallback"><span>${esc(w.title)}</span></div></div>
+      <div class="work-info"><p class="panel__eyebrow">${esc(w.technique||w.category)}</p><h3 class="panel__title">${esc(w.title)}</h3><p class="panel__sub" lang="it">${esc(w.details)}</p><p class="work-desc" lang="it">${esc(w.description)}</p><div><a class="btn btn--ghost" href="${home?'#contatti':'index.html#contatti'}">Inquire</a></div></div>
     </article>`;
   }
   async function load(){

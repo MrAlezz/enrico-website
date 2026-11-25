@@ -637,24 +637,6 @@
       box-shadow: 0 15px 40px rgba(0,0,0,0.4);
     }
 
-    .availability-badge {
-      position: absolute;
-      top: 1rem;
-      right: 1rem;
-      z-index: 4;
-      padding: 0.35rem 0.7rem;
-      border-radius: 999px;
-      border: 1px solid rgba(232, 228, 217, 0.55);
-      background: rgba(18, 18, 18, 0.88);
-      color: var(--accent-crema);
-      font-size: 0.72rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-    }
-    .availability-badge--reserved { color: #e0a952; border-color: #e0a952; }
-    .availability-badge--sold { color: #e05250; border-color: #e05250; }
-    .work-price { color: var(--accent-crema); font-size: 1rem; font-weight: 600; }
-
     .work-image-wrapper {
       position: relative;
       height: 500px;
