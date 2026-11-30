@@ -1,6 +1,6 @@
 (function(){
   'use strict';
-  const esc = s => String(s ?? '').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const esc = s => String(s ?? '').replace(/[&<>"']/g,c=>({'&':'&','<':'<','>':'>','"':'"',"'":'''}[c]));
   const safeExternalUrl = value => {
     if(typeof value!=='string') return '';
     try {
@@ -16,6 +16,48 @@
       <div class="work-info"><p class="panel__eyebrow">${esc(w.technique||w.category)}</p><h3 class="panel__title">${esc(w.title)}</h3><p class="panel__sub" lang="it">${esc(w.details)}</p><p class="work-desc" lang="it">${esc(w.description)}</p><div><a class="btn btn--ghost" href="${home?'#contatti':'index.html#contatti'}">Inquire</a></div></div>
     </article>`;
   }
+
+  function updateCounts(visibleWorks) {
+    // Count by category
+    const counts = {};
+    visibleWorks.forEach(w => {
+      counts[w.category] = (counts[w.category] || 0) + 1;
+    });
+    const total = visibleWorks.length;
+
+    // Update sidebar counts
+    document.querySelectorAll('.sidebar-filter').forEach(link => {
+      const filter = link.getAttribute('data-filter');
+      const countSpan = link.querySelector('.sidebar-count');
+      if (countSpan) {
+        if (filter === 'all') {
+          countSpan.textContent = total;
+        } else {
+          const c = counts[filter] || 0;
+          countSpan.textContent = String(c).padStart(2, '0');
+        }
+      }
+    });
+
+    // Update filter tab counts
+    document.querySelectorAll('.filter-tab').forEach(btn => {
+      const filter = btn.getAttribute('data-filter');
+      if (filter === 'all') {
+        btn.textContent = `All (${total})`;
+      } else {
+        const c = counts[filter] || 0;
+        const label = filter.charAt(0).toUpperCase() + filter.slice(1);
+        btn.textContent = `${label} (${c})`;
+      }
+    });
+
+    // Update sidebar Artworks count on index.html
+    const sidebarArtworksLink = document.querySelector('.sidebar-menu a[href="artworks.html"] .sidebar-count');
+    if (sidebarArtworksLink) {
+      sidebarArtworksLink.textContent = total;
+    }
+  }
+
   async function load(){
     try{
       const localContent=localStorage.getItem('enricoCmsLocalPreviewContent');
@@ -33,6 +75,9 @@
         const featured=new Set(d.featuredWorkIds||[]);
         const list=(d.works||[]).filter(w=>w.visible!==false && (!isHome||featured.has(w.id)));
         track.innerHTML=list.map(w=>card(w,isHome)).join('');
+
+        // Update dynamic counts after populating track
+        updateCounts(list);
       }
       if(d.site){
         const h=document.querySelector('.hero-content h1'); if(h) h.textContent=d.site.homeTitle||h.textContent;
