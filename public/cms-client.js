@@ -62,13 +62,26 @@
   async function load(){
     try{
       const localContent=localStorage.getItem('enricoCmsLocalPreviewContent');
-      let d;
-      if(localContent){
-        d=JSON.parse(localContent);
-      }else{
+      const localPreview=localContent?JSON.parse(localContent):null;
+      let publishedContent;
+      try{
         const r=await fetch('/data/content.json?v='+Date.now(),{cache:'no-store'});
-        if(!r.ok) return;
-        d=await r.json();
+        if(!r.ok) throw new Error(`Contenuti pubblicati: HTTP ${r.status}`);
+        publishedContent=await r.json();
+      }catch(error){
+        if(!localPreview) throw error;
+        console.warn('CMS: uso l’anteprima locale perché il catalogo pubblicato non è disponibile',error);
+      }
+      const publishedWorks=Array.isArray(publishedContent?.works)?publishedContent.works:[];
+      const previewWorks=Array.isArray(localPreview?.works)?localPreview.works:[];
+      const publishedVisible=publishedWorks.filter(w=>w.visible!==false).length;
+      const previewVisible=previewWorks.filter(w=>w.visible!==false).length;
+      const previewIsComplete=localPreview &&
+        previewWorks.length>=publishedWorks.length &&
+        previewVisible>=publishedVisible;
+      const d=previewIsComplete||!publishedContent?localPreview:publishedContent;
+      if(localPreview&&publishedContent&&!previewIsComplete){
+        console.warn('CMS: anteprima locale incompleta; mostro il catalogo completo pubblicato');
       }
       if(document.querySelector('#track')){
         const track=document.querySelector('#track');
