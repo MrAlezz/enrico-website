@@ -1,6 +1,6 @@
 (function(){
   'use strict';
-  const esc = s => String(s ?? '').replace(/[&<>"']/g,c=>({'&':'&','<':'<','>':'>','"':'"',"'":'''}[c]));
+  const esc = s => String(s ?? '').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const safeExternalUrl = value => {
     if(typeof value!=='string') return '';
     try {
@@ -11,9 +11,10 @@
     }
   };
   function card(w, home){
+    const description = typeof w.description === 'string' ? w.description.trim() : '';
     return `<article class="work-card" id="${esc(w.id)}" data-category="${esc(w.category)}">
       <div class="work-image-wrapper"><img class="work-image" src="${esc(w.image||'')}" alt="${esc(w.title)}" loading="lazy"><div class="work-fallback"><span>${esc(w.title)}</span></div></div>
-      <div class="work-info"><p class="panel__eyebrow">${esc(w.technique||w.category)}</p><h3 class="panel__title">${esc(w.title)}</h3><p class="panel__sub" lang="it">${esc(w.details)}</p><p class="work-desc" lang="it">${esc(w.description)}</p><div><a class="btn btn--ghost" href="${home?'#contatti':'index.html#contatti'}">Inquire</a></div></div>
+      <div class="work-info"><p class="panel__eyebrow">${esc(w.technique||w.category)}</p><h3 class="panel__title">${esc(w.title)}</h3><p class="panel__sub" lang="it">${esc(w.details)}</p>${description ? `<p class="work-desc" lang="it">${esc(description)}</p>` : ''}<div><a class="btn btn--ghost" href="${home?'#contatti':'index.html#contatti'}">Inquire</a></div></div>
     </article>`;
   }
 
