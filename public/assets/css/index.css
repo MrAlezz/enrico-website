@@ -644,7 +644,7 @@
 
     .work-image-wrapper {
       position: relative;
-      height: 600px;
+      height: clamp(520px, 55vw, 760px);
       width: 100%;
       background-color: #0e0e0e;
       border: 1px solid var(--border-color);
@@ -652,15 +652,13 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 1.2rem;
+      padding: 0.6rem;
       cursor: zoom-in;
     }
 
     .work-image {
-      max-width: 100%;
-      max-height: 100%;
-      width: auto;
-      height: auto;
+      width: 100%;
+      height: 100%;
       object-fit: contain;
       display: block;
       transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
@@ -988,7 +986,7 @@
         padding: 1.8rem;
       }
       .work-image-wrapper {
-        height: 400px;
+        height: 500px;
       }
       .contact__inner {
         grid-template-columns: 1fr;
