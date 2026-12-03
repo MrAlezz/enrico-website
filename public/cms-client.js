@@ -10,11 +10,31 @@
       return '';
     }
   };
+  const localized = (english, italian) => window.SITE_I18N
+    ? window.SITE_I18N.text(english, italian)
+    : english;
+  const workDetails = details => {
+    if (!details || !window.SITE_I18N || window.SITE_I18N.language === 'it') return details || '';
+    return details
+      .replace(/\bOlio su\b/gi, 'Oil on')
+      .replace(/\bGrafite su\b/gi, 'Graphite on')
+      .replace(/\bAerografo su\b/gi, 'Airbrush on')
+      .replace(/\bPigmenti su\b/gi, 'Pigments on')
+      .replace(/\bTela\b/gi, 'canvas')
+      .replace(/\bCartone\b/gi, 'cardboard')
+      .replace(/\bCarta\b/gi, 'paper')
+      .replace(/\bLegno\b/gi, 'wood')
+      .replace(/\bMetallo\b/gi, 'metal')
+      .replace(/\bAltro substrato\b/gi, 'other substrate')
+      .replace(/\s—\s/g, ' — ')
+      .replace(/\s[xX]\s/g, ' × ');
+  };
   function card(w, home){
     const description = typeof w.description === 'string' ? w.description.trim() : '';
+    const detailUrl = `artwork.html?id=${encodeURIComponent(w.id)}`;
     return `<article class="work-card" id="${esc(w.id)}" data-category="${esc(w.category)}">
       <div class="work-image-wrapper"><img class="work-image" src="${esc(w.image||'')}" alt="${esc(w.title)}" loading="lazy"><div class="work-fallback"><span>${esc(w.title)}</span></div></div>
-      <div class="work-info"><p class="panel__eyebrow">${esc(w.technique||w.category)}</p><h3 class="panel__title">${esc(w.title)}</h3><p class="panel__sub" lang="it">${esc(w.details)}</p>${description ? `<p class="work-desc" lang="it">${esc(description)}</p>` : ''}<div><a class="btn btn--ghost" href="${home?'#contatti':'index.html#contatti'}">Inquire</a></div></div>
+      <div class="work-info"><p class="panel__eyebrow">${esc(window.SITE_I18N ? window.SITE_I18N.category(w.category, w.technique) : w.technique||w.category)}</p><h3 class="panel__title">${esc(w.title)}</h3><a class="work-detail-link" href="${detailUrl}">${esc(localized('View artwork', 'Scopri l’opera'))} <span aria-hidden="true">↗</span></a><p class="panel__sub">${esc(workDetails(w.details))}</p>${description ? `<p class="work-desc">${esc(description)}</p>` : ''}<div><a class="btn btn--ghost" href="${home?'#contatti':'index.html#contatti'}">${esc(localized('Inquire', 'Richiedi informazioni'))}</a></div></div>
     </article>`;
   }
 
@@ -80,6 +100,7 @@
         previewWorks.length>=publishedWorks.length &&
         previewVisible>=publishedVisible;
       const d=previewIsComplete||!publishedContent?localPreview:publishedContent;
+      window.CMS_CONTENT=d;
       if(localPreview&&publishedContent&&!previewIsComplete){
         console.warn('CMS: anteprima locale incompleta; mostro il catalogo completo pubblicato');
       }
@@ -93,6 +114,7 @@
         // Update dynamic counts after populating track
         updateCounts(list);
       }
+      renderArtworkDetail(d);
       if(d.site){
         const h=document.querySelector('.hero-content h1'); if(h) h.textContent=d.site.homeTitle||h.textContent;
         const eyebrow=document.querySelector('#heroEyebrow'); if(eyebrow) eyebrow.textContent=d.site.eyebrow||eyebrow.textContent;
@@ -108,7 +130,78 @@
         const title=section.querySelector('.page-section__title'); if(title) title.textContent=s.title;
         const prose=section.querySelector('.prose'); if(prose && typeof s.html==='string') prose.innerHTML=s.html;
       });
+      if(window.SITE_I18N) window.SITE_I18N.apply();
     }catch(e){ console.warn('CMS: impossibile caricare i contenuti',e); }
   }
+  function renderArtworkDetail(content) {
+    const container=document.querySelector('#artworkDetail');
+    if(!container) return;
+    const id=new URLSearchParams(location.search).get('id');
+    const work=(content.works||[]).find(item=>item.id===id && item.visible!==false);
+    if(!work){
+      container.innerHTML=`<div class="artwork-not-found"><p>${esc(localized('Artwork not found', 'Opera non trovata'))}</p><a class="btn btn--ghost" href="artworks.html">${esc(localized('Back to all artworks', 'Torna a tutte le opere'))}</a></div>`;
+      document.title=`${localized('Artwork not found', 'Opera non trovata')} — #ENRICO.`;
+      return;
+    }
+    const title=String(work.title||'');
+    const image=String(work.image||'');
+    const details=workDetails(work.details);
+    const category=window.SITE_I18N ? window.SITE_I18N.category(work.category,work.technique) : work.technique||work.category;
+    const description=typeof work.description==='string' ? work.description.trim() : '';
+    const url=location.href;
+    const descriptionText=description||`${title} — ${category}${details?`, ${details}`:''}.`;
+    container.innerHTML=`<article class="artwork-detail">
+      <div class="artwork-detail__image"><img src="${esc(image)}" alt="${esc(title)}"><button class="artwork-zoom" type="button" aria-label="${esc(localized('Enlarge artwork', 'Ingrandisci opera'))}">+</button></div>
+      <div class="artwork-detail__info">
+        <a class="artwork-back" href="artworks.html">← ${esc(localized('All artworks', 'Tutte le opere'))}</a>
+        <p class="panel__eyebrow">${esc(category)}</p>
+        <h1 class="panel__title">${esc(title)}</h1>
+        <p class="panel__sub">${esc(details)}</p>
+        ${description?`<p class="work-desc">${esc(description)}</p>`:''}
+        <div class="artwork-detail__actions">
+          <a class="btn btn--solid" href="index.html#contatti">${esc(localized('Inquire about this work', 'Richiedi informazioni'))}</a>
+          <button class="artwork-share" type="button" data-share-url="${esc(url)}">${esc(localized('Share artwork', 'Condividi opera'))}</button>
+        </div>
+      </div>
+    </article>`;
+    document.title=`${title} — #ENRICO.`;
+    const metaDescription=document.querySelector('meta[name="description"]');
+    if(metaDescription) metaDescription.content=descriptionText;
+    const ogTitle=document.querySelector('meta[property="og:title"]');
+    if(ogTitle) ogTitle.content=`${title} — #ENRICO.`;
+    const ogDescription=document.querySelector('meta[property="og:description"]');
+    if(ogDescription) ogDescription.content=descriptionText;
+    const ogImage=document.querySelector('meta[property="og:image"]');
+    if(ogImage && image) ogImage.content=new URL(image,location.href).href;
+    const share=container.querySelector('.artwork-share');
+    share.addEventListener('click',async()=>{
+      const shareData={title:`${title} — #ENRICO.`,text:descriptionText,url};
+      if(navigator.share){
+        await navigator.share(shareData);
+        return;
+      }
+      try{
+        await navigator.clipboard.writeText(url);
+        share.textContent=localized('Link copied', 'Link copiato');
+      }catch(error){
+        console.error('Unable to copy artwork link',error);
+        share.textContent=url;
+      }
+    });
+    const imageElement=container.querySelector('.artwork-detail__image img');
+    container.querySelector('.artwork-zoom').addEventListener('click',()=>{
+      const modal=document.querySelector('#lightboxModal');
+      const modalImage=document.querySelector('#lightboxImg');
+      modalImage.src=imageElement.src;
+      modalImage.alt=imageElement.alt;
+      modal.classList.add('active');
+    });
+    imageElement.addEventListener('error',()=>{
+      container.querySelector('.artwork-detail__image').classList.add('image-missing');
+    });
+  }
+  window.addEventListener('site-language-change',()=>{
+    if(window.CMS_CONTENT) renderArtworkDetail(window.CMS_CONTENT);
+  });
   window.CMS_READY=load();
 })();

@@ -719,6 +719,32 @@
       margin-bottom: 1.2rem;
       font-weight: 300;
     }
+    .section-opere .work-info > div > .btn--ghost {
+      width: fit-content;
+      justify-content: flex-start;
+      gap: 0.45rem;
+      padding: 0.5rem 0.8rem;
+      border: 1px solid var(--border-light);
+      border-radius: 2px;
+      box-shadow: none;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      letter-spacing: 1px;
+    }
+    .section-opere .work-info > div > .btn--ghost::after {
+      content: '\2197';
+      font-family: var(--font-sans);
+      font-size: 0.9rem;
+      transition: transform 0.3s ease;
+    }
+    .section-opere .work-info > div > .btn--ghost:hover {
+      border-color: var(--accent-crema);
+      color: var(--accent-crema);
+    }
+    .section-opere .work-info > div > .btn--ghost:hover::after {
+      transform: translate(2px, -2px);
+    }
+
     .work-desc__full {
       display: none;
     }
