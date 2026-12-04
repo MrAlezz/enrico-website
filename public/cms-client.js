@@ -22,11 +22,55 @@
   };
   const unavailable = 'Non disponibile';
   const artworkInfoValue = (work, key) => {
-    const language = window.SITE_I18N?.language === 'it' ? 'it' : 'en';
     const value = work.artworkInfo?.[key];
     if (typeof value === 'string') return value.trim() || unavailable;
-    if (value && typeof value[language] === 'string') return value[language].trim() || unavailable;
+    if (value && typeof value.en === 'string') return value.en.trim() || unavailable;
     return unavailable;
+  };
+  const techniqueDescriptions = {
+    Oil: ['Pigments bound with oil are applied in layers to build color, texture and depth.', 'Pigmenti legati con olio vengono stesi a strati per costruire colore, materia e profondità.'],
+    Ink: ['A fluid drawing medium that creates marks ranging from fine lines to expressive washes.', 'Un medium fluido che permette di ottenere segni sottili e campiture espressive.'],
+    Charcoal: ['A carbon-based drawing medium valued for deep blacks and a broad range of marks.', 'Un medium da disegno a base di carbonio, usato per neri intensi e segni di diversa ampiezza.'],
+    Chalk: ['A soft mineral drawing medium used for precise lines and broad tonal passages.', 'Un medium minerale morbido, adatto a linee precise e passaggi tonali ampi.'],
+    Graphite: ['A pencil-based medium suited to precise lines and gradual changes in tone.', 'Un medium a matita adatto a linee precise e sfumature tonali graduali.'],
+    'Conté': ['A compact drawing stick that produces dense, controlled marks.', 'Uno strumento compatto da disegno che produce segni densi e controllati.'],
+    Pigments: ['Color particles applied to create the work’s surface and tonal range.', 'Particelle di colore applicate per creare la superficie e la gamma tonale dell’opera.'],
+    Airbrush: ['A spray technique that lays down fine, even layers of color.', 'Una tecnica a spruzzo che applica strati di colore fini e uniformi.'],
+    Pencil: ['A graphite or colored core used for controlled lines and shading.', 'Una mina di grafite o colorata usata per tracciare linee e sfumature controllate.'],
+    Silverpoint: ['A fine metal stylus that leaves delicate marks on a prepared surface.', 'Una punta metallica sottile che lascia segni delicati su una superficie preparata.'],
+    Enamel: ['A durable coating used to add color and a distinct surface finish.', 'Un rivestimento resistente che aggiunge colore e una finitura caratteristica.'],
+    Acrylic: ['A water-based paint that dries quickly to a flexible, durable film.', 'Una pittura a base d’acqua che asciuga rapidamente formando una pellicola resistente e flessibile.'],
+    Pastel: ['A dry pigment medium applied directly to the surface in soft, textured strokes.', 'Un medium secco a pigmento, applicato direttamente con tratti morbidi e materici.'],
+    Lacquer: ['A coating that dries to a hard, smooth finish.', 'Un rivestimento che asciuga formando una finitura dura e liscia.'],
+    Wax: ['A binding medium that gives pigment a dense, tactile surface.', 'Un medium legante che conferisce al pigmento una superficie densa e materica.'],
+    Watercolor: ['A transparent water-based paint that allows the support to show through.', 'Una pittura trasparente a base d’acqua che lascia intravedere il supporto.']
+  };
+  const artworkTechniques = work => {
+    const techniques = artworkInfoValue(work, 'techniques');
+    if (techniques === unavailable) return esc(unavailable);
+    return esc(techniques);
+  };
+  const artworkTechniqueDescriptions = work => {
+    const techniques = artworkInfoValue(work, 'techniques');
+    if (techniques === unavailable) return unavailable;
+    const language = window.SITE_I18N?.language === 'it' ? 1 : 0;
+    const match = /^(?:Painting,\s*)?(.*?)(?:\s+on\s+.+)?$/i.exec(techniques);
+    const names = (match?.[1] || '').split(/\s*\/\s*/).map(name => name.trim()).filter(Boolean);
+    const descriptions = names
+      .map(name => techniqueDescriptions[name]?.[language])
+      .filter(Boolean);
+    return descriptions.length ? descriptions.join(' ') : unavailable;
+  };
+  const classificationDescription = value => {
+    if (value === unavailable) return unavailable;
+    if (value.includes('One Of A Kind')) {
+      return window.SITE_I18N?.language === 'it'
+        ? 'Opera originale unica, realizzata come esemplare singolo.'
+        : 'A unique original artwork, created as a one-of-a-kind piece.';
+    }
+    return window.SITE_I18N?.language === 'it'
+      ? 'Opera originale realizzata dall’artista.'
+      : 'An original artwork created by the artist.';
   };
   const workDetails = details => {
     if (!details || !window.SITE_I18N || window.SITE_I18N.language === 'it') return details || '';
@@ -165,33 +209,39 @@
     const description=workDescription(work);
     const sourceUrl=safeExternalUrl(work.sourceUrl);
     const url=location.href;
+    const classification=artworkInfoValue(work, 'classification');
     const descriptionText=description||`${title} — ${category}${details?`, ${details}`:''}.`;
     container.innerHTML=`<article class="artwork-detail">
-      <div class="artwork-detail__image"><img src="${esc(image)}" alt="${esc(title)}"><button class="artwork-zoom" type="button" aria-label="${esc(localized('Enlarge artwork', 'Ingrandisci opera'))}">+</button></div>
-      <div class="artwork-detail__info">
+      <div class="artwork-detail__main">
         <a class="artwork-back" href="artworks.html">← ${esc(localized('All artworks', 'Tutte le opere'))}</a>
         <p class="panel__eyebrow">${esc(category)}</p>
         <h1 class="panel__title">${esc(title)}</h1>
         <p class="panel__sub">${esc(details)}</p>
+        <div class="artwork-detail__image"><img src="${esc(image)}" alt="${esc(title)}"><button class="artwork-zoom" type="button" aria-label="${esc(localized('Enlarge artwork', 'Ingrandisci opera'))}">+</button></div>
+      </div>
+      <aside class="artwork-detail__side">
+        <h2>${esc(localized('Custom licences', 'Licenze personalizzate'))}</h2>
+        <p>${esc(localized('If your usage is not covered by a standard licence, please contact us for a custom licence.', 'Se l’uso richiesto non rientra nella licenza standard, contattaci per una licenza personalizzata.'))}</p>
+        <a class="artwork-license-contact" href="index.html#contatti">${esc(localized('Contact us', 'Contattaci'))}</a>
+        <button class="artwork-image-bank" type="button" data-share-url="${esc(url)}">${esc(localized('Art image bank', 'Banca immagini'))}</button>
         <div class="artwork-detail__actions">
-          <a class="btn btn--solid" href="index.html#contatti">${esc(localized('Inquire about this work', 'Richiedi informazioni'))}</a>
           <button class="artwork-share" type="button" data-share-url="${esc(url)}">${esc(localized('Share artwork', 'Condividi opera'))}</button>
           ${sourceUrl?`<a class="artwork-share" href="${esc(sourceUrl)}" target="_blank" rel="noopener noreferrer">${esc(localized('Source: ArtMajeur listing', 'Fonte: scheda ArtMajeur'))}</a>`:''}
         </div>
-      </div>
+      </aside>
     </article>
     <section class="artwork-about" aria-labelledby="artworkAboutTitle">
-      <h2 class="artwork-about__title" id="artworkAboutTitle">${esc(localized('About this artwork', 'Informazioni sull’opera'))}</h2>
+      <h2 class="artwork-about__title" id="artworkAboutTitle">ABOUT THIS ARTWORK</h2>
       <div class="artwork-about__grid">
         <div class="artwork-about__description">
-          <h3 class="artwork-about__label">${esc(localized('Artwork description', 'Descrizione dell’opera'))}</h3>
+          <h3 class="artwork-about__label">ARTWORK DESCRIPTION</h3>
           <p>${esc(description || unavailable)}</p>
         </div>
         <dl class="artwork-about__facts">
-          <div><dt>${esc(localized('Classification', 'Classificazione'))}</dt><dd>${esc(artworkInfoValue(work, 'classification'))}</dd></div>
-          <div><dt>${esc(localized('Techniques', 'Tecniche'))}</dt><dd>${esc(artworkInfoValue(work, 'techniques'))}</dd></div>
-          <div><dt>${esc(localized('Dimensions', 'Dimensioni'))}</dt><dd>${esc(artworkInfoValue(work, 'dimensions'))}</dd></div>
-          <div><dt>${esc(localized('Framing', 'Cornice'))}</dt><dd>${esc(artworkInfoValue(work, 'framing'))}</dd></div>
+          <div><dt>CLASSIFICATION</dt><dd>${esc(classification)}<p class="artwork-about__fact-description">${esc(classificationDescription(classification))}</p></dd></div>
+          <div><dt>TECHNIQUES</dt><dd>${artworkTechniques(work)}<p class="artwork-about__fact-description">${esc(artworkTechniqueDescriptions(work))}</p></dd></div>
+          <div><dt>DIMENSIONS</dt><dd>${esc(artworkInfoValue(work, 'dimensions'))}</dd></div>
+          <div><dt>FRAMING</dt><dd>${esc(artworkInfoValue(work, 'framing'))}</dd></div>
         </dl>
       </div>
     </section>`;
@@ -220,13 +270,16 @@
       }
     });
     const imageElement=container.querySelector('.artwork-detail__image img');
-    container.querySelector('.artwork-zoom').addEventListener('click',()=>{
+    const openImage=()=>{
       const modal=document.querySelector('#lightboxModal');
       const modalImage=document.querySelector('#lightboxImg');
       modalImage.src=imageElement.src;
       modalImage.alt=imageElement.alt;
       modal.classList.add('active');
-    });
+    };
+    container.querySelector('.artwork-zoom').addEventListener('click',openImage);
+    const imageBank=container.querySelector('.artwork-image-bank');
+    if(imageBank) imageBank.addEventListener('click',openImage);
     imageElement.addEventListener('error',()=>{
       container.querySelector('.artwork-detail__image').classList.add('image-missing');
     });
