@@ -577,22 +577,32 @@ button:hover .icon-inline {
   flex-direction: column;
   gap: 1.1rem;
   background: transparent;
-  border: 0;
-  padding: 0;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  padding: 1rem;
   min-width: 0;
   transition: var(--transition);
 }
 
-.work-card:hover {
-  transform: none;
-  box-shadow: none;
+.work-card:focus-within {
+  border-color: rgba(232, 228, 217, 0.18);
+  background-color: rgba(232, 228, 217, 0.035);
+  box-shadow: 0 0 30px rgba(232, 228, 217, 0.1);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .work-card:hover {
+    border-color: rgba(232, 228, 217, 0.18);
+    background-color: rgba(232, 228, 217, 0.035);
+    box-shadow: 0 0 30px rgba(232, 228, 217, 0.1);
+  }
 }
 
 .work-image-wrapper {
   position: relative;
   height: 500px;
   width: 100%;
-  background-color: #000;
+  background-color: transparent;
   border: 0;
   overflow: hidden;
   display: flex;

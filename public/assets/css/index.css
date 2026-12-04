@@ -630,24 +630,32 @@
       display: grid;
       grid-template-columns: 1.35fr 1fr;
       gap: 3.5rem;
-      background-color: var(--bg-panel);
-      border: 1px solid var(--border-color);
+      background-color: transparent;
+      border: 1px solid transparent;
       padding: 3rem;
       border-radius: 4px;
       transition: var(--transition);
-      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+      box-shadow: none;
     }
-    .work-card:hover {
-      border-color: var(--border-light);
-      box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+    .work-card:focus-within {
+      border-color: rgba(232, 228, 217, 0.18);
+      background-color: rgba(232, 228, 217, 0.035);
+      box-shadow: 0 0 36px rgba(232, 228, 217, 0.1);
+    }
+    @media (hover: hover) and (pointer: fine) {
+      .work-card:hover {
+        border-color: rgba(232, 228, 217, 0.18);
+        background-color: rgba(232, 228, 217, 0.035);
+        box-shadow: 0 0 36px rgba(232, 228, 217, 0.1);
+      }
     }
 
     .work-image-wrapper {
       position: relative;
       height: clamp(520px, 55vw, 760px);
       width: 100%;
-      background-color: #0e0e0e;
-      border: 1px solid var(--border-color);
+      background-color: transparent;
+      border: 0;
       overflow: hidden;
       display: flex;
       align-items: center;
