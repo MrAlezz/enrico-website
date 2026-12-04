@@ -19,7 +19,7 @@
       "technique": "Olio",
       "details": "Olio su Tela — 56 x 30 cm",
       "description": "",
-      "image": "Images/Visus.PNG",
+      "image": "Images/Olio/Visus.PNG",
       "visible": true
     },
     {
@@ -29,7 +29,7 @@
       "technique": "Olio",
       "details": "Olio su Altro substrato — 30 x 20 cm",
       "description": "",
-      "image": "Images/Structure deck.PNG",
+      "image": "Images/Olio/Structure deck.PNG",
       "visible": true
     },
     {
@@ -39,7 +39,7 @@
       "technique": "Olio",
       "details": "Olio su Metallo — 30 x 20 cm",
       "description": "",
-      "image": "Images/Thierry de Martel.PNG",
+      "image": "Images/Olio/Thierry de Martel.PNG",
       "visible": true
     },
     {
@@ -49,7 +49,7 @@
       "technique": "Olio",
       "details": "Olio su Cartone — 105 x 72 cm",
       "description": "",
-      "image": "Images/Super.PNG",
+      "image": "Images/Olio/Super.PNG",
       "visible": true
     },
     {
@@ -59,7 +59,7 @@
       "technique": "Olio",
       "details": "Olio su Cartone — 110 x 75 cm",
       "description": "",
-      "image": "Images/Altum-HEAVY BEAT.PNG",
+      "image": "Images/Olio/Altum-HEAVY BEAT.PNG",
       "visible": true
     },
     {
@@ -69,7 +69,7 @@
       "technique": "Olio",
       "details": "Olio su Cartone — 110 x 72 cm",
       "description": "",
-      "image": "Images/Intra fluctus-MIND ABYSS.PNG",
+      "image": "Images/Olio/Intra fluctus-MIND ABYSS.PNG",
       "visible": true
     },
     {
@@ -79,7 +79,7 @@
       "technique": "Olio",
       "details": "Olio su Cartone — 100 x 70 cm",
       "description": "",
-      "image": "Images/Festina lente- DEEP SEROTONALITY.PNG",
+      "image": "Images/Olio/Festina lente- DEEP SEROTONALITY.PNG",
       "visible": true
     },
     {
@@ -89,7 +89,7 @@
       "technique": "Grafite",
       "details": "Grafite su Cartone — 100 x 74 cm",
       "description": "",
-      "image": "Images/Urbe-SOLID WORKOUT.PNG",
+      "image": "Images/Grafite/Urbe-SOLID WORKOUT.PNG",
       "visible": true
     },
     {
@@ -99,7 +99,7 @@
       "technique": "Grafite",
       "details": "Grafite su Legno — 120 x 70 cm",
       "description": "",
-      "image": "Images/Mediolanum-Milano-HIDE AND SEEK.PNG",
+      "image": "Images/Grafite/Mediolanum-Milano-HIDE AND SEEK.PNG",
       "visible": true
     },
     {
@@ -109,7 +109,7 @@
       "technique": "Grafite",
       "details": "Grafite su Cartone — 35 x 25 cm",
       "description": "",
-      "image": "Images/Judex (everything with normal appearances).PNG",
+      "image": "Images/Grafite/Judex (everything with normal appearances).PNG",
       "visible": true
     },
     {
@@ -119,7 +119,7 @@
       "technique": "Grafite",
       "details": "Grafite su Carta — 30 x 21 cm",
       "description": "",
-      "image": "Images/Second floor.PNG",
+      "image": "Images/Grafite/Second floor.PNG",
       "visible": true
     },
     {
@@ -129,7 +129,7 @@
       "technique": "Aerografo",
       "details": "Aerografo su Legno — 220 x 120 cm",
       "description": "",
-      "image": "Images/Heart sequence.PNG",
+      "image": "Images/Aerografo/Heart sequence.PNG",
       "visible": true
     },
     {
@@ -139,7 +139,7 @@
       "technique": "Aerografo",
       "details": "Aerografo su Altro substrato — 220 x 140 cm",
       "description": "",
-      "image": "Images/Greek statue at sunrise-Statuam lux-FREEDOM OF FEAR.PNG",
+      "image": "Images/Aerografo/Greek statue at sunrise-Statuam lux-FREEDOM OF FEAR.PNG",
       "visible": true
     },
     {
@@ -149,7 +149,7 @@
       "technique": "Pigmenti",
       "details": "Pigmenti su Cartone — 70 x 50 cm",
       "description": "",
-      "image": "Images/That’s got your back.PNG",
+      "image": "Images/Pigmenti/That’s got your back.PNG",
       "visible": true
     },
     {
@@ -159,7 +159,7 @@
       "technique": "Pigmenti",
       "details": "Pigmenti su Cartone — 110 x 74 cm",
       "description": "",
-      "image": "Images/Cognito-DETOX 5 MINUTES.PNG",
+      "image": "Images/Pigmenti/Cognito-DETOX 5 MINUTES.PNG",
       "visible": true
     },
     {
@@ -169,7 +169,7 @@
       "technique": "Olio",
       "details": "Olio su tela — 120 x 140 cm",
       "description": "",
-      "image": "Images/Arche 2023.webp",
+      "image": "Images/Olio/Arche 2023.webp",
       "visible": true
     },
     {
@@ -179,7 +179,7 @@
       "technique": "Olio",
       "details": "Olio su tavola — 100 x 100 cm",
       "description": "",
-      "image": "Images/Il ricordo degli eterni.webp",
+      "image": "Images/Olio/Il ricordo degli eterni.webp",
       "visible": true
     },
     {
@@ -189,7 +189,7 @@
       "technique": "Grafite",
       "details": "Grafite su carta — 90 x 120 cm",
       "description": "",
-      "image": "Images/La nascita del mito.webp",
+      "image": "Images/Grafite/La nascita del mito.webp",
       "visible": true
     },
     {
@@ -199,7 +199,7 @@
       "technique": "Aerografo",
       "details": "Aerografo su alluminio — 100 x 130 cm",
       "description": "",
-      "image": "Images/Lo squartamento del Mito.webp",
+      "image": "Images/Aerografo/Lo squartamento del Mito.webp",
       "visible": true
     },
     {
@@ -209,7 +209,7 @@
       "technique": "Olio",
       "details": "Olio su Metallo — 170 x 130 cm",
       "description": "",
-      "image": "Images/(«nichts Nichtiges») Deep emptiness discovering the ENTE.PNG",
+      "image": "Images/Olio/(«nichts Nichtiges») Deep emptiness discovering the ENTE.PNG",
       "visible": true
     },
     {
@@ -219,7 +219,7 @@
       "technique": "Grafite",
       "details": "Grafite su Altro substrato — 120 x 70 cm",
       "description": "",
-      "image": "Images/A. I. Artificial Intelligence.PNG",
+      "image": "Images/Grafite/A. I. Artificial Intelligence.PNG",
       "visible": true
     },
     {
@@ -229,7 +229,7 @@
       "technique": "Olio",
       "details": "Olio su Carta — 105 x 72 cm",
       "description": "",
-      "image": "Images/Ad spatium-MORPHIC-R vuce.PNG",
+      "image": "Images/Olio/Ad spatium-MORPHIC-R vuce.PNG",
       "visible": true
     },
     {
@@ -239,7 +239,7 @@
       "technique": "Grafite",
       "details": "Grafite su Cartone — 40 x 30 cm",
       "description": "",
-      "image": "Images/Algorithms for Parameter Identification.PNG",
+      "image": "Images/Grafite/Algorithms for Parameter Identification.PNG",
       "visible": true
     },
     {
@@ -249,7 +249,7 @@
       "technique": "Olio",
       "details": "Olio su Pannello sintetico — 160 x 100 cm",
       "description": "",
-      "image": "Images/Antikythera mechanism.PNG",
+      "image": "Images/Olio/Antikythera mechanism.PNG",
       "visible": true
     },
     {
@@ -259,7 +259,7 @@
       "technique": "Pigmenti",
       "details": "Pigmenti su Metallo — 47 x 30 cm",
       "description": "",
-      "image": "Images/Archives about insomnia.PNG",
+      "image": "Images/Pigmenti/Archives about insomnia.PNG",
       "visible": true
     },
     {
@@ -269,7 +269,7 @@
       "technique": "Punta d'argento",
       "details": "Punta d'argento su Metallo — 70 x 60 cm",
       "description": "",
-      "image": "Images/CAPGRAS syndrome (DMS, Delusional Misidentification Syndrome.PNG",
+      "image": "Images/Grafite/CAPGRAS syndrome (DMS, Delusional Misidentification Syndrome.PNG",
       "visible": true
     },
     {
@@ -279,7 +279,7 @@
       "technique": "Carbone",
       "details": "Carbone su Altro substrato — 150 x 100 cm",
       "description": "",
-      "image": "Images/Esti gar einai meden d'ouk estin (Parmenide) L'essere è.PNG",
+      "image": "Images/Grafite/Esti gar einai meden d'ouk estin (Parmenide) L'essere è.PNG",
       "visible": true
     },
     {
@@ -289,7 +289,7 @@
       "technique": "Olio",
       "details": "Olio su Cartone — 30 x 20 cm",
       "description": "",
-      "image": "Images/Exercises de style.PNG",
+      "image": "Images/Olio/Exercises de style.PNG",
       "visible": true
     },
     {
@@ -299,7 +299,7 @@
       "technique": "Olio",
       "details": "Olio su Tela — 150 x 100 cm",
       "description": "",
-      "image": "Images/Faust's descent to the realm of the Mothers..PNG",
+      "image": "Images/Olio/Faust's descent to the realm of the Mothers..PNG",
       "visible": true
     },
     {
@@ -309,7 +309,7 @@
       "technique": "Olio",
       "details": "Olio su Cartone — 40 x 30 cm",
       "description": "",
-      "image": "Images/Hideway.PNG",
+      "image": "Images/Olio/Hideway.PNG",
       "visible": true
     },
     {
@@ -319,7 +319,7 @@
       "technique": "Carbone",
       "details": "Carbone su Altro substrato — 150 x 100 cm",
       "description": "",
-      "image": "Images/La forza iniziale dell'essere contro il nulla.PNG",
+      "image": "Images/Grafite/La forza iniziale dell'essere contro il nulla.PNG",
       "visible": true
     },
     {
@@ -329,7 +329,7 @@
       "technique": "Grafite",
       "details": "Grafite su Metallo — 150 x 100 cm",
       "description": "",
-      "image": "Images/Quod est extra animam.PNG",
+      "image": "Images/Grafite/Quod est extra animam.PNG",
       "visible": true
     },
     {
@@ -339,7 +339,7 @@
       "technique": "Carbone",
       "details": "Carbone su Alluminio — 165,1 x 76,2 cm",
       "description": "",
-      "image": "Images/(«Verweile doch, du bist so schön!»)..PNG",
+      "image": "Images/Grafite/(«Verweile doch, du bist so schön!»)..PNG",
       "visible": true
     },
     {
@@ -349,7 +349,7 @@
       "technique": "Carbone",
       "details": "Carbone su Metallo — 150 x 100 cm",
       "description": "",
-      "image": "Images/« L’homme est infiniment supérieur à Dieu » E. Severino.PNG",
+      "image": "Images/Grafite/« L’homme est infiniment supérieur à Dieu » E. Severino.PNG",
       "visible": true
     },
     {
@@ -359,7 +359,7 @@
       "technique": "Olio",
       "details": "Olio su Metallo — 150 x 100 cm",
       "description": "",
-      "image": "Images/«Quod quid erat esse», «τὸ τί ἦν εἶναι» (VII, 3, 1028 b 34).PNG",
+      "image": "Images/Olio/«Quod quid erat esse», «τὸ τί ἦν εἶναι» (VII, 3, 1028 b 34).PNG",
       "visible": true
     },
     {
@@ -369,7 +369,7 @@
       "technique": "Olio",
       "details": "Olio su Cartone — 30 x 20 cm",
       "description": "",
-      "image": "Images/“Aujourd'hui, maman est morte. Ou peut-être hier, je ne sai.PNG",
+      "image": "Images/Olio/“Aujourd'hui, maman est morte. Ou peut-être hier, je ne sai.PNG",
       "visible": true
     },
     {
@@ -379,7 +379,7 @@
       "technique": "Olio",
       "details": "Olio su Cartone — 105 x 74 cm",
       "description": "",
-      "image": "Images/1130-UNDELIVERY.PNG",
+      "image": "Images/Olio/1130-UNDELIVERY.PNG",
       "visible": true
     },
     {
@@ -389,7 +389,7 @@
       "technique": "Olio",
       "details": "Olio su Legno — 120 x 200 cm",
       "description": "",
-      "image": "Images/Caput-DEEPER MIRAGE.PNG",
+      "image": "Images/Olio/Caput-DEEPER MIRAGE.PNG",
       "visible": true
     },
     {
@@ -399,7 +399,7 @@
       "technique": "Olio",
       "details": "Olio su Cartone — 180 x 130 cm",
       "description": "",
-      "image": "Images/De Facto.PNG",
+      "image": "Images/Olio/De Facto.PNG",
       "visible": true
     },
     {
@@ -409,7 +409,7 @@
       "technique": "Olio",
       "details": "Olio su Cartone — 100 x 70 cm",
       "description": "",
-      "image": "Images/Et magnus ibi-I HAD JUST WOKEN UP FROM A GREAT DREAM.PNG",
+      "image": "Images/Olio/Et magnus ibi-I HAD JUST WOKEN UP FROM A GREAT DREAM.PNG",
       "visible": true
     },
     {
@@ -419,7 +419,7 @@
       "technique": "Olio",
       "details": "Olio su Cartone — 70 x 100 cm",
       "description": "",
-      "image": "Images/MOUNTAIN & SEA.PNG",
+      "image": "Images/Olio/MOUNTAIN & SEA.PNG",
       "visible": true
     },
     {
@@ -429,7 +429,7 @@
       "technique": "Olio",
       "details": "Olio su Cartone — 30 x 44 cm",
       "description": "",
-      "image": "Images/Mustique 15.00 (Intra).PNG",
+      "image": "Images/Olio/Mustique 15.00 (Intra).PNG",
       "visible": true
     },
     {
@@ -439,7 +439,7 @@
       "technique": "Olio",
       "details": "Olio su Cartone — 105 x 74 cm",
       "description": "",
-      "image": "Images/Nu co ti-TOMORROW WAS THE BEST PERFORMANCE.PNG",
+      "image": "Images/Olio/Nu co ti-TOMORROW WAS THE BEST PERFORMANCE.PNG",
       "visible": true
     },
     {
@@ -449,7 +449,7 @@
       "technique": "Olio",
       "details": "Olio su Cartone — 70 x 40 cm",
       "description": "",
-      "image": "Images/Paratus-JUST FOR FUN.PNG",
+      "image": "Images/Olio/Paratus-JUST FOR FUN.PNG",
       "visible": true
     },
     {
@@ -459,7 +459,7 @@
       "technique": "Olio",
       "details": "Olio su Tela — 70 x 40 cm",
       "description": "",
-      "image": "Images/Post-INTRO FLASHMOB.PNG",
+      "image": "Images/Olio/Post-INTRO FLASHMOB.PNG",
       "visible": true
     },
     {
@@ -469,7 +469,7 @@
       "technique": "Olio",
       "details": "Olio su Tela — 150 x 100 cm",
       "description": "",
-      "image": "Images/Signum rediit 0-PHOBIA - SPACE 03.PNG",
+      "image": "Images/Olio/Signum rediit 0-PHOBIA - SPACE 03.PNG",
       "visible": true
     },
     {
@@ -479,7 +479,7 @@
       "technique": "Olio",
       "details": "Olio su Tela — 150 x 100 cm",
       "description": "",
-      "image": "Images/Signum rediit retinae 01.PNG",
+      "image": "Images/Olio/Signum rediit retinae 01.PNG",
       "visible": true
     },
     {
@@ -489,7 +489,7 @@
       "technique": "Olio",
       "details": "Olio su Tela — 70 x 40 cm",
       "description": "",
-      "image": "Images/Suspensio 02.PNG",
+      "image": "Images/Olio/Suspensio 02.PNG",
       "visible": true
     },
     {
@@ -499,7 +499,7 @@
       "technique": "Olio",
       "details": "Olio su Cartone — 100 x 70 cm",
       "description": "",
-      "image": "Images/Tene rem-SPIN-OFF CRT DAYS mind run.PNG",
+      "image": "Images/Olio/Tene rem-SPIN-OFF CRT DAYS mind run.PNG",
       "visible": true
     },
     {
@@ -509,7 +509,7 @@
       "technique": "Olio",
       "details": "Olio su Tela — 50 x 50 cm",
       "description": "",
-      "image": "Images/Veritas.PNG",
+      "image": "Images/Olio/Veritas.PNG",
       "visible": true
     },
     {
@@ -519,7 +519,7 @@
       "technique": "Matita",
       "details": "Matita su Pannello in MDF — 60 x 40 cm",
       "description": "",
-      "image": "Images/test.jpg",
+      "image": "Images/Altro/test.jpg",
       "visible": true
     },
     {
@@ -529,7 +529,7 @@
       "technique": "Olio",
       "details": "Olio su Carta — 50 x 32 cm",
       "description": "",
-      "image": "Images/test.jpg",
+      "image": "Images/Altro/test.jpg",
       "visible": true
     },
     {
@@ -539,7 +539,7 @@
       "technique": "Grafite",
       "details": "Grafite su Altro substrato — 160 x 103 cm",
       "description": "",
-      "image": "Images/test.jpg",
+      "image": "Images/Altro/test.jpg",
       "visible": true
     },
     {
@@ -549,7 +549,7 @@
       "technique": "Pigmenti",
       "details": "Pigmenti su Altro substrato — 160 x 103 cm",
       "description": "",
-      "image": "Images/test.jpg",
+      "image": "Images/Altro/test.jpg",
       "visible": true
     },
     {
@@ -559,7 +559,7 @@
       "technique": "Pastello",
       "details": "Pastello su Altro substrato — 160 x 103 cm",
       "description": "",
-      "image": "Images/test.jpg",
+      "image": "Images/Altro/test.jpg",
       "visible": true
     },
     {
@@ -569,7 +569,7 @@
       "technique": "Olio",
       "details": "Olio su Cartone — 40 x 27 cm",
       "description": "",
-      "image": "Images/test.jpg",
+      "image": "Images/Altro/test.jpg",
       "visible": true
     },
     {
@@ -579,7 +579,7 @@
       "technique": "Grafite",
       "details": "Grafite su Altro substrato — 120 x 70 cm",
       "description": "",
-      "image": "Images/test.jpg",
+      "image": "Images/Altro/test.jpg",
       "visible": true
     },
     {
@@ -589,7 +589,7 @@
       "technique": "Olio",
       "details": "Olio su Metallo — 12 x 18 cm",
       "description": "",
-      "image": "Images/test.jpg",
+      "image": "Images/Altro/test.jpg",
       "visible": true
     },
     {
@@ -599,7 +599,7 @@
       "technique": "Grafite",
       "details": "Grafite su Metallo — 62 x 40 cm",
       "description": "",
-      "image": "Images/test.jpg",
+      "image": "Images/Altro/test.jpg",
       "visible": true
     },
     {
@@ -609,7 +609,7 @@
       "technique": "Olio",
       "details": "Olio su Metallo — 40 x 30 cm",
       "description": "",
-      "image": "Images/Les Yeux sans visage Frame Black D4 Citroen G. Franju.PNG",
+      "image": "Images/Olio/Les Yeux sans visage Frame Black D4 Citroen G. Franju.PNG",
       "visible": true
     },
     {
@@ -619,7 +619,7 @@
       "technique": "Olio",
       "details": "Olio su Cartone — 40 x 30 cm",
       "description": "",
-      "image": "Images/The real Hideway.PNG",
+      "image": "Images/Olio/The real Hideway.PNG",
       "visible": true
     },
     {
@@ -629,7 +629,7 @@
       "technique": "Olio",
       "details": "Olio su Cartone — 74 x 54 cm",
       "description": "",
-      "image": "Images/I know when I arrive on set.PNG",
+      "image": "Images/Olio/I know when I arrive on set.PNG",
       "visible": true
     },
     {
@@ -639,7 +639,7 @@
       "technique": "Olio",
       "details": "Olio su Legno — 200 x 120 cm",
       "description": "",
-      "image": "Images/Funny thing is that you can be there.PNG",
+      "image": "Images/Olio/Funny thing is that you can be there.PNG",
       "visible": true
     },
     {
@@ -649,7 +649,7 @@
       "technique": "Inchiostro",
       "details": "Inchiostro su Vetro — 70 x 40 cm",
       "description": "",
-      "image": "Images/Blue pixel.PNG",
+      "image": "Images/Pigmenti/Blue pixel.PNG",
       "visible": true
     },
     {
@@ -659,7 +659,7 @@
       "technique": "Olio",
       "details": "Olio su Cartone — 104 x 71 cm",
       "description": "",
-      "image": "Images/Urbana graffiti.PNG",
+      "image": "Images/Olio/Urbana graffiti.PNG",
       "visible": true
     },
     {
@@ -669,7 +669,7 @@
       "technique": "Olio",
       "details": "Olio su Cartone — 106 x 72 cm",
       "description": "",
-      "image": "Images/Matrei domus-NUCLEAR BASS TONE.PNG",
+      "image": "Images/Olio/Matrei domus-NUCLEAR BASS TONE.PNG",
       "visible": true
     },
     {
@@ -679,7 +679,7 @@
       "technique": "Olio",
       "details": "Olio su Cartone — 110 x 74 cm",
       "description": "",
-      "image": "Images/Versus-SELF-CENTRED.PNG",
+      "image": "Images/Olio/Versus-SELF-CENTRED.PNG",
       "visible": true
     },
     {
@@ -689,7 +689,7 @@
       "technique": "Olio",
       "details": "Olio su Cartone — 105 x 75 cm",
       "description": "",
-      "image": "Images/Sine noctis-Feat. from AFTER LIFE.PNG",
+      "image": "Images/Olio/Sine noctis-Feat. from AFTER LIFE.PNG",
       "visible": true
     },
     {
@@ -699,7 +699,7 @@
       "technique": "Olio",
       "details": "Olio su Cartone — 109 x 70 cm",
       "description": "",
-      "image": "Images/Dirimente.PNG",
+      "image": "Images/Olio/Dirimente.PNG",
       "visible": true
     },
     {
@@ -709,7 +709,7 @@
       "technique": "Aerografo",
       "details": "Aerografo su Cartone — 100 x 80 cm",
       "description": "",
-      "image": "Images/test.jpg",
+      "image": "Images/Altro/test.jpg",
       "visible": true
     },
     {
@@ -719,7 +719,7 @@
       "technique": "Olio",
       "details": "Olio su Tela — 40 x 70 cm",
       "description": "",
-      "image": "Images/Suspensio-CRASHING DOWN FRAME.PNG",
+      "image": "Images/Olio/Suspensio-CRASHING DOWN FRAME.PNG",
       "visible": true
     },
     {
@@ -729,7 +729,7 @@
       "technique": "Olio",
       "details": "Olio su Tela — 150 x 100 cm",
       "description": "",
-      "image": "Images/Signum rediit retinae 02.PNG",
+      "image": "Images/Olio/Signum rediit retinae 02.PNG",
       "visible": true
     },
     {
@@ -739,7 +739,7 @@
       "technique": "Grafite",
       "details": "Grafite su Tavola — 59,7 x 30,5 cm",
       "description": "",
-      "image": "Images/test.jpg",
+      "image": "Images/Altro/test.jpg",
       "visible": true
     },
     {
@@ -749,7 +749,7 @@
       "technique": "Olio",
       "details": "Olio su lamina, argilla e supporto in rete metallica — 149,9 x 100,3 cm",
       "description": "",
-      "image": "Images/test.jpg",
+      "image": "Images/Altro/test.jpg",
       "visible": true
     },
     {
@@ -759,7 +759,7 @@
       "technique": "Olio",
       "details": "Olio su lamina, argilla e supporto in rete metallica — 39,4 x 69,9 cm",
       "description": "",
-      "image": "Images/test.jpg",
+      "image": "Images/Altro/test.jpg",
       "visible": true
     },
     {
@@ -769,7 +769,7 @@
       "technique": "Olio",
       "details": "Olio su lamina, argilla e supporto in rete metallica — 69,9 x 39,4 cm",
       "description": "",
-      "image": "Images/test.jpg",
+      "image": "Images/Altro/test.jpg",
       "visible": true
     }
   ],
