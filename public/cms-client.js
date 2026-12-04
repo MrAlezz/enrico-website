@@ -1,15 +1,6 @@
 (function(){
   'use strict';
   const esc = s => String(s ?? '').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const safeExternalUrl = value => {
-    if(typeof value!=='string') return '';
-    try {
-      const url=new URL(value);
-      return url.protocol==='https:' ? url.href : '';
-    } catch {
-      return '';
-    }
-  };
   const localized = (english, italian) => window.SITE_I18N
     ? window.SITE_I18N.text(english, italian)
     : english;
@@ -23,6 +14,18 @@
   const unavailable = 'Non disponibile';
   const artworkInfoValue = (work, key) => {
     const value = work.artworkInfo?.[key];
+    if (typeof value === 'string') return value.trim() || unavailable;
+    if (value && typeof value.en === 'string') return value.en.trim() || unavailable;
+    return unavailable;
+  };
+  const artworkLicenseValue = (work, key) => {
+    const value = work.artworkInfo?.imageLicense?.[key];
+    if (typeof value === 'string') return value.trim() || unavailable;
+    if (value && typeof value.en === 'string') return value.en.trim() || unavailable;
+    return unavailable;
+  };
+  const artworkLicensePermission = (work, key) => {
+    const value = work.artworkInfo?.imageLicense?.permissions?.[key];
     if (typeof value === 'string') return value.trim() || unavailable;
     if (value && typeof value.en === 'string') return value.en.trim() || unavailable;
     return unavailable;
@@ -71,6 +74,12 @@
     return window.SITE_I18N?.language === 'it'
       ? 'Opera originale realizzata dall’artista.'
       : 'An original artwork created by the artist.';
+  };
+  const styleDescriptions = {
+    Figurative: ['Recognizable subjects and forms provide a point of reference for the viewer.', 'Soggetti e forme riconoscibili offrono un riferimento a chi guarda.'],
+    Hyperrealism: ['Highly detailed imagery approaches the clarity and precision of a photograph.', 'Immagini ricche di dettagli si avvicinano alla nitidezza e precisione fotografica.'],
+    'Land Art': ['The landscape and natural materials become an integral part of the artistic work.', 'Il paesaggio e i materiali naturali diventano parte integrante dell’opera.'],
+    Surrealism: ['Unexpected combinations of images create a dreamlike world beyond ordinary logic.', 'Accostamenti inattesi creano un mondo onirico, oltre la logica quotidiana.']
   };
   const workDetails = details => {
     if (!details || !window.SITE_I18N || window.SITE_I18N.language === 'it') return details || '';
@@ -207,26 +216,60 @@
     const details=workDetails(work.details);
     const category=window.SITE_I18N ? window.SITE_I18N.category(work.category,work.technique) : work.technique||work.category;
     const description=workDescription(work);
-    const sourceUrl=safeExternalUrl(work.sourceUrl);
     const url=location.href;
     const classification=artworkInfoValue(work, 'classification');
+    const artist=artworkInfoValue(work, 'artist');
+    const year=artworkInfoValue(work, 'year');
+    const medium=artworkInfoValue(work, 'medium');
+    const styles=Array.isArray(work.artworkInfo?.styles) ? work.artworkInfo.styles : [];
+    const styleLanguage=window.SITE_I18N?.language==='it'?'it':'en';
+    const licensePrice=artworkLicenseValue(work,'price');
+    const licenseType=artworkLicenseValue(work,'type');
+    const licenseDimensions=artworkLicenseValue(work,'fileDimensions');
+    const licenseUsage=artworkLicenseValue(work,'usage');
+    const availability=artworkInfoValue(work,'availability');
+    const licensePermissions=[
+      ['Worldwide use','Uso mondiale','worldwide'],
+      ['Multi-support use','Uso su più supporti','multiSupport'],
+      ['Any media','Qualsiasi tipo di media','anyMedia'],
+      ['Resale rights','Rivendita','reselling'],
+      ['Maximum prints','Numero massimo di stampe','maxPrints'],
+      ['Products for sale','Prodotti in vendita','productsSale'],
+      ['Immediate download','Download immediato','instantDownload'],
+      ['Restrictions','Restrizioni','restrictions']
+    ];
+    const licensePermissionMarkup=licensePermissions.map(([en,it,key])=>`<div><dt>${esc(localized(en,it))}</dt><dd>${esc(artworkLicensePermission(work,key))}</dd></div>`).join('');
+    const artistBio=window.SITE_I18N?.language==='it'
+      ? Array.isArray(content.site?.aboutBio)?content.site.aboutBio[0]||'':''
+      : 'Italian artist Enrico Vucemillo, also known as Vuce, works across contemporary painting, material experimentation and philosophical inquiry.';
+    const relatedWorks=(content.works||[])
+      .filter(item=>item.id!==work.id&&item.visible!==false)
+      .sort((a,b)=>Number(b.category===work.category)-Number(a.category===work.category))
+      .slice(0,4);
     const descriptionText=description||`${title} — ${category}${details?`, ${details}`:''}.`;
     container.innerHTML=`<article class="artwork-detail">
       <div class="artwork-detail__main">
         <a class="artwork-back" href="artworks.html">← ${esc(localized('All artworks', 'Tutte le opere'))}</a>
-        <p class="panel__eyebrow">${esc(category)}</p>
-        <h1 class="panel__title">${esc(title)}</h1>
-        <p class="panel__sub">${esc(details)}</p>
+        <p class="panel__eyebrow">${esc(artist)}</p>
+        <h1 class="panel__title">${esc(title)} ${year!==unavailable?`<span class="artwork-detail__year">(${esc(year)})</span>`:''}</h1>
+        <p class="panel__sub">${esc(medium)}</p>
         <div class="artwork-detail__image"><img src="${esc(image)}" alt="${esc(title)}"><button class="artwork-zoom" type="button" aria-label="${esc(localized('Enlarge artwork', 'Ingrandisci opera'))}">+</button></div>
       </div>
       <aside class="artwork-detail__side">
-        <h2>${esc(localized('Custom licences', 'Licenze personalizzate'))}</h2>
+        <p class="artwork-detail__availability">${esc(availability)}</p>
+        <h2>${esc(localized('Image licence details', 'Dettagli licenza immagine'))}</h2>
         <p>${esc(localized('If your usage is not covered by a standard licence, please contact us for a custom licence.', 'Se l’uso richiesto non rientra nella licenza standard, contattaci per una licenza personalizzata.'))}</p>
         <a class="artwork-license-contact" href="index.html#contatti">${esc(localized('Contact us', 'Contattaci'))}</a>
-        <button class="artwork-image-bank" type="button" data-share-url="${esc(url)}">${esc(localized('Art image bank', 'Banca immagini'))}</button>
+        <dl class="artwork-license-facts">
+          <div><dt>${esc(localized('Licence type', 'Tipo di licenza'))}</dt><dd>${esc(licenseType)}</dd></div>
+          <div><dt>${esc(localized('Licence price', 'Prezzo licenza'))}</dt><dd>${esc(licensePrice)}</dd></div>
+          <div><dt>${esc(localized('Image dimensions', 'Dimensioni immagine'))}</dt><dd>${esc(licenseDimensions)}</dd></div>
+          <div><dt>${esc(localized('Usage', 'Utilizzo'))}</dt><dd>${esc(licenseUsage)}</dd></div>
+          ${licensePermissionMarkup}
+        </dl>
+        <button class="artwork-image-bank" type="button" data-share-url="${esc(url)}">${esc(localized('View image', 'Visualizza immagine'))}</button>
         <div class="artwork-detail__actions">
           <button class="artwork-share" type="button" data-share-url="${esc(url)}">${esc(localized('Share artwork', 'Condividi opera'))}</button>
-          ${sourceUrl?`<a class="artwork-share" href="${esc(sourceUrl)}" target="_blank" rel="noopener noreferrer">${esc(localized('Source: ArtMajeur listing', 'Fonte: scheda ArtMajeur'))}</a>`:''}
         </div>
       </aside>
     </article>
@@ -238,12 +281,37 @@
           <p>${esc(description || unavailable)}</p>
         </div>
         <dl class="artwork-about__facts">
+          <div><dt>ARTIST</dt><dd>${esc(artist)}</dd></div>
+          <div><dt>YEAR</dt><dd>${esc(year)}</dd></div>
+          <div><dt>MEDIUM</dt><dd>${esc(medium)}</dd></div>
           <div><dt>CLASSIFICATION</dt><dd>${esc(classification)}<p class="artwork-about__fact-description">${esc(classificationDescription(classification))}</p></dd></div>
           <div><dt>TECHNIQUES</dt><dd>${artworkTechniques(work)}<p class="artwork-about__fact-description">${esc(artworkTechniqueDescriptions(work))}</p></dd></div>
           <div><dt>DIMENSIONS</dt><dd>${esc(artworkInfoValue(work, 'dimensions'))}</dd></div>
           <div><dt>FRAMING</dt><dd>${esc(artworkInfoValue(work, 'framing'))}</dd></div>
+          <div><dt>AVAILABILITY</dt><dd>${esc(availability)}</dd></div>
         </dl>
       </div>
+      <div class="artwork-about__styles">
+        <h3>${esc(localized('Classification, techniques & styles', 'Classificazione, tecniche e stili'))}</h3>
+        ${styles.length
+          ? `<ul>${styles.map(style=>{const name=style[styleLanguage]||style.en||unavailable;const explanation=styleDescriptions[style.en]?.[styleLanguage]||unavailable;return `<li><strong>${esc(name)}</strong><span>${esc(explanation)}</span></li>`;}).join('')}</ul>`
+          : `<p>${esc(unavailable)}</p>`}
+      </div>
+    </section>
+    <section class="artwork-artist" aria-labelledby="artworkArtistTitle">
+      <h2 id="artworkArtistTitle">${esc(localized('About the artist', 'Informazioni sull’artista'))}</h2>
+      <p>${esc(artistBio||unavailable)}</p>
+      <a href="about.html">${esc(localized('View artist profile', 'Vai al profilo dell’artista'))} ↗</a>
+    </section>
+    <section class="artwork-related" aria-labelledby="artworkRelatedTitle">
+      <h2 id="artworkRelatedTitle">${esc(localized('More works from Vuce', 'Altre opere di Vuce'))}</h2>
+      <div class="artwork-related__grid">
+        ${relatedWorks.map(item=>`<a class="artwork-related__card" href="artwork.html?id=${encodeURIComponent(item.id)}">
+          ${item.image?`<img src="${esc(item.image)}" alt="${esc(item.title)}" loading="lazy">`:''}
+          <span>${esc(item.title)}</span>
+        </a>`).join('')}
+      </div>
+      <a class="artwork-related__all" href="artworks.html">${esc(localized('View all artworks', 'Tutte le opere'))} ↗</a>
     </section>`;
     document.title=`${title} — #ENRICO.`;
     const metaDescription=document.querySelector('meta[name="description"]');

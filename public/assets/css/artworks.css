@@ -973,6 +973,13 @@ button:hover .icon-inline {
   font-weight: 600;
 }
 
+.artwork-detail__availability {
+  color: var(--text-muted);
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
 .artwork-detail__side p {
   max-width: 32ch;
   margin: 0 0 0.9rem;
@@ -1028,6 +1035,14 @@ button:hover .icon-inline {
   text-transform: uppercase;
 }
 
+.artwork-detail__year {
+  color: var(--text-muted);
+  font-family: var(--font-sans);
+  font-size: 0.62em;
+  font-weight: 300;
+  white-space: nowrap;
+}
+
 .artwork-detail__main .panel__sub {
   margin-bottom: 1.5rem;
   color: var(--text-muted);
@@ -1043,6 +1058,32 @@ button:hover .icon-inline {
   align-items: center;
   gap: 1rem 1.5rem;
   margin-top: 1rem;
+}
+
+.artwork-license-facts {
+  margin: 1.25rem 0 0;
+  padding-top: 0.25rem;
+  border-top: 1px solid var(--border-color);
+}
+
+.artwork-license-facts > div {
+  padding: 0.65rem 0 0.5rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.artwork-license-facts dt {
+  margin-bottom: 0.25rem;
+  color: var(--text-muted);
+  font-size: 0.65rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.artwork-license-facts dd {
+  margin: 0;
+  color: var(--text-main);
+  font-size: 0.8rem;
+  line-height: 1.45;
 }
 
 .artwork-about {
@@ -1108,6 +1149,122 @@ button:hover .icon-inline {
   color: var(--text-muted);
   font-size: 0.82rem;
   line-height: 1.6;
+}
+
+.artwork-about__styles {
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border-color);
+}
+
+.artwork-about__styles h3 {
+  margin: 0 0 1rem;
+  color: var(--text-muted);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.artwork-about__styles ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.artwork-about__styles li {
+  display: grid;
+  gap: 0.3rem;
+  max-width: 22rem;
+  padding: 0.75rem 0.9rem;
+  border: 1px solid var(--border-color);
+}
+
+.artwork-about__styles li strong {
+  color: var(--text-main);
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.artwork-about__styles li span,
+.artwork-about__styles > p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.76rem;
+  line-height: 1.5;
+}
+
+.artwork-artist,
+.artwork-related {
+  margin-top: clamp(2.5rem, 6vw, 4rem);
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border-color);
+}
+
+.artwork-artist h2,
+.artwork-related h2 {
+  margin: 0 0 1rem;
+  font-family: var(--font-sans);
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.artwork-artist p {
+  max-width: 70ch;
+  margin: 0 0 0.8rem;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+.artwork-artist > a,
+.artwork-related__all {
+  color: var(--text-main);
+  font-size: 0.85rem;
+  text-decoration: underline;
+  text-decoration-color: var(--border-light);
+  text-underline-offset: 4px;
+}
+
+.artwork-artist > a:hover,
+.artwork-related__all:hover {
+  color: var(--accent-crema);
+  text-decoration-color: var(--accent-crema);
+}
+
+.artwork-related__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.artwork-related__card {
+  min-width: 0;
+  color: var(--text-main);
+  text-decoration: none;
+}
+
+.artwork-related__card img {
+  display: block;
+  width: 100%;
+  height: clamp(140px, 18vw, 230px);
+  margin-bottom: 0.65rem;
+  background: #000;
+  object-fit: cover;
+}
+
+.artwork-related__card span {
+  display: block;
+  font-size: 0.82rem;
+  line-height: 1.4;
+}
+
+.artwork-related__card:hover span {
+  color: var(--accent-crema);
 }
 
 .artwork-about__facts dt {
@@ -1202,6 +1359,10 @@ button:hover .icon-inline {
   .artwork-about__grid {
     grid-template-columns: 1fr;
     gap: 2rem;
+  }
+
+  .artwork-related__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .artwork-detail__image {
