@@ -15,6 +15,10 @@
   const markDirty = () => { dirty=true; $('#saveStatus').textContent='● Modifiche da pubblicare'; $('#saveStatus').style.color='#d9bd8a'; };
   const setClean = () => { dirty=false; $('#saveStatus').textContent='● Salvato su GitHub'; $('#saveStatus').style.color='var(--green)'; };
   const slug = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+  const emptyArtworkInfo = () => {
+    const unavailable = {en:'Non disponibile',it:'Non disponibile'};
+    return {classification:{...unavailable},techniques:{...unavailable},dimensions:{...unavailable},framing:{...unavailable}};
+  };
   function showPage(name){ document.querySelectorAll('.page').forEach(p=>p.classList.toggle('hidden',p.id!=='page-'+name)); document.querySelectorAll('.nav').forEach(b=>b.classList.toggle('active',b.dataset.page===name)); $('#pageName').textContent=({overview:'Panoramica',works:'Artworks',home:'Home',about:'About',settings:'Impostazioni'})[name]; }
   function refreshStats(){ $('#worksCount').textContent=data.works.length; $('#statWorks').textContent=data.works.length; $('#statSections').textContent=data.aboutSections.length; }
   function renderWorks(filter=''){
@@ -30,7 +34,8 @@
       <label>Titolo<input id="wTitle" value="${esc(w.title)}"></label>
       <div class="form-grid"><label>Categoria<select id="wCategory"><option value="olio">Olio</option><option value="grafite">Grafite</option><option value="aerografo">Aerografo</option><option value="pigmenti">Pigmenti</option><option value="altro">Altro</option></select></label><label>Tecnica / Etichetta<input id="wTechnique" value="${esc(w.technique)}"></label></div>
       <label>Dettagli tecnici<input id="wDetails" value="${esc(w.details)}" placeholder="Olio su tela — 120 x 140 cm"></label>
-      <label>Descrizione<textarea id="wDescription" rows="3">${esc(w.description)}</textarea></label>
+      <label>Descrizione (English)<textarea id="wDescription" rows="3">${esc(w.description)}</textarea></label>
+      <label>Descrizione (Italiano)<textarea id="wDescriptionIt" rows="3">${esc(w.descriptionIt)}</textarea></label>
       <label>Immagine (percorso o URL)<input id="wImage" value="${esc(w.image)}" placeholder="Images/Olio/nome-opera.webp"></label>
       <label>Carica una nuova immagine<input id="wUpload" type="file" accept="image/png,image/jpeg,image/webp,image/gif"></label>
       ${w.image?`<img class="image-preview" id="imagePreview" src="${esc(w.image)}" alt="Anteprima">`:'<div id="imagePreview" class="image-preview" style="display:grid;place-items:center;color:#777">Nessuna immagine</div>'}
@@ -41,10 +46,10 @@
     $('#closeEditor').onclick=()=>{$('#workEditor').innerHTML='<div class="empty-editor"><span>▧</span><h3>Seleziona un\'opera</h3><p>Scegli un elemento dalla lista oppure creane uno nuovo.</p></div>';activeWorkId=null;renderWorks($('#workSearch').value);};
     $('#wImage').addEventListener('input',()=>{const p=$('#imagePreview');p.outerHTML=`<img class="image-preview" id="imagePreview" src="${esc($('#wImage').value)}" alt="Anteprima">`;});
     $('#wUpload').addEventListener('change',async e=>{const file=e.target.files[0];if(!file)return;if(file.size>8*1024*1024){toast('Immagine troppo grande (max 8 MB)');return;}try{toast('Caricamento immagine su GitHub...');const b64=await fileToBase64(file);const safe=file.name.normalize('NFD').replace(/[^a-zA-Z0-9._-]/g,'-');const folders={olio:'Olio',grafite:'Grafite',aerografo:'Aerografo',pigmenti:'Pigmenti',altro:'Altro'};const folder=folders[$('#wCategory').value]||'Altro';const filename=`${Date.now()}-${safe}`;const path=`public/Images/${folder}/${filename}`;await putFile(path,b64,`CMS: carica immagine ${safe}`);const url=`Images/${folder}/${filename}`;$('#wImage').value=url;$('#imagePreview').src=url;toast('Immagine caricata su GitHub');markDirty();}catch(err){toast(err.message);}});
-    $('#applyWork').onclick=()=>{w.title=$('#wTitle').value.trim()||'Senza titolo';w.category=$('#wCategory').value;w.technique=$('#wTechnique').value;w.details=$('#wDetails').value;w.description=$('#wDescription').value;w.image=$('#wImage').value;w.visible=$('#wVisible').checked;const featured=data.featuredWorkIds.includes(w.id);if($('#wFeatured').checked&&!featured)data.featuredWorkIds.push(w.id);if(!$('#wFeatured').checked&&featured)data.featuredWorkIds=data.featuredWorkIds.filter(x=>x!==w.id);markDirty();renderWorks($('#workSearch').value);toast('Opera aggiornata. Premi Pubblica.');};
+    $('#applyWork').onclick=()=>{w.title=$('#wTitle').value.trim()||'Senza titolo';w.category=$('#wCategory').value;w.technique=$('#wTechnique').value;w.details=$('#wDetails').value;w.description=$('#wDescription').value;w.descriptionIt=$('#wDescriptionIt').value;w.image=$('#wImage').value;w.visible=$('#wVisible').checked;const featured=data.featuredWorkIds.includes(w.id);if($('#wFeatured').checked&&!featured)data.featuredWorkIds.push(w.id);if(!$('#wFeatured').checked&&featured)data.featuredWorkIds=data.featuredWorkIds.filter(x=>x!==w.id);markDirty();renderWorks($('#workSearch').value);toast('Opera aggiornata. Premi Pubblica.');};
     $('#deleteWork').onclick=()=>{if(!confirm('Eliminare definitivamente questa opera?'))return;data.works=data.works.filter(x=>x.id!==w.id);data.featuredWorkIds=data.featuredWorkIds.filter(x=>x!==w.id);activeWorkId=null;$('#workEditor').innerHTML='<div class="empty-editor"><span>▧</span><h3>Opera eliminata</h3></div>';markDirty();renderWorks($('#workSearch').value);refreshStats();};
   }
-  function newWork(){const id='work-'+slug('nuova-opera-'+Date.now());const w={id,title:'Nuova opera',category:'olio',technique:'Olio',details:'',description:'',image:'',featured:false,visible:true};data.works.unshift(w);activeWorkId=id;renderWorks($('#workSearch').value);editWork(id);markDirty();}
+  function newWork(){const id='work-'+slug('nuova-opera-'+Date.now());const w={id,title:'Nuova opera',category:'olio',technique:'Olio',details:'',description:'',descriptionIt:'',artworkInfo:emptyArtworkInfo(),image:'',featured:false,visible:true};data.works.unshift(w);activeWorkId=id;renderWorks($('#workSearch').value);editWork(id);markDirty();}
   function fillForms(){
     $('#homeTitle').value=data.site.homeTitle||'';$('#homeSubtitle').value=data.site.homeSubtitle||'';$('#contactEmail').value=data.site.contactEmail||'';
     $('#aboutName').value=data.site.aboutName||'';$('#aboutBio').value=(data.site.aboutBio||[]).join('\n\n');

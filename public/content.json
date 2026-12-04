@@ -18,9 +18,29 @@
       "category": "olio",
       "technique": "Olio",
       "details": "Olio su Tela — 56 x 30 cm",
-      "description": "",
+      "description": "Memory becomes the point of departure, turning the work toward a place and a time once shared.",
       "image": "Images/Olio/Visus.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "La memoria diventa il punto di partenza e riporta l’opera verso un luogo e un tempo condivisi.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/14267435/visus",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Oil / Charcoal / Chalk / Graphite on Canvas",
+          "it": "Pittura, Olio / Carbone / Gesso / Grafite su Tela"
+        },
+        "dimensions": {
+          "en": "Height 56 cm, Width 30 cm",
+          "it": "Altezza 56 cm, larghezza 30 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-structure-deck",
@@ -28,9 +48,29 @@
       "category": "olio",
       "technique": "Olio",
       "details": "Olio su Altro substrato — 30 x 20 cm",
-      "description": "",
+      "description": "The frame is treated as something being built, its structure shaped by the rhythm of a dance yet to come.",
       "image": "Images/Olio/Structure deck.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "La cornice è trattata come una struttura in costruzione, modellata dal ritmo di una danza ancora da venire.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/15356440/structure-deck",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Oil / Ink on Other substrate",
+          "it": "Pittura, Olio / Inchiostro su Altro supporto"
+        },
+        "dimensions": {
+          "en": "Height 30 cm, Width 20 cm",
+          "it": "Altezza 30 cm, larghezza 20 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-thierry-de-martel",
@@ -38,9 +78,29 @@
       "category": "olio",
       "technique": "Olio",
       "details": "Olio su Metallo — 30 x 20 cm",
-      "description": "",
+      "description": "Thought is imagined as a wave moving through the brain, connecting mental activity with the changing rhythm of perception.",
       "image": "Images/Olio/Thierry de Martel.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "Il pensiero è immaginato come un’onda che attraversa il cervello, legando l’attività mentale al ritmo mutevole della percezione.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/15356344/thierry-de-martel",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Oil / Graphite on Metal",
+          "it": "Pittura, Olio / Grafite su Metallo"
+        },
+        "dimensions": {
+          "en": "Height 30 cm, Width 20 cm",
+          "it": "Altezza 30 cm, larghezza 20 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-super",
@@ -48,9 +108,29 @@
       "category": "olio",
       "technique": "Olio",
       "details": "Olio su Cartone — 105 x 72 cm",
-      "description": "",
+      "description": "An unexpected journey becomes a reflection on trust and orientation, when travelling together means moving without a clear view of the road.",
       "image": "Images/Olio/Super.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "Un viaggio inatteso diventa una riflessione sulla fiducia e sull’orientamento, quando procedere insieme significa non vedere chiaramente la strada.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/14314481/super",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Oil / Graphite / Conté / Pigments on Cardboard",
+          "it": "Pittura, Olio / Grafite / Conté / Pigmenti su Cartone"
+        },
+        "dimensions": {
+          "en": "Height 104 cm, Width 72 cm",
+          "it": "Altezza 104 cm, larghezza 72 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-altum-heavy-beat",
@@ -58,9 +138,29 @@
       "category": "olio",
       "technique": "Olio",
       "details": "Olio su Cartone — 110 x 75 cm",
-      "description": "",
+      "description": "Deep blue becomes a setting for encountering oneself, as if the image were a memory observed from within.",
       "image": "Images/Olio/Altum-HEAVY BEAT.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "Il blu profondo diventa lo scenario di un incontro con sé stessi, come un ricordo osservato dall’interno.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/14294828/altum-heavy-beat",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Oil / Charcoal / Chalk / Graphite / Pigments on Cardboard",
+          "it": "Pittura, Olio / Carbone / Gesso / Grafite / Pigmenti su Cartone"
+        },
+        "dimensions": {
+          "en": "Height 110 cm, Width 74 cm",
+          "it": "Altezza 110 cm, larghezza 74 cm"
+        },
+        "framing": {
+          "en": "This artwork is framed",
+          "it": "Opera incorniciata"
+        }
+      }
     },
     {
       "id": "work-intra-fluctus",
@@ -68,9 +168,29 @@
       "category": "olio",
       "technique": "Olio",
       "details": "Olio su Cartone — 110 x 72 cm",
-      "description": "",
+      "description": "The image moves above and beneath the waves, then opens onto another depth beyond the water.",
       "image": "Images/Olio/Intra fluctus-MIND ABYSS.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "L’immagine si muove sopra e sotto le onde, aprendosi poi a una profondità diversa oltre l’acqua.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/14314415/intra-fluctus-mind-abyss",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Oil / Graphite / Pigments on Cardboard",
+          "it": "Pittura, Olio / Grafite / Pigmenti su Cartone"
+        },
+        "dimensions": {
+          "en": "Height 110 cm, Width 72 cm",
+          "it": "Altezza 110 cm, larghezza 72 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-festina-lente",
@@ -78,9 +198,29 @@
       "category": "olio",
       "technique": "Olio",
       "details": "Olio su Cartone — 100 x 70 cm",
-      "description": "",
+      "description": "The call to make haste slowly meets a desire to step beyond one’s own image, balancing restraint with release.",
       "image": "Images/Olio/Festina lente- DEEP SEROTONALITY.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "L’invito ad affrettarsi lentamente incontra il desiderio di andare oltre la propria immagine, tra misura e liberazione.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/14274188/festina-lente-deep-serotonality",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Oil / Charcoal / Chalk / Graphite / Pigments on Cardboard",
+          "it": "Pittura, Olio / Carbone / Gesso / Grafite / Pigmenti su Cartone"
+        },
+        "dimensions": {
+          "en": "Height 100 cm, Width 70 cm",
+          "it": "Altezza 100 cm, larghezza 70 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-urbe",
@@ -88,9 +228,29 @@
       "category": "grafite",
       "technique": "Grafite",
       "details": "Grafite su Cartone — 100 x 74 cm",
-      "description": "",
+      "description": "A morning passage through the city frames the ordinary journey home as a moment of attention and return.",
       "image": "Images/Grafite/Urbe-SOLID WORKOUT.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "Un percorso mattutino in città trasforma il consueto rientro a casa in un momento di attenzione e ritorno.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/14282105/urbe-solid-workout",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Graphite / Oil / Pigments on Cardboard",
+          "it": "Pittura, Grafite / Olio / Pigmenti su Cartone"
+        },
+        "dimensions": {
+          "en": "Height 100 cm, Width 73 cm",
+          "it": "Altezza 100 cm, larghezza 73 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-mediolanum",
@@ -98,9 +258,29 @@
       "category": "grafite",
       "technique": "Grafite",
       "details": "Grafite su Legno — 120 x 70 cm",
-      "description": "",
+      "description": "Milan appears in the early morning as a city to rediscover, with its familiar forms receding into a quiet game of hide-and-seek.",
       "image": "Images/Grafite/Mediolanum-Milano-HIDE AND SEEK.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "Milano appare al mattino presto come una città da riscoprire, mentre le sue forme familiari si nascondono in un gioco silenzioso.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/14337860/mediolanum-milano-hide-and-seek",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Graphite / Charcoal / Pigments on Wood",
+          "it": "Pittura, Grafite / Carbone / Pigmenti su Legno"
+        },
+        "dimensions": {
+          "en": "Height 119 cm, Width 70 cm",
+          "it": "Altezza 119 cm, larghezza 70 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-judex",
@@ -108,9 +288,29 @@
       "category": "grafite",
       "technique": "Grafite",
       "details": "Grafite su Cartone — 35 x 25 cm",
-      "description": "",
+      "description": "The work questions what counts as normal, weighing familiar appearances against behaviour and the expectations attached to both.",
       "image": "Images/Grafite/Judex (everything with normal appearances).PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "L’opera interroga ciò che consideriamo normale, mettendo a confronto l’apparenza familiare, il comportamento e le aspettative legate a entrambi.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/15362536/judex-everything-with-normal-appearances",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Graphite / Charcoal / Oil on Cardboard",
+          "it": "Pittura, Grafite / Carbone / Olio su Cartone"
+        },
+        "dimensions": {
+          "en": "Height 35 cm, Width 24 cm",
+          "it": "Altezza 35 cm, larghezza 24 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-second-floor",
@@ -118,9 +318,29 @@
       "category": "grafite",
       "technique": "Grafite",
       "details": "Grafite su Carta — 30 x 21 cm",
-      "description": "",
+      "description": "A reflection on how aesthetic objects take part in shaping the world as we perceive it.",
       "image": "Images/Grafite/Second floor.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "Una riflessione sul modo in cui gli oggetti estetici contribuiscono a formare il mondo che percepiamo.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/15293629/second-floor",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Graphite / Pencil / Oil on Paper",
+          "it": "Pittura, Grafite / Matita / Olio su Carta"
+        },
+        "dimensions": {
+          "en": "Height 30 cm, Width 21 cm",
+          "it": "Altezza 30 cm, larghezza 21 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-heart-sequence",
@@ -128,9 +348,29 @@
       "category": "aerografo",
       "technique": "Aerografo",
       "details": "Aerografo su Legno — 220 x 120 cm",
-      "description": "",
+      "description": "A morning run by the sea brings rhythm and movement together, following the pulse suggested by the title.",
       "image": "Images/Aerografo/Heart sequence.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "Una corsa mattutina sul mare unisce ritmo e movimento, seguendo la pulsazione evocata dal titolo.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/14414600/heart-sequence",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Airbrush / Chalk / Graphite / Oil on Wood",
+          "it": "Pittura, Aerografo / Gesso / Grafite / Olio su Legno"
+        },
+        "dimensions": {
+          "en": "Height 220 cm, Width 119 cm",
+          "it": "Altezza 220 cm, larghezza 119 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-greek-statue-sunrise",
@@ -138,9 +378,29 @@
       "category": "aerografo",
       "technique": "Aerografo",
       "details": "Aerografo su Altro substrato — 220 x 140 cm",
-      "description": "",
+      "description": "Morning light gives a classical figure a human presence, connecting the enduring image of a statue with freedom from fear.",
       "image": "Images/Aerografo/Greek statue at sunrise-Statuam lux-FREEDOM OF FEAR.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "La luce del mattino dona presenza umana a una figura classica, legando l’immagine duratura della statua alla libertà dalla paura.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/14351180/greek-statue-at-sunrise-statuam-lux-freedom-of-fear",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Airbrush / Charcoal / Chalk / Graphite / Oil / Pigments on Other substrate",
+          "it": "Pittura, Aerografo / Carbone / Gesso / Grafite / Olio / Pigmenti su Altro supporto"
+        },
+        "dimensions": {
+          "en": "Height 220 cm, Width 140 cm",
+          "it": "Altezza 220 cm, larghezza 140 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-thats-got-your-back",
@@ -148,9 +408,29 @@
       "category": "pigmenti",
       "technique": "Pigmenti",
       "details": "Pigmenti su Cartone — 70 x 50 cm",
-      "description": "",
+      "description": "A playful look at the unspoken rules around smiling, considering how an expression can reveal as much as it conceals.",
       "image": "Images/Pigmenti/That’s got your back.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "Uno sguardo giocoso alle regole non scritte del sorriso, per osservare quanto un’espressione possa rivelare o nascondere.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/14606414/that-s-got-your-back",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Pigments / Chalk / Oil on Cardboard",
+          "it": "Pittura, Pigmenti / Gesso / Olio su Cartone"
+        },
+        "dimensions": {
+          "en": "Height 70 cm, Width 50 cm",
+          "it": "Altezza 70 cm, larghezza 50 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-cognito",
@@ -158,9 +438,29 @@
       "category": "pigmenti",
       "technique": "Pigmenti",
       "details": "Pigmenti su Cartone — 110 x 74 cm",
-      "description": "",
+      "description": "The work imagines a broad space opening around us, connecting awareness of the self with the world outside.",
       "image": "Images/Pigmenti/Cognito-DETOX 5 MINUTES.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "L’opera immagina uno spazio ampio che si apre intorno a noi, mettendo in relazione la consapevolezza di sé e il mondo esterno.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/14274305/cognito-detox-5-minutes",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Pigments / Charcoal / Graphite / Oil on Cardboard",
+          "it": "Pittura, Pigmenti / Carbone / Grafite / Olio su Cartone"
+        },
+        "dimensions": {
+          "en": "Height 110 cm, Width 73 cm",
+          "it": "Altezza 110 cm, larghezza 73 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-arche-2023",
@@ -170,7 +470,25 @@
       "details": "Olio su tela — 120 x 140 cm",
       "description": "",
       "image": "Images/Olio/Arche 2023.webp",
-      "visible": true
+      "visible": true,
+      "artworkInfo": {
+        "classification": {
+          "en": "Non disponibile",
+          "it": "Non disponibile"
+        },
+        "techniques": {
+          "en": "Oil",
+          "it": "Olio"
+        },
+        "dimensions": {
+          "en": "Height 120 cm, Width 140 cm",
+          "it": "Altezza 120 cm, larghezza 140 cm"
+        },
+        "framing": {
+          "en": "Non disponibile",
+          "it": "Non disponibile"
+        }
+      }
     },
     {
       "id": "work-il-ricordo-degli-eterni",
@@ -180,7 +498,25 @@
       "details": "Olio su tavola — 100 x 100 cm",
       "description": "",
       "image": "Images/Olio/Il ricordo degli eterni.webp",
-      "visible": true
+      "visible": true,
+      "artworkInfo": {
+        "classification": {
+          "en": "Non disponibile",
+          "it": "Non disponibile"
+        },
+        "techniques": {
+          "en": "Oil",
+          "it": "Olio"
+        },
+        "dimensions": {
+          "en": "Height 100 cm, Width 100 cm",
+          "it": "Altezza 100 cm, larghezza 100 cm"
+        },
+        "framing": {
+          "en": "Non disponibile",
+          "it": "Non disponibile"
+        }
+      }
     },
     {
       "id": "work-la-nascita-del-mito",
@@ -190,7 +526,25 @@
       "details": "Grafite su carta — 90 x 120 cm",
       "description": "",
       "image": "Images/Grafite/La nascita del mito.webp",
-      "visible": true
+      "visible": true,
+      "artworkInfo": {
+        "classification": {
+          "en": "Non disponibile",
+          "it": "Non disponibile"
+        },
+        "techniques": {
+          "en": "Graphite",
+          "it": "Grafite"
+        },
+        "dimensions": {
+          "en": "Height 90 cm, Width 120 cm",
+          "it": "Altezza 90 cm, larghezza 120 cm"
+        },
+        "framing": {
+          "en": "Non disponibile",
+          "it": "Non disponibile"
+        }
+      }
     },
     {
       "id": "work-lo-squartamento-del-mito",
@@ -200,7 +554,25 @@
       "details": "Aerografo su alluminio — 100 x 130 cm",
       "description": "",
       "image": "Images/Aerografo/Lo squartamento del Mito.webp",
-      "visible": true
+      "visible": true,
+      "artworkInfo": {
+        "classification": {
+          "en": "Non disponibile",
+          "it": "Non disponibile"
+        },
+        "techniques": {
+          "en": "Airbrush",
+          "it": "Aerografo"
+        },
+        "dimensions": {
+          "en": "Height 100 cm, Width 130 cm",
+          "it": "Altezza 100 cm, larghezza 130 cm"
+        },
+        "framing": {
+          "en": "Non disponibile",
+          "it": "Non disponibile"
+        }
+      }
     },
     {
       "id": "work-nichts-nichtiges-deep-emptiness-discovering-the-ente",
@@ -208,9 +580,29 @@
       "category": "olio",
       "technique": "Olio",
       "details": "Olio su Metallo — 170 x 130 cm",
-      "description": "",
+      "description": "The work approaches being as something felt but resistant to definition, inviting a pause before attempts to name it.",
       "image": "Images/Olio/(«nichts Nichtiges») Deep emptiness discovering the ENTE.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "L’opera affronta l’essere come qualcosa che si può avvertire ma non definire, invitando a sospendere il bisogno di dargli un nome.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/18055102/nichts-nichtiges-deep-emptiness-discovering-the-ente",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Oil / Chalk / Graphite / Silverpoint / Enamel on Metal",
+          "it": "Pittura, Olio / Gesso / Grafite / Punta d'argento / Smalto su Metallo"
+        },
+        "dimensions": {
+          "en": "Height 169 cm, Width 130 cm",
+          "it": "Altezza 169 cm, larghezza 130 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-ai-artificial-intelligence",
@@ -218,9 +610,29 @@
       "category": "grafite",
       "technique": "Grafite",
       "details": "Grafite su Altro substrato — 120 x 70 cm",
-      "description": "",
+      "description": "A disturbing dream turns a film screen into a mirror and links the passage of time with the experience of watching images.",
       "image": "Images/Grafite/A. I. Artificial Intelligence.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "Un sogno inquieto trasforma lo schermo in uno specchio e lega il passare del tempo all’esperienza di guardare le immagini.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/15718657/a-i-artificial-intelligence-1999",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Graphite / Charcoal / Pencil / Pigments on Other substrate",
+          "it": "Pittura, Grafite / Carbone / Matita / Pigmenti su Altro supporto"
+        },
+        "dimensions": {
+          "en": "Height 119 cm, Width 70 cm",
+          "it": "Altezza 119 cm, larghezza 70 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-ad-spatium-morphic-r-vuce",
@@ -228,9 +640,29 @@
       "category": "olio",
       "technique": "Olio",
       "details": "Olio su Carta — 105 x 72 cm",
-      "description": "",
+      "description": "Approaching another’s space stirs a remembered object, linking physical closeness with the persistence of memory.",
       "image": "Images/Olio/Ad spatium-MORPHIC-R vuce.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "Avvicinarsi allo spazio altrui riporta alla mente un oggetto, legando la vicinanza fisica alla persistenza del ricordo.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/14314319/ad-spatium-morphic-r-vuce",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Oil / Chalk / Graphite / Pigments on Paper",
+          "it": "Pittura, Olio / Gesso / Grafite / Pigmenti su Carta"
+        },
+        "dimensions": {
+          "en": "Height 104 cm, Width 72 cm",
+          "it": "Altezza 104 cm, larghezza 72 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-algorithms-for-parameter-identification",
@@ -238,9 +670,29 @@
       "category": "grafite",
       "technique": "Grafite",
       "details": "Grafite su Cartone — 40 x 30 cm",
-      "description": "",
+      "description": "A dense abstract composition sets a raised, multicoloured central form against a textured ground, creating contrasts of surface, colour and depth.",
       "image": "Images/Grafite/Algorithms for Parameter Identification.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "Una composizione astratta e densa contrappone una forma centrale policroma e in rilievo a un fondo materico, creando contrasti di superficie, colore e profondità.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/15747535/algorithms-for-parameter-identification",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Graphite / Charcoal / Oil / Pigments on Cardboard",
+          "it": "Pittura, Grafite / Carbone / Olio / Pigmenti su Cartone"
+        },
+        "dimensions": {
+          "en": "Height 40 cm, Width 30 cm",
+          "it": "Altezza 40 cm, larghezza 30 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-antikythera-mechanism",
@@ -248,9 +700,29 @@
       "category": "olio",
       "technique": "Olio",
       "details": "Olio su Pannello sintetico — 160 x 100 cm",
-      "description": "",
+      "description": "The ancient Antikythera mechanism becomes a point of departure for thinking about the mind as a system of interlocking processes.",
       "image": "Images/Olio/Antikythera mechanism.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "L’antico meccanismo di Anticitera diventa il punto di partenza per pensare la mente come un sistema di processi interconnessi.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/16364056/antikythera-mechanism",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Oil / Charcoal / Graphite / Pigments on Synthetic board",
+          "it": "Pittura, Olio / Carbone / Grafite / Pigmenti su Pannello sintetico"
+        },
+        "dimensions": {
+          "en": "Height 160 cm, Width 100 cm",
+          "it": "Altezza 160 cm, larghezza 100 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-archives-about-insomnia",
@@ -258,9 +730,29 @@
       "category": "pigmenti",
       "technique": "Pigmenti",
       "details": "Pigmenti su Metallo — 47 x 30 cm",
-      "description": "",
+      "description": "A late-night archive of conversation and analysis links insomnia with research and memory in Munich in 1998.",
       "image": "Images/Pigmenti/Archives about insomnia.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "Un archivio notturno di conversazioni e analisi lega l’insonnia alla ricerca e alla memoria, nella Monaco del 1998.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/14554583/archives-about-insomnia",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Pigments / Graphite / Lacquer / Oil on Metal",
+          "it": "Pittura, Pigmenti / Grafite / Lacca / Olio su Metallo"
+        },
+        "dimensions": {
+          "en": "Height 47 cm, Width 30 cm",
+          "it": "Altezza 47 cm, larghezza 30 cm"
+        },
+        "framing": {
+          "en": "This artwork is framed (Floating Frame)",
+          "it": "Opera incorniciata (cornice sospesa)"
+        }
+      }
     },
     {
       "id": "work-capgras-syndrome",
@@ -268,9 +760,29 @@
       "category": "grafite",
       "technique": "Punta d'argento",
       "details": "Punta d'argento su Metallo — 70 x 60 cm",
-      "description": "",
+      "description": "A mirror-like metal surface reflects the viewer and ambient light, connecting the Capgras theme with questions of recognition and identity.",
       "image": "Images/Grafite/CAPGRAS syndrome (DMS, Delusional Misidentification Syndrome.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "Una superficie metallica simile a uno specchio riflette chi guarda e la luce circostante, legando il tema di Capgras alle questioni del riconoscimento e dell’identità.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/19514512/capgras-syndrome-dms-delusional-misidentification-syndrome",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork",
+          "it": "Opera originale"
+        },
+        "techniques": {
+          "en": "Painting, Silverpoint / Conté on Metal",
+          "it": "Pittura, Punta d'argento / Conté su Metallo"
+        },
+        "dimensions": {
+          "en": "Height 70 cm, Width 59 cm",
+          "it": "Altezza 70 cm, larghezza 59 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-esti-gar-einai-meden-douk-estin",
@@ -278,9 +790,29 @@
       "category": "grafite",
       "technique": "Carbone",
       "details": "Carbone su Altro substrato — 150 x 100 cm",
-      "description": "",
+      "description": "Made in 2024, this one-of-a-kind work sets a tall, irregular dark form against a pale, reflective support patterned in relief. Scraped lines and layered blacks and greys are punctuated by traces of white and deep blue, so the support becomes part of the image rather than a neutral background. Its title echoes Parmenides’ reflection on being and nothingness. The work is unframed and combines charcoal, chalk, graphite and oil on a non-traditional support.",
+      "descriptionIt": "Realizzata nel 2024, quest’opera unica accosta una forma scura, verticale e irregolare a un supporto chiaro, riflettente e lavorato a rilievo. Graffi e stratificazioni di nero e grigio sono attraversati da tracce bianche e blu profonde: il supporto diventa così parte dell’immagine, non un semplice sfondo. Il titolo richiama la riflessione di Parmenide sull’essere e sul nulla. L’opera non è incorniciata ed è realizzata con carbone, gesso, grafite e olio su un supporto non convenzionale.",
       "image": "Images/Grafite/Esti gar einai meden d'ouk estin (Parmenide) L'essere è.PNG",
-      "visible": true
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/19012879/esti-gar-einai-meden-d-ouk-estin-parmenide-l-essere-e#licence",
+      "visible": true,
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Charcoal / Chalk / Graphite / Oil on Other substrate",
+          "it": "Pittura, Carbone / Gesso / Grafite / Olio su Altro supporto"
+        },
+        "dimensions": {
+          "en": "Height 150 cm, Width 100 cm",
+          "it": "Altezza 150 cm, larghezza 100 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-exercises-de-style",
@@ -288,9 +820,29 @@
       "category": "olio",
       "technique": "Olio",
       "details": "Olio su Cartone — 30 x 20 cm",
-      "description": "",
+      "description": "A tribute to Raymond Queneau invites attention to the many ways a story can be reshaped through form and language.",
       "image": "Images/Olio/Exercises de style.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "Un omaggio a Raymond Queneau invita a osservare i molti modi in cui una storia può trasformarsi attraverso forma e linguaggio.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/17000995/exercises-de-style",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Oil / Graphite / Pencil / Pigments on Cardboard",
+          "it": "Pittura, Olio / Grafite / Matita / Pigmenti su Cartone"
+        },
+        "dimensions": {
+          "en": "Height 30 cm, Width 20 cm",
+          "it": "Altezza 30 cm, larghezza 20 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-fausts-descent-to-the-realm-of-the-mothers",
@@ -298,9 +850,29 @@
       "category": "olio",
       "technique": "Olio",
       "details": "Olio su Tela — 150 x 100 cm",
-      "description": "",
+      "description": "Faust’s descent into the realm of the Mothers becomes a passage where familiar forms dissolve and lose their fixed outlines.",
       "image": "Images/Olio/Faust's descent to the realm of the Mothers..PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "La discesa di Faust nel regno delle Madri diventa un passaggio in cui le forme familiari si dissolvono e perdono i propri contorni.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/17941936/faust-s-descent-to-the-realm-of-the-mothers",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Oil / Chalk / Ink / Pastel / Pigments on Canvas",
+          "it": "Pittura, Olio / Gesso / Inchiostro / Pastello / Pigmenti su Tela"
+        },
+        "dimensions": {
+          "en": "Height 150 cm, Width 100 cm",
+          "it": "Altezza 150 cm, larghezza 100 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-hideway",
@@ -308,9 +880,29 @@
       "category": "olio",
       "technique": "Olio",
       "details": "Olio su Cartone — 40 x 30 cm",
-      "description": "",
+      "description": "The act of looking becomes the subject, turning observation into a way of encountering the artwork.",
       "image": "Images/Olio/Hideway.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "L’atto del guardare diventa il tema dell’opera e trasforma l’osservazione in un modo di incontrarla.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/15293554/hideway",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Oil / Chalk / Graphite / Pigments on Cardboard",
+          "it": "Pittura, Olio / Gesso / Grafite / Pigmenti su Cartone"
+        },
+        "dimensions": {
+          "en": "Height 40 cm, Width 30 cm",
+          "it": "Altezza 40 cm, larghezza 30 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-la-forza-iniziale-dellessere-contro-il-nulla",
@@ -318,9 +910,29 @@
       "category": "grafite",
       "technique": "Carbone",
       "details": "Carbone su Altro substrato — 150 x 100 cm",
-      "description": "",
+      "description": "Reflective, embossed metal and dense abstract forms create a dialogue between weight and suspension, shadow and light.",
       "image": "Images/Grafite/La forza iniziale dell'essere contro il nulla.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "Il metallo riflettente e lavorato a rilievo dialoga con forme astratte e dense, tra peso e sospensione, ombra e luce.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/18643339/la-forza-iniziale-dell-essere-contro-il-nulla",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Charcoal / Wax / Chalk / Graphite on Other substrate",
+          "it": "Pittura, Carbone / Cera / Gesso / Grafite su Altro supporto"
+        },
+        "dimensions": {
+          "en": "Height 150 cm, Width 100 cm",
+          "it": "Altezza 150 cm, larghezza 100 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-quod-est-extra-animam",
@@ -328,9 +940,29 @@
       "category": "grafite",
       "technique": "Grafite",
       "details": "Grafite su Metallo — 150 x 100 cm",
-      "description": "",
+      "description": "An inquiry into the soul’s possible place within the body leaves its location open rather than offering a settled answer.",
       "image": "Images/Grafite/Quod est extra animam.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "Un’indagine sul possibile luogo dell’anima nel corpo ne lascia aperta la collocazione, senza proporre una risposta definitiva.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/18561214/quod-est-extra-animam",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Graphite / Charcoal / Chalk / Pencil / Pastel / Silverpoint on Metal",
+          "it": "Pittura, Grafite / Carbone / Gesso / Matita / Pastello / Punta d'argento su Metallo"
+        },
+        "dimensions": {
+          "en": "Height 150 cm, Width 100 cm",
+          "it": "Altezza 150 cm, larghezza 100 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-verweile-doch-du-bist-so-schon",
@@ -338,9 +970,29 @@
       "category": "grafite",
       "technique": "Carbone",
       "details": "Carbone su Alluminio — 165,1 x 76,2 cm",
-      "description": "",
+      "description": "The work refers to Faust’s wager: a fleeting moment declared perfect would mean that earthly experience has finally become enough.",
       "image": "Images/Grafite/(«Verweile doch, du bist so schön!»)..PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "L’opera richiama la scommessa di Faust: dichiarare perfetto un istante fugace significherebbe trovare finalmente sufficiente l’esperienza terrena.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/20008393/verweile-doch-du-bist-so-schon",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Charcoal / Graphite / Pigments / Silverpoint on Aluminium",
+          "it": "Pittura, Carbone / Grafite / Pigmenti / Punta d'argento su Alluminio"
+        },
+        "dimensions": {
+          "en": "Height 165 cm, Width 76 cm",
+          "it": "Altezza 165 cm, larghezza 76 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-lhomme-est-infiniment-superieur-a-dieu-e-severino",
@@ -348,9 +1000,29 @@
       "category": "grafite",
       "technique": "Carbone",
       "details": "Carbone su Metallo — 150 x 100 cm",
-      "description": "",
+      "description": "The work considers a paradox in Severino’s thought: the extreme conviction that beings, though not nothing, are nothing.",
       "image": "Images/Grafite/« L’homme est infiniment supérieur à Dieu » E. Severino.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "L’opera considera un paradosso del pensiero di Severino: la convinzione estrema che gli enti, pur non essendo nulla, siano nulla.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/18487873/l-homme-est-infiniment-superieur-a-dieu-e-severino",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Charcoal / Chalk / Graphite / Ink / Pigments / Silverpoint on Metal",
+          "it": "Pittura, Carbone / Gesso / Grafite / Inchiostro / Pigmenti / Punta d'argento su Metallo"
+        },
+        "dimensions": {
+          "en": "Height 150 cm, Width 100 cm",
+          "it": "Altezza 150 cm, larghezza 100 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-quod-quid-erat-esse",
@@ -358,9 +1030,29 @@
       "category": "olio",
       "technique": "Olio",
       "details": "Olio su Metallo — 150 x 100 cm",
-      "description": "",
+      "description": "A reflection on being and substance reaches toward a sense of wonder that language cannot fully express.",
       "image": "Images/Olio/«Quod quid erat esse», «τὸ τί ἦν εἶναι» (VII, 3, 1028 b 34).PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "Una riflessione sull’essere e sulla sostanza cerca di dare forma a una meraviglia che il linguaggio non riesce a esprimere del tutto.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/18055258/quod-quid-erat-esse-to-ti-en-einai-vii-3-1028-b-34",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork",
+          "it": "Opera originale"
+        },
+        "techniques": {
+          "en": "Painting, Oil / Chalk / Graphite / Pigments on Metal",
+          "it": "Pittura, Olio / Gesso / Grafite / Pigmenti su Metallo"
+        },
+        "dimensions": {
+          "en": "Height 150 cm, Width 100 cm",
+          "it": "Altezza 150 cm, larghezza 100 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-aujourdhui-maman-est-morte",
@@ -368,9 +1060,29 @@
       "category": "olio",
       "technique": "Olio",
       "details": "Olio su Cartone — 30 x 20 cm",
-      "description": "",
+      "description": "The work takes its cue from Camus’s opening in The Stranger, where the narrator cannot say with certainty when his mother died.",
       "image": "Images/Olio/“Aujourd'hui, maman est morte. Ou peut-être hier, je ne sai.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "L’opera prende spunto dall’incipit de Lo straniero di Camus, in cui il narratore non sa dire con certezza quando sia morta sua madre.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/17000869/aujourd-hui-maman-est-morte-ou-peut-etre-hier-je-ne-sai",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Oil / Charcoal / Lacquer / Pastel on Cardboard",
+          "it": "Pittura, Olio / Carbone / Lacca / Pastello su Cartone"
+        },
+        "dimensions": {
+          "en": "Height 30 cm, Width 20 cm",
+          "it": "Altezza 30 cm, larghezza 20 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-1130-undelivery",
@@ -378,9 +1090,29 @@
       "category": "olio",
       "technique": "Olio",
       "details": "Olio su Cartone — 105 x 74 cm",
-      "description": "",
+      "description": "The work considers understanding as something reached through direct presence: some experiences can only be grasped by being there.",
       "image": "Images/Olio/1130-UNDELIVERY.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "L’opera considera la comprensione come un’esperienza diretta: alcune cose si possono cogliere davvero solo essendo presenti.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/14202431/1130-undelivery",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Oil / Charcoal / Chalk / Graphite on Cardboard",
+          "it": "Pittura, Olio / Carbone / Gesso / Grafite su Cartone"
+        },
+        "dimensions": {
+          "en": "Height 104 cm, Width 73 cm",
+          "it": "Altezza 104 cm, larghezza 73 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-caput-deeper-mirage",
@@ -388,9 +1120,29 @@
       "category": "olio",
       "technique": "Olio",
       "details": "Olio su Legno — 120 x 200 cm",
-      "description": "",
+      "description": "A search through layers of information unfolds beside water, suggesting a mirage between memory and perception.",
       "image": "Images/Olio/Caput-DEEPER MIRAGE.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "Una ricerca tra strati d’informazione si svolge vicino all’acqua, evocando un miraggio tra memoria e percezione.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/14231237/caput-deeper-mirage",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Oil / Chalk / Graphite / Pastel / Pigments on Wood",
+          "it": "Pittura, Olio / Gesso / Grafite / Pastello / Pigmenti su Legno"
+        },
+        "dimensions": {
+          "en": "Height 119 cm, Width 199 cm",
+          "it": "Altezza 119 cm, larghezza 199 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-de-facto",
@@ -398,9 +1150,29 @@
       "category": "olio",
       "technique": "Olio",
       "details": "Olio su Cartone — 180 x 130 cm",
-      "description": "",
+      "description": "Space is approached as a layered field, inviting the viewer to consider how different levels form a single overview.",
       "image": "Images/Olio/De Facto.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "Lo spazio è presentato come un campo stratificato, invitando a considerare come livelli diversi compongano una visione d’insieme.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/14249288/de-facto",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Oil / Chalk / Graphite / Pigments on Cardboard",
+          "it": "Pittura, Olio / Gesso / Grafite / Pigmenti su Cartone"
+        },
+        "dimensions": {
+          "en": "Height 180 cm, Width 130 cm",
+          "it": "Altezza 180 cm, larghezza 130 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-et-magnus-ibi",
@@ -408,9 +1180,29 @@
       "category": "olio",
       "technique": "Olio",
       "details": "Olio su Cartone — 100 x 70 cm",
-      "description": "",
+      "description": "A return to blue gives shape to the afterimage of a dream, suspended between waking and recollection.",
       "image": "Images/Olio/Et magnus ibi-I HAD JUST WOKEN UP FROM A GREAT DREAM.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "Il ritorno al blu dà forma alla traccia lasciata da un sogno, sospesa tra risveglio e memoria.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/14300999/et-magnus-ibi-i-had-just-woken-up-from-a-great-dream",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Oil / Graphite / Pigments on Cardboard",
+          "it": "Pittura, Olio / Grafite / Pigmenti su Cartone"
+        },
+        "dimensions": {
+          "en": "Height 100 cm, Width 70 cm",
+          "it": "Altezza 100 cm, larghezza 70 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-mountain-and-sea",
@@ -418,9 +1210,29 @@
       "category": "olio",
       "technique": "Olio",
       "details": "Olio su Cartone — 70 x 100 cm",
-      "description": "",
+      "description": "A narrow street opens onto the sea, whose vastness meets the image of a monumental stone presence.",
       "image": "Images/Olio/MOUNTAIN & SEA.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "Una strada stretta si apre sul mare, la cui vastità incontra l’immagine di una presenza monumentale in pietra.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/14194862/mountain-sea",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Oil / Charcoal / Chalk / Graphite / Conté on Cardboard",
+          "it": "Pittura, Olio / Carbone / Gesso / Grafite / Conté su Cartone"
+        },
+        "dimensions": {
+          "en": "Height 70 cm, Width 100 cm",
+          "it": "Altezza 70 cm, larghezza 100 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-mustique-15-intra",
@@ -428,9 +1240,29 @@
       "category": "olio",
       "technique": "Olio",
       "details": "Olio su Cartone — 30 x 44 cm",
-      "description": "",
+      "description": "A remembered afternoon in Mustique returns through the reflected houses, turning the landscape into a fragment of personal memory.",
       "image": "Images/Olio/Mustique 15.00 (Intra).PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "Un pomeriggio ricordato a Mustique riaffiora nei riflessi delle case, trasformando il paesaggio in un frammento di memoria personale.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/14161637/mustique-15-00-intra",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Oil / Charcoal / Chalk / Graphite on Cardboard",
+          "it": "Pittura, Olio / Carbone / Gesso / Grafite su Cartone"
+        },
+        "dimensions": {
+          "en": "Height 30 cm, Width 43 cm",
+          "it": "Altezza 30 cm, larghezza 43 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-nu-co-ti",
@@ -438,9 +1270,29 @@
       "category": "olio",
       "technique": "Olio",
       "details": "Olio su Cartone — 105 x 74 cm",
-      "description": "",
+      "description": "A brief reflection on matching an inner mindset with the moment at hand, where attitude becomes part of the performance.",
       "image": "Images/Olio/Nu co ti-TOMORROW WAS THE BEST PERFORMANCE.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "Una breve riflessione sull’accordo tra il proprio stato d’animo e il momento presente, in cui l’attitudine diventa parte della performance.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/14294975/nu-co-ti-tomorrow-was-the-best-performance",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Oil / Graphite / Pencil / Pigments on Cardboard",
+          "it": "Pittura, Olio / Grafite / Matita / Pigmenti su Cartone"
+        },
+        "dimensions": {
+          "en": "Height 104 cm, Width 73 cm",
+          "it": "Altezza 104 cm, larghezza 73 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-paratus-just-for-fun",
@@ -448,9 +1300,29 @@
       "category": "olio",
       "technique": "Olio",
       "details": "Olio su Cartone — 70 x 40 cm",
-      "description": "",
+      "description": "A playful reflection on keeping one’s gaze ahead and staying in the game, where humour becomes a way of meeting what comes next.",
       "image": "Images/Olio/Paratus-JUST FOR FUN.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "Una riflessione giocosa invita a guardare avanti e restare nel gioco, facendo dell’ironia un modo per affrontare ciò che viene.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/14205128/paratus-just-for-fun",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Oil / Charcoal / Chalk / Graphite / Pencil / Pigments on Cardboard",
+          "it": "Pittura, Olio / Carbone / Gesso / Grafite / Matita / Pigmenti su Cartone"
+        },
+        "dimensions": {
+          "en": "Height 70 cm, Width 40 cm",
+          "it": "Altezza 70 cm, larghezza 40 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-post-intro-flashmob",
@@ -458,9 +1330,29 @@
       "category": "olio",
       "technique": "Olio",
       "details": "Olio su Tela — 70 x 40 cm",
-      "description": "",
+      "description": "A playful invitation to interrupt the scene and join the game, shifting the viewer from observer to participant.",
       "image": "Images/Olio/Post-INTRO FLASHMOB.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "Un invito giocoso a interrompere la scena e unirsi al gioco, trasformando chi guarda da osservatore a partecipante.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/14267480/post-intro-flashmob",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Oil / Charcoal / Chalk / Graphite / Pigments on Canvas",
+          "it": "Pittura, Olio / Carbone / Gesso / Grafite / Pigmenti su Tela"
+        },
+        "dimensions": {
+          "en": "Height 70 cm, Width 40 cm",
+          "it": "Altezza 70 cm, larghezza 40 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-signum-rediit-0-phobia-space-03",
@@ -468,9 +1360,29 @@
       "category": "olio",
       "technique": "Olio",
       "details": "Olio su Tela — 150 x 100 cm",
-      "description": "",
+      "description": "The work examines how retinal impressions become visual data, extending an ongoing inquiry into the act of seeing.",
       "image": "Images/Olio/Signum rediit 0-PHOBIA - SPACE 03.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "L’opera indaga come le impressioni retiniche diventino dati visivi, proseguendo una ricerca sul modo in cui vediamo.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/14227697/signum-rediit-0-phobia-space-03",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Oil / Charcoal / Chalk / Graphite / Pastel / Pigments on Canvas",
+          "it": "Pittura, Olio / Carbone / Gesso / Grafite / Pastello / Pigmenti su Tela"
+        },
+        "dimensions": {
+          "en": "Height 150 cm, Width 100 cm",
+          "it": "Altezza 150 cm, larghezza 100 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-signum-rediit-retinae-01",
@@ -478,9 +1390,29 @@
       "category": "olio",
       "technique": "Olio",
       "details": "Olio su Tela — 150 x 100 cm",
-      "description": "",
+      "description": "A visual signal seems to return from memory to the retina, turning recollection into an image that can be seen again.",
       "image": "Images/Olio/Signum rediit retinae 01.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "Un segnale visivo sembra tornare dalla memoria alla retina, trasformando il ricordo in un’immagine nuovamente percepibile.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/14206514/signum-rediit-retinae-01",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Oil / Chalk / Graphite / Pigments / Silverpoint on Canvas",
+          "it": "Pittura, Olio / Gesso / Grafite / Pigmenti / Punta d'argento su Tela"
+        },
+        "dimensions": {
+          "en": "Height 150 cm, Width 100 cm",
+          "it": "Altezza 150 cm, larghezza 100 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-suspensio-02",
@@ -488,9 +1420,29 @@
       "category": "olio",
       "technique": "Olio",
       "details": "Olio su Tela — 70 x 40 cm",
-      "description": "",
+      "description": "A concise reflection on staying in the present without looking back, balancing stillness with the possibility of movement.",
       "image": "Images/Olio/Suspensio 02.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "Una breve riflessione sul restare nel presente senza voltarsi indietro, tra quiete e possibilità di movimento.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/14243021/suspensio-02",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Oil / Chalk / Graphite / Pigments on Canvas",
+          "it": "Pittura, Olio / Gesso / Grafite / Pigmenti su Tela"
+        },
+        "dimensions": {
+          "en": "Height 70 cm, Width 40 cm",
+          "it": "Altezza 70 cm, larghezza 40 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-tene-rem-spin-off-crt-days-mind-run",
@@ -498,9 +1450,29 @@
       "category": "olio",
       "technique": "Olio",
       "details": "Olio su Cartone — 100 x 70 cm",
-      "description": "",
+      "description": "Companionship appears as a shared walk in silence, where closeness needs no explanation.",
       "image": "Images/Olio/Tene rem-SPIN-OFF CRT DAYS mind run.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "La vicinanza prende forma in una passeggiata condivisa in silenzio, dove la presenza reciproca non ha bisogno di spiegazioni.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/14227649/tene-rem-spin-off-crt-days-mind-run",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Oil / Charcoal / Chalk / Graphite / Pigments on Cardboard",
+          "it": "Pittura, Olio / Carbone / Gesso / Grafite / Pigmenti su Cartone"
+        },
+        "dimensions": {
+          "en": "Height 100 cm, Width 70 cm",
+          "it": "Altezza 100 cm, larghezza 70 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-veritas",
@@ -508,9 +1480,29 @@
       "category": "olio",
       "technique": "Olio",
       "details": "Olio su Tela — 50 x 50 cm",
-      "description": "",
+      "description": "An inward-looking work that treats inner space as a place for reflection and encounter.",
       "image": "Images/Olio/Veritas.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "Un’opera rivolta verso l’interno, che considera lo spazio interiore come luogo di riflessione e incontro.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/14267534/veritas",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Oil / Chalk / Graphite / Pigments on Canvas",
+          "it": "Pittura, Olio / Gesso / Grafite / Pigmenti su Tela"
+        },
+        "dimensions": {
+          "en": "Height 50 cm, Width 50 cm",
+          "it": "Altezza 50 cm, larghezza 50 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-tuscany",
@@ -518,9 +1510,29 @@
       "category": "grafite",
       "technique": "Matita",
       "details": "Matita su Pannello in MDF — 60 x 40 cm",
-      "description": "",
+      "description": "A view of the Tuscan countryside in March attends to the landscape as it shifts with the season.",
       "image": "Images/Altro/test.jpg",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "Uno scorcio della campagna toscana a marzo osserva il paesaggio nel suo mutare con la stagione.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/16803634/tuscany",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Pencil / Chalk / Graphite / Pigments on MDF Board",
+          "it": "Pittura, Matita / Gesso / Grafite / Pigmenti su Pannello MDF"
+        },
+        "dimensions": {
+          "en": "Height 59 cm, Width 40 cm",
+          "it": "Altezza 59 cm, larghezza 40 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-j-from-ny",
@@ -528,9 +1540,29 @@
       "category": "olio",
       "technique": "Olio",
       "details": "Olio su Carta — 50 x 32 cm",
-      "description": "",
+      "description": "Memory is treated as a series of layers that can be gathered again to reconstruct an image.",
       "image": "Images/Altro/test.jpg",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "La memoria è presentata come una serie di strati che possono essere ricomposti per ricostruire un’immagine.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/16677244/j-from-ny",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Oil / Chalk / Graphite / Pencil / Pastel on Paper",
+          "it": "Pittura, Olio / Gesso / Grafite / Matita / Pastello su Carta"
+        },
+        "dimensions": {
+          "en": "Height 50 cm, Width 32 cm",
+          "it": "Altezza 50 cm, larghezza 32 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-silicon-vacancy-center-si-v",
@@ -538,9 +1570,29 @@
       "category": "grafite",
       "technique": "Grafite",
       "details": "Grafite su Altro substrato — 160 x 103 cm",
-      "description": "",
+      "description": "A silicon-vacancy colour centre offers an analogy for perception, linking atomic structure with a simplified model of the mind.",
       "image": "Images/Altro/test.jpg",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "Un centro di colore con vacanza di silicio offre un’analogia per la percezione, mettendo in relazione la struttura atomica e un modello semplificato della mente.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/16501969/silicon-vacancy-center-si-v",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Graphite / Charcoal / Pencil / Oil / Pigments on Other substrate",
+          "it": "Pittura, Grafite / Carbone / Matita / Olio / Pigmenti su Altro supporto"
+        },
+        "dimensions": {
+          "en": "Height 160 cm, Width 103 cm",
+          "it": "Altezza 160 cm, larghezza 103 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-streetlight-effect",
@@ -548,9 +1600,29 @@
       "category": "pigmenti",
       "technique": "Pigmenti",
       "details": "Pigmenti su Altro substrato — 160 x 103 cm",
-      "description": "",
+      "description": "The streetlight effect questions why people search where it is easiest to look, even when what they seek may be elsewhere.",
       "image": "Images/Altro/test.jpg",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "L’effetto del lampione mette in discussione la ricerca nei luoghi più facili da osservare, anche quando ciò che si cerca potrebbe trovarsi altrove.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/16501963/streetlight-effect-or-the-drunkard-s-search-principle",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Pigments / Charcoal / Pencil / Oil / Pastel on Other substrate",
+          "it": "Pittura, Pigmenti / Carbone / Matita / Olio / Pastello su Altro supporto"
+        },
+        "dimensions": {
+          "en": "Height 160 cm, Width 103 cm",
+          "it": "Altezza 160 cm, larghezza 103 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-synchronizitat",
@@ -558,9 +1630,29 @@
       "category": "pigmenti",
       "technique": "Pastello",
       "details": "Pastello su Altro substrato — 160 x 103 cm",
-      "description": "",
+      "description": "The work draws on Jung’s idea of meaningful coincidences between inner experience and external events, without a direct causal link.",
       "image": "Images/Altro/test.jpg",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "L’opera riprende l’idea junghiana di coincidenze significative tra esperienza interiore ed eventi esterni, prive di un legame causale diretto.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/16501924/synchronizitat",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork",
+          "it": "Opera originale"
+        },
+        "techniques": {
+          "en": "Painting, Pastel / Charcoal / Oil / Pigments on Other substrate",
+          "it": "Pittura, Pastello / Carbone / Olio / Pigmenti su Altro supporto"
+        },
+        "dimensions": {
+          "en": "Height 160 cm, Width 103 cm",
+          "it": "Altezza 160 cm, larghezza 103 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-goodfather-addiction",
@@ -568,9 +1660,29 @@
       "category": "olio",
       "technique": "Olio",
       "details": "Olio su Cartone — 40 x 27 cm",
-      "description": "",
+      "description": "The work reflects on making images during periods of depression, when the act of creating can carry both uncertainty and a sense of confinement.",
       "image": "Images/Altro/test.jpg",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "L’opera riflette sul creare immagini nei periodi di depressione, quando il fare artistico può convivere con l’incertezza e il senso di costrizione.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/16247464/goodfather-addiction",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Oil / Charcoal / Graphite / Conté on Cardboard",
+          "it": "Pittura, Olio / Carbone / Grafite / Conté su Cartone"
+        },
+        "dimensions": {
+          "en": "Height 40 cm, Width 26 cm",
+          "it": "Altezza 40 cm, larghezza 26 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-transfer-del-1966",
@@ -578,9 +1690,29 @@
       "category": "grafite",
       "technique": "Grafite",
       "details": "Grafite su Altro substrato — 120 x 70 cm",
-      "description": "",
+      "description": "Framed as a letter to Claudio, the work revisits a broken lamp, an unresolved memory and a return to the drawings where the story began.",
       "image": "Images/Altro/test.jpg",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "Impostata come una lettera a Claudio, l’opera ripercorre una lampada rotta, un ricordo irrisolto e il ritorno ai disegni da cui tutto è iniziato.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/15741250/transfer-del-1966",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Graphite / Charcoal / Pigments on Other substrate",
+          "it": "Pittura, Grafite / Carbone / Pigmenti su Altro supporto"
+        },
+        "dimensions": {
+          "en": "Height 119 cm, Width 70 cm",
+          "it": "Altezza 119 cm, larghezza 70 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-santi-remy-de-provence-1889",
@@ -588,9 +1720,29 @@
       "category": "olio",
       "technique": "Olio",
       "details": "Olio su Metallo — 12 x 18 cm",
-      "description": "",
+      "description": "The work connects painting with recovery, recalling how making art can become a necessary part of rebuilding oneself.",
       "image": "Images/Altro/test.jpg",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "L’opera lega la pittura alla guarigione e ricorda come il fare artistico possa diventare parte necessaria di un percorso di ripresa.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/15718600/santi-remy-de-provence-1889",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Oil / Graphite / Silverpoint on Metal",
+          "it": "Pittura, Olio / Grafite / Punta d'argento su Metallo"
+        },
+        "dimensions": {
+          "en": "Height 11 cm, Width 18 cm",
+          "it": "Altezza 11 cm, larghezza 18 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-paths-of-glory-1957",
@@ -598,9 +1750,29 @@
       "category": "grafite",
       "technique": "Grafite",
       "details": "Grafite su Metallo — 62 x 40 cm",
-      "description": "",
+      "description": "A brief note of possibility and resolve suggests that an uncertain undertaking may still be accomplished.",
       "image": "Images/Altro/test.jpg",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "Una breve nota di possibilità e determinazione suggerisce che un’impresa incerta possa ancora riuscire.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/15560719/paths-of-glory-1957",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Graphite / Pigments / Silverpoint on Metal",
+          "it": "Pittura, Grafite / Pigmenti / Punta d'argento su Metallo"
+        },
+        "dimensions": {
+          "en": "Height 62 cm, Width 40 cm",
+          "it": "Altezza 62 cm, larghezza 40 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-les-yeux-sans-visage",
@@ -608,9 +1780,29 @@
       "category": "olio",
       "technique": "Olio",
       "details": "Olio su Metallo — 40 x 30 cm",
-      "description": "",
+      "description": "A cinematic reference to Georges Franju’s film centres on an appointment with Dr Genessier, bringing suspense into an everyday setting.",
       "image": "Images/Olio/Les Yeux sans visage Frame Black D4 Citroen G. Franju.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "Il riferimento al film di Georges Franju ruota attorno a un appuntamento con il dottor Genessier, portando la suspense in una situazione quotidiana.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/15293725/les-yeux-sans-visage-frame-black-d4-citroen-g-franju",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Oil / Graphite on Metal",
+          "it": "Pittura, Olio / Grafite su Metallo"
+        },
+        "dimensions": {
+          "en": "Height 40 cm, Width 30 cm",
+          "it": "Altezza 40 cm, larghezza 30 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-the-real-hideway",
@@ -618,9 +1810,29 @@
       "category": "olio",
       "technique": "Olio",
       "details": "Olio su Cartone — 40 x 30 cm",
-      "description": "",
+      "description": "The work explores the tension between the desire for truth and the idea of a world regarded as fully real.",
       "image": "Images/Olio/The real Hideway.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "L’opera esplora la tensione tra il desiderio di verità e l’idea di un mondo considerato pienamente reale.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/15293602/the-real-hideway",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Oil / Chalk / Graphite / Pigments on Cardboard",
+          "it": "Pittura, Olio / Gesso / Grafite / Pigmenti su Cartone"
+        },
+        "dimensions": {
+          "en": "Height 40 cm, Width 30 cm",
+          "it": "Altezza 40 cm, larghezza 30 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-03-20-am",
@@ -628,9 +1840,29 @@
       "category": "olio",
       "technique": "Olio",
       "details": "Olio su Cartone — 74 x 54 cm",
-      "description": "",
+      "description": "In the stillness of the early hours, everything seems momentarily aligned, as if waiting for the next movement.",
       "image": "Images/Olio/I know when I arrive on set.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "Nella quiete delle prime ore, ogni cosa sembra per un momento trovare il proprio posto, in attesa del movimento successivo.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/14551757/03-20-am-i-know-when-i-arrive-on-set",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Oil / Airbrush / Charcoal / Graphite / Pigments on Cardboard",
+          "it": "Pittura, Olio / Aerografo / Carbone / Grafite / Pigmenti su Cartone"
+        },
+        "dimensions": {
+          "en": "Height 73 cm, Width 54 cm",
+          "it": "Altezza 73 cm, larghezza 54 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-funny-thing-is-that-you-can-be-there",
@@ -638,9 +1870,29 @@
       "category": "olio",
       "technique": "Olio",
       "details": "Olio su Legno — 200 x 120 cm",
-      "description": "",
+      "description": "An approach over the River of Angels turns arrival into a moment suspended between movement and the possibility of being there.",
       "image": "Images/Olio/Funny thing is that you can be there.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "Un avvicinamento sul Fiume degli Angeli trasforma l’arrivo in un momento sospeso tra movimento e possibilità di esserci.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/14523392/funny-thing-is-that-you-can-be-there",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Oil / Airbrush / Chalk / Graphite on Wood",
+          "it": "Pittura, Olio / Aerografo / Gesso / Grafite su Legno"
+        },
+        "dimensions": {
+          "en": "Height 199 cm, Width 119 cm",
+          "it": "Altezza 199 cm, larghezza 119 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-blue-pixel",
@@ -648,9 +1900,29 @@
       "category": "pigmenti",
       "technique": "Inchiostro",
       "details": "Inchiostro su Vetro — 70 x 40 cm",
-      "description": "",
+      "description": "A blue pixel becomes a starting point for considering how images are assembled from colour, movement and visual information.",
       "image": "Images/Pigmenti/Blue pixel.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "Un pixel blu diventa il punto di partenza per riflettere su come le immagini prendano forma da colore, movimento e informazione visiva.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/14428763/blue-pixel",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Ink on Glass",
+          "it": "Pittura, Inchiostro su Vetro"
+        },
+        "dimensions": {
+          "en": "Height 70 cm, Width 40 cm",
+          "it": "Altezza 70 cm, larghezza 40 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-urbana-graffiti",
@@ -658,9 +1930,29 @@
       "category": "olio",
       "technique": "Olio",
       "details": "Olio su Cartone — 104 x 71 cm",
-      "description": "",
+      "description": "A Berlin wall becomes a surface for urban signs and remembered images, where graffiti records the city’s visual life.",
       "image": "Images/Olio/Urbana graffiti.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "Un muro di Berlino diventa una superficie di segni urbani e immagini ricordate, dove il graffito registra la vita visiva della città.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/14323784/urbana-graffiti",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Oil / Acrylic / Chalk / Graphite / Pencil / Pigments on Cardboard",
+          "it": "Pittura, Olio / Acrilico / Gesso / Grafite / Matita / Pigmenti su Cartone"
+        },
+        "dimensions": {
+          "en": "Height 103 cm, Width 71 cm",
+          "it": "Altezza 103 cm, larghezza 71 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-matrei-domus-nuclear-bass-tone",
@@ -668,9 +1960,29 @@
       "category": "olio",
       "technique": "Olio",
       "details": "Olio su Cartone — 106 x 72 cm",
-      "description": "",
+      "description": "After a long journey through snow, the work holds the instant when a distant presence comes into view.",
       "image": "Images/Olio/Matrei domus-NUCLEAR BASS TONE.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "Dopo un lungo viaggio nella neve, l’opera trattiene l’istante in cui una presenza lontana appare allo sguardo.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/14313650/matrei-domus-nuclear-bass-tone",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Oil / Graphite / Pastel / Pigments on Cardboard",
+          "it": "Pittura, Olio / Grafite / Pastello / Pigmenti su Cartone"
+        },
+        "dimensions": {
+          "en": "Height 105 cm, Width 72 cm",
+          "it": "Altezza 105 cm, larghezza 72 cm"
+        },
+        "framing": {
+          "en": "Non disponibile",
+          "it": "Non disponibile"
+        }
+      }
     },
     {
       "id": "work-versus-self-centred",
@@ -678,9 +1990,29 @@
       "category": "olio",
       "technique": "Olio",
       "details": "Olio su Cartone — 110 x 74 cm",
-      "description": "",
+      "description": "A direct movement toward daylight suggests a passage out of inwardness and into clearer space.",
       "image": "Images/Olio/Versus-SELF-CENTRED.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "Un movimento diretto verso la luce del giorno suggerisce il passaggio dall’interiorità a uno spazio più aperto.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/14301128/versus-self-centred",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Oil / Graphite / Lacquer / Pencil / Pigments on Cardboard",
+          "it": "Pittura, Olio / Grafite / Lacca / Matita / Pigmenti su Cartone"
+        },
+        "dimensions": {
+          "en": "Height 110 cm, Width 73 cm",
+          "it": "Altezza 110 cm, larghezza 73 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-sine-noctis-feat-from-after-life",
@@ -688,9 +2020,29 @@
       "category": "olio",
       "technique": "Olio",
       "details": "Olio su Cartone — 105 x 75 cm",
-      "description": "",
+      "description": "A light remains through the night and toward the next day, tracing the quiet threshold between darkness and dawn.",
       "image": "Images/Olio/Sine noctis-Feat. from AFTER LIFE.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "Una luce resiste durante la notte e verso il giorno successivo, delineando la soglia silenziosa tra buio e alba.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/14294927/sine-noctis-feat-from-after-life",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Oil / Charcoal / Chalk / Graphite / Pencil / Pigments on Cardboard",
+          "it": "Pittura, Olio / Carbone / Gesso / Grafite / Matita / Pigmenti su Cartone"
+        },
+        "dimensions": {
+          "en": "Height 104 cm, Width 74 cm",
+          "it": "Altezza 104 cm, larghezza 74 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-dirimente",
@@ -698,9 +2050,29 @@
       "category": "olio",
       "technique": "Olio",
       "details": "Olio su Cartone — 109 x 70 cm",
-      "description": "",
+      "description": "A recollection of Venice near Palazzo Fortuny in 1993, shaped by a search for grey eyes reflected in water.",
       "image": "Images/Olio/Dirimente.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "Un ricordo di Venezia, vicino a Palazzo Fortuny nel 1993, prende forma nella ricerca di occhi grigi riflessi nell’acqua.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/14258918/dirimente",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Oil / Charcoal / Graphite on Cardboard",
+          "it": "Pittura, Olio / Carbone / Grafite su Cartone"
+        },
+        "dimensions": {
+          "en": "Height 109 cm, Width 70 cm",
+          "it": "Altezza 109 cm, larghezza 70 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-materiae-machina",
@@ -708,9 +2080,29 @@
       "category": "aerografo",
       "technique": "Aerografo",
       "details": "Aerografo su Cartone — 100 x 80 cm",
-      "description": "",
+      "description": "Forest, stone, water and wood appear as natural forces in dialogue, alternately coming together and separating.",
       "image": "Images/Altro/test.jpg",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "Bosco, pietra, acqua e legno emergono come elementi naturali in dialogo, tra momenti di unione e separazione.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/14249699/materiae-machina-mechanical-rhapsody-of-nature",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Airbrush / Watercolor / Graphite / Ink / Pigments on Cardboard",
+          "it": "Pittura, Aerografo / Acquerello / Grafite / Inchiostro / Pigmenti su Cartone"
+        },
+        "dimensions": {
+          "en": "Height 100 cm, Width 80 cm",
+          "it": "Altezza 100 cm, larghezza 80 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-suspensio-crashing-down-frame",
@@ -718,9 +2110,29 @@
       "category": "olio",
       "technique": "Olio",
       "details": "Olio su Tela — 40 x 70 cm",
-      "description": "",
+      "description": "The work reflects on the gap between being present and being perceived: one can be near without being seen.",
       "image": "Images/Olio/Suspensio-CRASHING DOWN FRAME.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "L’opera riflette sulla distanza tra esserci ed essere percepiti: si può essere vicini senza essere visti.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/14241560/suspensio-crashing-down-frame",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Oil / Chalk / Graphite / Pigments on Canvas",
+          "it": "Pittura, Olio / Gesso / Grafite / Pigmenti su Tela"
+        },
+        "dimensions": {
+          "en": "Height 40 cm, Width 70 cm",
+          "it": "Altezza 40 cm, larghezza 70 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-signum-rediit-retinae-02",
@@ -728,9 +2140,29 @@
       "category": "olio",
       "technique": "Olio",
       "details": "Olio su Tela — 150 x 100 cm",
-      "description": "",
+      "description": "A visual signal seems to return from memory to the retina, turning recollection into an image that can be seen again.",
       "image": "Images/Olio/Signum rediit retinae 02.PNG",
-      "visible": true
+      "visible": true,
+      "descriptionIt": "Un segnale visivo sembra tornare dalla memoria alla retina, trasformando il ricordo in un’immagine nuovamente percepibile.",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/14206577/signum-rediit-retinae-02",
+      "artworkInfo": {
+        "classification": {
+          "en": "Original Artwork (One Of A Kind)",
+          "it": "Opera originale (pezzo unico)"
+        },
+        "techniques": {
+          "en": "Painting, Oil / Graphite / Lacquer / Pencil / Pigments / Silverpoint on Canvas",
+          "it": "Pittura, Olio / Grafite / Lacca / Matita / Pigmenti / Punta d'argento su Tela"
+        },
+        "dimensions": {
+          "en": "Height 150 cm, Width 100 cm",
+          "it": "Altezza 150 cm, larghezza 100 cm"
+        },
+        "framing": {
+          "en": "This artwork is not framed",
+          "it": "Opera non incorniciata"
+        }
+      }
     },
     {
       "id": "work-image-i-2019",
@@ -740,7 +2172,25 @@
       "details": "Grafite su Tavola — 59,7 x 30,5 cm",
       "description": "",
       "image": "Images/Altro/test.jpg",
-      "visible": true
+      "visible": true,
+      "artworkInfo": {
+        "classification": {
+          "en": "Non disponibile",
+          "it": "Non disponibile"
+        },
+        "techniques": {
+          "en": "Graphite",
+          "it": "Grafite"
+        },
+        "dimensions": {
+          "en": "Height 59 cm, Width 30 cm",
+          "it": "Altezza 59 cm, larghezza 30 cm"
+        },
+        "framing": {
+          "en": "Non disponibile",
+          "it": "Non disponibile"
+        }
+      }
     },
     {
       "id": "work-signum-rediit-03-2019",
@@ -750,7 +2200,25 @@
       "details": "Olio su lamina, argilla e supporto in rete metallica — 149,9 x 100,3 cm",
       "description": "",
       "image": "Images/Altro/test.jpg",
-      "visible": true
+      "visible": true,
+      "artworkInfo": {
+        "classification": {
+          "en": "Non disponibile",
+          "it": "Non disponibile"
+        },
+        "techniques": {
+          "en": "Oil",
+          "it": "Olio"
+        },
+        "dimensions": {
+          "en": "Height 149 cm, Width 100 cm",
+          "it": "Altezza 149 cm, larghezza 100 cm"
+        },
+        "framing": {
+          "en": "Non disponibile",
+          "it": "Non disponibile"
+        }
+      }
     },
     {
       "id": "work-tutior-2019",
@@ -760,7 +2228,25 @@
       "details": "Olio su lamina, argilla e supporto in rete metallica — 39,4 x 69,9 cm",
       "description": "",
       "image": "Images/Altro/test.jpg",
-      "visible": true
+      "visible": true,
+      "artworkInfo": {
+        "classification": {
+          "en": "Non disponibile",
+          "it": "Non disponibile"
+        },
+        "techniques": {
+          "en": "Oil",
+          "it": "Olio"
+        },
+        "dimensions": {
+          "en": "Height 39 cm, Width 69 cm",
+          "it": "Altezza 39 cm, larghezza 69 cm"
+        },
+        "framing": {
+          "en": "Non disponibile",
+          "it": "Non disponibile"
+        }
+      }
     },
     {
       "id": "work-suspensio-03-2020",
@@ -770,7 +2256,25 @@
       "details": "Olio su lamina, argilla e supporto in rete metallica — 69,9 x 39,4 cm",
       "description": "",
       "image": "Images/Altro/test.jpg",
-      "visible": true
+      "visible": true,
+      "artworkInfo": {
+        "classification": {
+          "en": "Non disponibile",
+          "it": "Non disponibile"
+        },
+        "techniques": {
+          "en": "Oil",
+          "it": "Olio"
+        },
+        "dimensions": {
+          "en": "Height 69 cm, Width 39 cm",
+          "it": "Altezza 69 cm, larghezza 39 cm"
+        },
+        "framing": {
+          "en": "Non disponibile",
+          "it": "Non disponibile"
+        }
+      }
     }
   ],
   "featuredWorkIds": [

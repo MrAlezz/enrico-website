@@ -13,6 +13,21 @@
   const localized = (english, italian) => window.SITE_I18N
     ? window.SITE_I18N.text(english, italian)
     : english;
+  const workDescription = work => {
+    const descriptionIt = typeof work.descriptionIt === 'string' ? work.descriptionIt.trim() : '';
+    const description = window.SITE_I18N?.language === 'it' && descriptionIt
+      ? descriptionIt
+      : work.description;
+    return typeof description === 'string' ? description.trim() : '';
+  };
+  const unavailable = 'Non disponibile';
+  const artworkInfoValue = (work, key) => {
+    const language = window.SITE_I18N?.language === 'it' ? 'it' : 'en';
+    const value = work.artworkInfo?.[key];
+    if (typeof value === 'string') return value.trim() || unavailable;
+    if (value && typeof value[language] === 'string') return value[language].trim() || unavailable;
+    return unavailable;
+  };
   const workDetails = details => {
     if (!details || !window.SITE_I18N || window.SITE_I18N.language === 'it') return details || '';
     return details
@@ -30,7 +45,7 @@
       .replace(/\s[xX]\s/g, ' × ');
   };
   function card(w, home){
-    const description = typeof w.description === 'string' ? w.description.trim() : '';
+    const description = workDescription(w);
     const detailUrl = `artwork.html?id=${encodeURIComponent(w.id)}`;
     return `<article class="work-card" id="${esc(w.id)}" data-category="${esc(w.category)}">
       <div class="work-image-wrapper"><img class="work-image" src="${esc(w.image||'')}" alt="${esc(w.title)}" loading="lazy"><div class="work-fallback"><span>${esc(w.title)}</span></div></div>
@@ -147,7 +162,8 @@
     const image=String(work.image||'');
     const details=workDetails(work.details);
     const category=window.SITE_I18N ? window.SITE_I18N.category(work.category,work.technique) : work.technique||work.category;
-    const description=typeof work.description==='string' ? work.description.trim() : '';
+    const description=workDescription(work);
+    const sourceUrl=safeExternalUrl(work.sourceUrl);
     const url=location.href;
     const descriptionText=description||`${title} — ${category}${details?`, ${details}`:''}.`;
     container.innerHTML=`<article class="artwork-detail">
@@ -157,13 +173,28 @@
         <p class="panel__eyebrow">${esc(category)}</p>
         <h1 class="panel__title">${esc(title)}</h1>
         <p class="panel__sub">${esc(details)}</p>
-        ${description?`<p class="work-desc">${esc(description)}</p>`:''}
         <div class="artwork-detail__actions">
           <a class="btn btn--solid" href="index.html#contatti">${esc(localized('Inquire about this work', 'Richiedi informazioni'))}</a>
           <button class="artwork-share" type="button" data-share-url="${esc(url)}">${esc(localized('Share artwork', 'Condividi opera'))}</button>
+          ${sourceUrl?`<a class="artwork-share" href="${esc(sourceUrl)}" target="_blank" rel="noopener noreferrer">${esc(localized('Source: ArtMajeur listing', 'Fonte: scheda ArtMajeur'))}</a>`:''}
         </div>
       </div>
-    </article>`;
+    </article>
+    <section class="artwork-about" aria-labelledby="artworkAboutTitle">
+      <h2 class="artwork-about__title" id="artworkAboutTitle">${esc(localized('About this artwork', 'Informazioni sull’opera'))}</h2>
+      <div class="artwork-about__grid">
+        <div class="artwork-about__description">
+          <h3 class="artwork-about__label">${esc(localized('Artwork description', 'Descrizione dell’opera'))}</h3>
+          <p>${esc(description || unavailable)}</p>
+        </div>
+        <dl class="artwork-about__facts">
+          <div><dt>${esc(localized('Classification', 'Classificazione'))}</dt><dd>${esc(artworkInfoValue(work, 'classification'))}</dd></div>
+          <div><dt>${esc(localized('Techniques', 'Tecniche'))}</dt><dd>${esc(artworkInfoValue(work, 'techniques'))}</dd></div>
+          <div><dt>${esc(localized('Dimensions', 'Dimensioni'))}</dt><dd>${esc(artworkInfoValue(work, 'dimensions'))}</dd></div>
+          <div><dt>${esc(localized('Framing', 'Cornice'))}</dt><dd>${esc(artworkInfoValue(work, 'framing'))}</dd></div>
+        </dl>
+      </div>
+    </section>`;
     document.title=`${title} — #ENRICO.`;
     const metaDescription=document.querySelector('meta[name="description"]');
     if(metaDescription) metaDescription.content=descriptionText;
