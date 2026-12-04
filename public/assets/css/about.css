@@ -551,3 +551,49 @@
       .data-table td:first-child { white-space: normal; }
       .site-footer { padding: 2rem 1rem; }
     }
+
+    @media (min-width: 601px) and (max-width: 1024px) {
+      .site-header, .subnav { padding-left: 2rem; padding-right: 2rem; }
+      .header-right { gap: 1rem; }
+      .search-box input { width: 125px; }
+      .search-box input:focus { width: 160px; }
+      .header-cta { display: none; }
+      .page-hero, .page-section, .cta-band { padding-left: 2rem; padding-right: 2rem; }
+      .page-hero { padding-top: 6rem; padding-bottom: 4.5rem; }
+      .about__inner { gap: 2.5rem; }
+      .about__name, .page-section__title { font-size: clamp(3rem, 6vw, 4rem); }
+      .page-section { padding-top: 4.5rem; padding-bottom: 4.5rem; }
+    }
+
+    .table-scroll {
+      max-width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    @media (max-width: 600px) {
+      .site-header {
+        padding-left: max(1rem, env(safe-area-inset-left));
+        padding-right: max(1rem, env(safe-area-inset-right));
+      }
+
+      .menu-toggle-btn, .nav a, .sidebar-menu a, .subnav a, .btn {
+        min-height: 44px;
+      }
+
+      .data-table {
+        min-width: 500px;
+      }
+
+      .info-card {
+        padding: 1.25rem;
+      }
+
+      .cta-band h2 {
+        font-size: clamp(2.2rem, 10vw, 3rem);
+      }
+    }
+
+    @media (hover: none) {
+      .info-card:hover { border-color: var(--border-color); }
+    }

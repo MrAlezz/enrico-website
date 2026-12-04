@@ -1078,3 +1078,130 @@ button:hover .icon-inline {
     margin-bottom: 1.5rem;
   }
 }
+
+@media (min-width: 761px) and (max-width: 1024px) {
+  .site-header {
+    padding: 0 2rem;
+  }
+
+  .header-right {
+    gap: 1rem;
+  }
+
+  .search-box input {
+    width: 125px;
+  }
+
+  .search-box input:focus {
+    width: 160px;
+  }
+
+  .header-cta {
+    display: none;
+  }
+
+  .collection-page {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+
+  .track {
+    gap: 1.25rem;
+  }
+
+  .track .work-image-wrapper {
+    height: clamp(260px, 32vw, 340px);
+  }
+
+  .artwork-detail-page {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}
+
+@media (max-width: 760px) {
+  :root {
+    --header-height: 72px;
+  }
+
+  .site-header {
+    height: var(--header-height);
+    padding-left: max(1rem, env(safe-area-inset-left));
+    padding-right: max(1rem, env(safe-area-inset-right));
+  }
+
+  .nav {
+    gap: 0.75rem;
+  }
+
+  .nav a {
+    font-size: 0.88rem;
+    letter-spacing: 0.8px;
+  }
+
+  .menu-toggle-btn,
+  .nav a,
+  .sidebar-menu a,
+  .filter-tab,
+  .arrow,
+  .btn,
+  .language-toggle {
+    min-height: 44px;
+  }
+
+  .header-right {
+    gap: 0.5rem;
+  }
+
+  .header-right .search-box,
+  .header-right .header-cta {
+    display: none;
+  }
+
+  .collection-heading h1 {
+    font-size: clamp(2.8rem, 13vw, 4rem);
+  }
+
+  .filter-tabs {
+    gap: 0.55rem;
+  }
+
+  .filter-tab {
+    padding: 0.5rem 0.8rem;
+    font-size: 0.95rem;
+  }
+
+  .track .work-image-wrapper {
+    height: clamp(260px, 78vw, 380px);
+    padding: 1rem;
+  }
+
+  .track .work-info .panel__title {
+    font-size: 1.45rem;
+  }
+
+  .lightbox-modal {
+    padding: 1rem;
+  }
+
+  .lightbox-close {
+    top: 1rem;
+    right: 1rem;
+  }
+}
+
+@media (min-width: 761px) and (max-width: 900px) {
+  .artwork-detail {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+  }
+
+  .artwork-detail__image {
+    min-height: 48vh;
+  }
+}
+
+@media (hover: none) {
+  .work-image-wrapper:hover .work-image { transform: none; }
+  .arrow:hover:not(:disabled) { transform: none; }
+}
