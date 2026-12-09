@@ -57,6 +57,7 @@
         <a href="about.html">About</a>
         <a href="#contatti">Contact</a>
       </nav>
+      <button class="language-toggle" id="languageToggle" type="button" aria-label="Switch to Italian">IT</button>
     </div>
 
     <div class="header-right">
@@ -199,6 +200,7 @@
   </footer>
 
   <!-- JAVASCRIPT FOR INTERACTIVITY -->
+  <script src="translations.js"></script>
   <script src="cms-client.js"></script>
   <script>
     document.addEventListener('DOMContentLoaded', async () => {
@@ -428,9 +430,9 @@
 
       copyEmailBtn.addEventListener('click', () => {
         navigator.clipboard.writeText(emailText).then(() => {
-          showToast('Email address copied!');
+          showToast(window.SITE_I18N.text('Email address copied!', 'Indirizzo email copiato!'));
         }).catch(() => {
-          showToast('Email: ' + emailText);
+          showToast(window.SITE_I18N.text('Email: ', 'Email: ') + emailText);
         });
       });
 
@@ -441,10 +443,10 @@
         const email = document.getElementById('email').value.trim();
         const message = document.getElementById('message').value.trim();
 
-        const subject = encodeURIComponent('Inquiry from ' + name);
+        const subject = encodeURIComponent(window.SITE_I18N.text('Inquiry from ', 'Richiesta da ') + name);
         const body = encodeURIComponent(message + '\n\n— ' + name + ' (' + email + ')');
 
-        showToast('Opening your email app...');
+        showToast(window.SITE_I18N.text('Opening your email app...', 'Apertura del programma email...'));
         window.location.href = `mailto:${emailText}?subject=${subject}&body=${body}`;
         contactForm.reset();
       });

@@ -37,7 +37,10 @@
   form.appendChild(panel);
   input.setAttribute('aria-controls', 'searchResults');
   input.setAttribute('autocomplete', 'off');
-  input.setAttribute('placeholder', 'Search the site...');
+  function localized(english, italian) {
+    return window.SITE_I18N ? window.SITE_I18N.text(english, italian) : english;
+  }
+  input.setAttribute('placeholder', localized('Search the site...', 'Cerca nel sito...'));
 
   /* ---------- Helpers ---------- */
   function norm(s) {
@@ -77,7 +80,7 @@
           clean(card.querySelector('.panel__sub')),
           clean(card.querySelector('.work-desc'))
         ].filter(Boolean).join(' — '),
-        hash: card.id ? '#' + card.id : '#opere'
+        href: card.id ? 'artwork.html?id=' + encodeURIComponent(card.id) : 'artworks.html'
       });
     });
 
@@ -215,21 +218,21 @@
   function render(results, toks, q, partial) {
     var html = '';
     if (!results.length) {
-      html += '<div class="sr-empty">No results for “' + esc(q) + '”</div>';
+      html += '<div class="sr-empty">' + esc(localized('No results for', 'Nessun risultato per')) + ' “' + esc(q) + '”</div>';
     } else {
       results.forEach(function (it, i) {
         var h = hrefFor(it);
         var ext = it.external ? ' target="_blank" rel="noopener"' : '';
         html +=
           '<a class="sr-item" role="option" data-i="' + i + '" href="' + esc(h || '#') + '"' + ext + '>' +
-            '<span class="sr-type">' + esc(it.type) + ' · ' + esc(PAGE_LABEL[it.file] || it.file) + '</span>' +
+            '<span class="sr-type">' + esc(localized(it.type, it.type === 'Artwork' ? 'Opera' : it.type === 'Profile' ? 'Profilo' : it.type === 'Section' ? 'Sezione' : 'Contatti')) + ' · ' + esc(localized(PAGE_LABEL[it.file] || it.file, PAGE_LABEL[it.file] === 'Home' ? 'Home' : PAGE_LABEL[it.file] === 'About' ? 'Profilo' : PAGE_LABEL[it.file] === 'Artworks' ? 'Opere' : it.file)) + '</span>' +
             '<span class="sr-title">' + highlight(it.title, toks) + '</span>' +
             '<span class="sr-snippet">' + highlight(snippet(it.text, toks), toks) + '</span>' +
           '</a>';
       });
     }
     if (partial) {
-      html += '<div class="sr-note">Showing results from this page only. Other pages can be searched when the site is opened from a web server.</div>';
+      html += '<div class="sr-note">' + esc(localized('Showing results from this page only. Other pages can be searched when the site is opened from a web server.', 'Mostro i risultati di questa pagina. Le altre pagine sono ricercabili quando il sito è aperto da un server web.')) + '</div>';
     }
     panel.innerHTML = html;
     panel.classList.add('open');

@@ -14,6 +14,7 @@
     ['Complete Collection', 'Collezione completa'],
     ['Techniques', 'Tecniche'],
     ['All Works', 'Tutte le opere'],
+    ['All', 'Tutte'],
     ['Get in touch', 'Contattami'],
     ['Search the site...', 'Cerca nel sito...'],
     ['Search site', 'Cerca nel sito'],
@@ -143,14 +144,136 @@
     ['No results found', 'Nessun risultato'],
     ['More results available — refine your search.', 'Ci sono altri risultati: affina la ricerca.'],
     ['Search results', 'Risultati della ricerca'],
-    ['The', 'Il'],
-    ['on', 'su']
+    ['Navigation', 'Navigazione'],
+    ['Sections', 'Sezioni'],
+    ['Main', 'Principale'],
+    ['Close image', 'Chiudi immagine'],
+    ['Close menu', 'Chiudi menu'],
+    ['All Works', 'Tutte le opere'],
+    ['All (76)', 'Tutte (76)'],
+    ['Continue reading', 'Continua a leggere'],
+    ['Show more', 'Mostra altro'],
+    ['Show less', 'Mostra meno'],
+    ['Inquiry from ', 'Richiesta da '],
+    ['Olio su Tela — 56 x 30 cm', 'Oil on canvas — 56 × 30 cm'],
+    ['La sua produzione si distingue per l’utilizzo di materiali differenti, per la stratificazione delle superfici e per un processo creativo che parte spesso dalla memoria e dall’esperienza personale.', 'His work is distinguished by its use of varied materials, layered surfaces and a creative process often rooted in memory and personal experience.'],
+    ['La superficie tradizionale della pittura.', 'The traditional surface of painting.'],
+    ['La consistenza fisica del supporto.', 'The physical substance of the support.'],
+    ['La luminosità dei materiali.', 'The luminosity of the materials.'],
+    ['La profondità visiva delle stratificazioni.', 'The visual depth of layered surfaces.'],
+    ['La presenza del segno grafico.', 'The presence of the drawn mark.'],
+    ['Questa combinazione contribuisce a rendere le opere differenti da una semplice pittura realizzata con una tecnica unica.', 'This combination makes the works more than paintings made with a single technique.'],
+    ['Il risultato è una superficie che può essere osservata sia come composizione cromatica sia come costruzione materica.', 'The result is a surface that can be viewed both as a colour composition and as a material construction.'],
+    ['Il colore', 'Colour'],
+    ['Il colore costituisce uno degli strumenti principali della sua ricerca.', 'Colour is one of the central tools in his research.'],
+    ['Non sembra essere utilizzato soltanto per definire forme o creare effetti decorativi, ma per costruire rapporti visivi e trasmettere sensazioni.', 'It is used not only to define forms or create decorative effects, but also to build visual relationships and convey sensations.'],
+    ['Le tonalità possono assumere un ruolo autonomo, creando tensioni e armonie che non dipendono necessariamente dalla presenza di soggetti riconoscibili.', 'Tones can take on an independent role, creating tensions and harmonies that do not necessarily depend on recognizable subjects.'],
+    ['Le quattro opere sono documentate con dimensioni di 150 × 156 centimetri e con l’impiego di tela, acciaio, pigmenti, olio, acrilico e grafite.', 'The four works are documented at 150 × 156 centimetres and use canvas, steel, pigments, oil, acrylic and graphite.'],
+    ['CAM', 'CAM'],
+    ['La scelta di formati importanti è significativa: queste opere non sono semplicemente piccoli esercizi grafici, ma composizioni che richiedono uno spazio di osservazione adeguato.', 'The large formats are significant: these are not small drawing studies, but compositions that call for room to be viewed.'],
+    ['La loro lettura può cambiare in funzione della distanza: da lontano prevale l’equilibrio generale, mentre da vicino diventano maggiormente visibili le singole tracce e le sovrapposizioni.', 'The way they are read can change with viewing distance: from afar, the overall balance comes forward; up close, individual marks and layers become more visible.'],
+    ['Il percorso di Enrico Vucemillo ha radici familiari nell’ambiente della scultura.', 'Enrico Vucemillo’s path has roots in a family environment shaped by sculpture.'],
+    ['La sua formazione artistica comincia infatti nell’atelier di scultura della famiglia, un contesto nel quale entra in contatto fin da giovane con la materia, le tecniche manuali e la costruzione dell’opera.', 'His artistic education began in the family sculpture studio, where he encountered materials, hands-on techniques and the making of artworks from an early age.'],
+    ['Questa esperienza iniziale è importante perché permette di comprendere una caratteristica che rimane presente anche nella sua produzione più recente: la pittura non è considerata esclusivamente come applicazione del colore su una superficie, ma come ricostruzione fisica e visiva.', 'This early experience helps explain a quality that remains present in his more recent work: painting is not simply the application of colour to a surface, but a physical and visual construction.'],
+    ['Nella sua biografia personale racconta anche il rapporto con il nonno Lodovico, al quale era legato attraverso le prime esperienze con l’argilla e la lavorazione della materia.', 'His personal biography also recalls his bond with his grandfather Lodovico, with whom he first worked with clay and explored the shaping of materials.'],
+    ['La sua sensibilità artistica si sviluppa inoltre attraverso lo studio degli autori classici, la frequentazione di workshop e l’interesse per le sperimentazioni artistiche che hanno caratterizzato gli anni Settanta in Italia.', 'His artistic sensibility also developed through the study of classical artists, workshops and an interest in the experimentation that marked Italian art in the 1970s.'],
+    ['Un aspetto particolarmente interessante è il rapporto tra la sua pittura e la filosofia.', 'A particularly compelling aspect is the relationship between his painting and philosophy.'],
+    ['Alcuni suoi lavori fanno esplicito riferimento al pensiero di Emanuele Severino e Martin Heidegger, affrontando questioni come il tempo, l’essere, il divenire, la memoria e il significato del mito.', 'Some of his works explicitly refer to the thought of Emanuele Severino and Martin Heidegger, exploring time, being, becoming, memory and the meaning of myth.'],
+    ['Per comprendere Vucemillo è quindi utile considerare contemporaneamente tre aspetti: la sua formazione universitaria, la sua ricerca artistica e pittorica e la sua riflessione sul rapporto tra esperienza individuale e realtà collettiva.', 'To understand Vucemillo, it helps to consider three strands together: his university education, his artistic and painting practice, and his reflections on the relationship between individual experience and collective reality.'],
+    ['Materiale o tecnica', 'Material or technique'],
+    ['Funzione espressiva', 'Expressive function'],
+    ['Profondità e stratificazione cromatica', 'Depth and chromatic layering'],
+    ['Campiture e sovrapposizioni', 'Fields of colour and overlays'],
+    ['Segno, struttura e disegno', 'Line, structure and drawing'],
+    ['Traccia iniziale e costruzione dell’immagine', 'Initial trace and image construction'],
+    ['Intensità e qualità materica', 'Intensity and material quality'],
+    ['Superficie, brillantezza e finitura', 'Surface, brilliance and finish'],
+    ['Rai Alto Adige: il significato dell’errore', 'Rai Alto Adige: the meaning of error'],
+    ['Un aspetto da approfondire riguarda il modo in cui Vucemillo viene presentato e valutato dalla critica.', 'One area to explore is how Vucemillo is presented and assessed by critics.'],
+    ['Tra i nomi riportati nei riferimenti critici della sua biografia figurano:', 'Names cited in critical references to his biography include:'],
+    ['Tra i contributi documentabili, il testo di Gianluigi Guarneri per SIMUL rappresenta un riferimento concreto.', 'Among the documented contributions, the text by Gianluigi Guarneri for SIMUL is a concrete reference.'],
+    ['La sua lettura sottolinea la capacità di Vucemillo di lavorare sulla simultaneità delle immagini, sulle stratificazioni e sulla relazione tra frammenti visivi.', 'His reading highlights Vucemillo’s work with simultaneity, layers and the relationships between visual fragments.'],
+    ['Anche la partecipazione a pubblicazioni e repertori dedicati all’arte contemporanea costituisce un elemento da considerare.', 'His contributions to publications and reference books on contemporary art are also part of his profile.'],
+    ['Nel profilo ArtMajeur vengono segnalate, tra le altre cose, selezioni per pubblicazioni e cataloghi artistici, nonché una presenza alla Agora Gallery di New York.', 'The ArtMajeur profile also notes selections for art publications and catalogues, as well as a presence at Agora Gallery in New York.'],
+    ['Questi elementi contribuiscono alla costruzione della sua identità pubblica di artista, anche se devono essere valutati distinguendo tra visibilità, riconoscimento critico e consacrazione istituzionale.', 'These elements contribute to his public identity as an artist, while calling for a distinction between visibility, critical recognition and institutional recognition.'],
+    ['Galleria Spazio 6, con testo critico del professor Gianluigi Guarneri.', 'Galleria Spazio 6, with a critical text by Professor Gianluigi Guarneri.'],
+    ['Esposizione presso la Galleria Via Margutta.', 'Exhibition at Galleria Via Margutta.'],
+    ['Partecipazione alla fiera internazionale ArtExpo Paris.', 'Participation in the international ArtExpo Paris fair.'],
+    ['Partecipazione segnalata dal profilo del Catalogo Arte Moderna.', 'Participation noted in the Catalogo Arte Moderna profile.'],
+    ['Riferimenti alla Agora Gallery di New York nei profili del Catalogo Arte Moderna e di ArtMajeur.', 'References to Agora Gallery in New York appear in the Catalogo Arte Moderna and ArtMajeur profiles.'],
+    ['Esposizione collettiva di design e disegno.', 'Group exhibition of design and drawing.'],
+    ['Esposizione d’arte.', 'Art exhibition.'],
+    ['Workshop artistico e disegno.', 'Art workshop and drawing.'],
+    ['Esposizioni e presentazioni.', 'Exhibitions and presentations.'],
+    ['Progetto espositivo.', 'Exhibition project.'],
+    ['Esposizione.', 'Exhibition.'],
+    ['Partecipazione alla fiera.', 'Participation in the fair.'],
+    ['Selezioni editoriali e partecipazioni artistiche', 'Editorial selections and artistic participation'],
+    ['Realizza ', 'Creates '],
+    ['Mostra con testo critico di Gianluigi Guarneri (marzo). Realizza ', 'Exhibition with a critical text by Gianluigi Guarneri (March). Creates '],
+    ['Ciclo E. Severino', 'E. Severino cycle'],
+    ['Iniziative espositive in Italia', 'Exhibitions in Italy'],
+    ['Brescia, Castello e Arezzo (febbraio-marzo). Il 20 ottobre intervista a Rai Alto Adige, ', 'Brescia, Castello and Arezzo (February–March). On 20 October, an interview on Rai Alto Adige, '],
+    ['Per informazioni riguardo opere disponibili, acquisizioni, collaborazioni o mostre, scrivimi o usa i recapiti qui sotto.', 'For information about available artworks, acquisitions, collaborations or exhibitions, send a message or use the contact details below.'],
+    ['Per informazioni riguardo opere disponibili, acquisizioni, collaborazioni o mostre, invia un messaggio o usa i recapiti qui sotto.', 'For information about available artworks, acquisitions, collaborations or exhibitions, send a message or use the contact details below.'],
+    ['Atelier di scultura, laurea in Architettura', 'Sculpture studio, degree in Architecture'],
+    ['Italia — Padova, Merano', 'Italy — Padua, Merano'],
+    ['Pittura, grafite, ricerca filosofica', 'Painting, graphite, philosophical research'],
+    ['Emanuele Severino, Martin Heidegger', 'Emanuele Severino, Martin Heidegger'],
+    ['Emanuele Severino, Martin Heidegger', 'Emanuele Severino, Martin Heidegger'],
+    ['Esposizione collettiva di design e disegno.', 'Group exhibition of design and drawing.'],
+    ['Esposizione d’arte.', 'Art exhibition.'],
+    ['Esposizioni e presentazioni.', 'Exhibitions and presentations.'],
+    ['Progetto espositivo.', 'Exhibition project.'],
+    ['Partecipazione alla fiera.', 'Participation in the fair.'],
+    ['La superficie tradizionale della pittura.', 'The traditional surface of painting.'],
+    ['La consistenza fisica del supporto.', 'The physical substance of the support.'],
+    ['La luminosità dei materiali.', 'The luminosity of the materials.'],
+    ['La profondità visiva delle stratificazioni.', 'The visual depth of layered surfaces.'],
+    ['La presenza del segno grafico.', 'The presence of the drawn mark.'],
+    ['Per comprendere Vucemillo è quindi utile considerare contemporaneamente tre aspetti: la sua formazione universitaria, la sua ricerca artistica e pittorica e la sua riflessione sul rapporto tra esperienza individuale e realtà collettiva.', 'To understand Vucemillo, it helps to consider three strands together: his university education, his artistic and painting practice, and his reflections on the relationship between individual experience and collective reality.'],
+    ['Una delle opere più utili per comprendere il rapporto tra pittura e filosofia. Il riferimento al mito e al pensiero di Severino suggerisce una riflessione sulle origini, sull’essere e sul modo in cui l’uomo costruisce le proprie rappresentazioni del mondo. Il titolo richiama una dimensione originaria: il mito come forma attraverso la quale l’essere umano cerca di dare significato alla realtà. La composizione materica e la frammentazione dell’immagine possono essere lette come una traduzione visiva di questa ricerca.', 'One of the works that best reveals the relationship between painting and philosophy. Its references to myth and Severino suggest a reflection on origins, being and the ways people construct their representations of the world. The title points to an origin: myth as a way for humanity to make sense of reality. The material composition and fragmented image can be read as a visual translation of this inquiry.'],
+    ['Quest’opera presenta un titolo particolarmente forte. Lo squartamento suggerisce una separazione, una rottura, una scomposizione di qualcosa che precedentemente appariva unitario. È possibile interpretarlo come il tentativo di analizzare il mito nelle sue componenti, mettendo in evidenza le tensioni che lo costituiscono. Il concetto è vicino al procedimento pittorico di Vucemillo: partire da una struttura e trasformarla attraverso la frammentazione.', 'This work has a striking title. The idea of tearing apart suggests separation, rupture and the breaking down of something that once appeared unified. It can be read as an attempt to analyse myth and reveal its constituent tensions. The idea is close to Vucemillo’s painting process: starting from a structure and transforming it through fragmentation.'],
+    ['Il termine greco Archè indica il principio, l’origine o il fondamento; nella filosofia presocratica rappresenta la ricerca di ciò da cui tutto deriva o del principio che organizza la realtà. Il titolo inserisce l’opera in una dimensione di ricerca che va oltre il dato visivo: la pittura può essere letta come un’indagine sull’origine delle forme, sulla loro trasformazione e sulla possibilità di ricondurre la molteplicità a un principio compositivo.', 'The Greek word Archè means principle, origin or foundation. In pre-Socratic philosophy, it refers to the search for what everything derives from, or for the principle that organizes reality. The title places the work in an inquiry that goes beyond the visible: painting becomes a way to explore the origins of forms, their transformation and the possibility of finding a compositional principle within multiplicity.'],
+    ['L’opera mette in relazione due concetti molto importanti: memoria ed eternità. Il ricordo è normalmente associato al passato, a qualcosa che non è più presente nella sua forma originaria; l’eternità introduce invece una dimensione che supera il tempo ordinario. Il riferimento a Severino permette di leggere il titolo come una riflessione sulla permanenza dell’essere e sul rapporto tra ciò che appare e ciò che scompare nella nostra esperienza quotidiana.', 'The work brings together two important ideas: memory and eternity. Memory is usually associated with the past, with something no longer present in its original form; eternity, by contrast, points beyond ordinary time. The reference to Severino invites us to read the title as a reflection on the permanence of being and on what appears and disappears in everyday experience.'],
+    ['Il risultato non è una semplice astrazione geometrica e nemmeno una rappresentazione figurativa tradizionale.', 'The result is neither a simple geometric abstraction nor a traditional figurative representation.'],
+    ['È piuttosto una composizione nella quale possono convivere elementi riconoscibili e forme che sembrano appartenere a una dimensione completamente differente.', 'Instead, it is a composition in which recognizable elements can coexist with forms that seem to belong to a completely different dimension.'],
+    ['Tra le tecniche e i materiali documentati nella sua produzione troviamo:', 'Documented materials and techniques in his work include:'],
+    ['Il 20 ottobre 2025 Rai Alto Adige ha dedicato a Enrico Vucemillo una puntata della trasmissione Percorsi Creativi, intitolata Errore.', 'On 20 October 2025, Rai Alto Adige dedicated an episode of Percorsi Creativi, titled Errore (Error), to Enrico Vucemillo.'],
+    ['Questa intervista merita attenzione perché permette di entrare nella dimensione più personale della sua ricerca.', 'This interview offers a more personal view of his artistic research.'],
+    ['Nella pittura tradizionale, l’errore è spesso qualcosa da correggere: un’imprecisione, una deviazione dal progetto iniziale o una difficoltà tecnica.', 'In traditional painting, error is often something to correct: an inaccuracy, a departure from the initial plan or a technical difficulty.'],
+    ['Nella ricerca artistica contemporanea, invece, l’errore può diventare una possibilità creativa.', 'In contemporary artistic research, however, error can become a creative possibility.'],
+    ['Un segno imprevisto può suggerire una nuova direzione. Una forma che non corrisponde all’intenzione iniziale può generare una composizione più interessante. Una sovrapposizione inattesa può aprire possibilità espressive che non erano state previste.', 'An unexpected mark can suggest a new direction. A form that differs from the original intention can lead to a more compelling composition. An unforeseen layer can open expressive possibilities that were not anticipated.'],
+    ['Nel caso di Vucemillo, questo concetto si collega direttamente alla decostruzione dell’immagine.', 'In Vucemillo’s work, this idea is directly connected to the deconstruction of the image.'],
+    ['Se l’artista parte da una percezione interiore e la trasforma progressivamente, ogni passaggio può introdurre elementi nuovi.', 'If the artist begins with an inner perception and gradually transforms it, each stage can introduce something new.'],
+    ['L’opera finale non è necessariamente la realizzazione fedele di un progetto iniziale, ma il risultato di un processo di ricerca.', 'The final work is not necessarily a faithful execution of an initial plan, but the outcome of a process of inquiry.'],
+    ['L’errore, quindi, può diventare una componente del metodo creativo.', 'Error can therefore become part of the creative method.'],
+    ['© 2026 Enrico Vucemillo. All rights reserved.', '© 2026 Enrico Vucemillo. Tutti i diritti riservati.'],
+    ['The precision is a form of beauty.', 'Precision is a form of beauty.'],
+    ['Airbrush', 'Aerografo'],
+    ['Pigments', 'Pigmenti'],
+    ['Other', 'Altro'],
+    ['L’acciaio introduce una componente che non è esclusivamente pittorica: diventa parte integrante della struttura materiale dell’opera.', 'Steel introduces an element that is not purely pictorial: it becomes an integral part of the work’s material structure.'],
+    ['Si crea così un dialogo tra:', 'This creates a dialogue between:'],
+    ['Le quattro opere sono documentate con dimensioni di 150 × 156 centimetri e con l’impiego di tela, acciaio, pigmenti, olio, acrilico e grafite.', 'The four works are documented at 150 × 156 centimetres and use canvas, steel, pigments, oil, acrylic and graphite.'],
+    ['Per informazioni riguardo opere disponibili, acquisizioni, collaborazioni o mostre, scrivimi o usa i recapiti qui sotto.', 'For information about available artworks, acquisitions, collaborations or exhibitions, send a message or use the contact details below.'],
+    ['Per informazioni riguardo opere disponibili, acquisizioni, collaborazioni o mostre, invia un messaggio o usa i recapiti qui sotto.', 'For information about available artworks, acquisitions, collaborations or exhibitions, send a message or use the contact details below.'],
+    ['Ciclo E. Severino — 2024', 'E. Severino cycle — 2024'],
+    ['Ciclo E. Severino — 2023', 'E. Severino cycle — 2023'],
+    ['Ciclo E. Severino — 2021', 'E. Severino cycle — 2021'],
+    ['Marzo 2023 — Verona', 'March 2023 — Verona'],
+    ['Febbraio 2025 — Brescia', 'February 2025 — Brescia'],
+    ['Marzo 2025 — Castello', 'March 2025 — Castello'],
+    ['Marzo 2025 — Arezzo', 'March 2025 — Arezzo'],
+    ['2020 — Parigi', '2020 — Paris'],
+    ['Università IUAV di Venezia', 'IUAV University of Venice']
   ];
 
   const words = new Map();
+  const normalize = value => String(value).trim().replace(/[’‘]/g, "'").replace(/[–—]/g, '-').replace(/\s+/g, ' ');
   phrasePairs.forEach(([english, italian]) => {
-    words.set(english, { en: english, it: italian });
-    words.set(italian, { en: english, it: italian });
+    words.set(normalize(english), { en: english, it: italian });
+    words.set(normalize(italian), { en: english, it: italian });
   });
 
   const aboutEnglish = {
@@ -235,14 +358,14 @@
   function category(key, fallback) {
     const item = categories[key];
     if (item) return item[language];
-    const phrase = words.get(fallback);
+    const phrase = words.get(normalize(fallback));
     return phrase ? phrase[language] : fallback || '';
   }
 
   function translateTextNode(node) {
     if (!node.__siteOriginalText) node.__siteOriginalText = node.nodeValue;
     const original = node.__siteOriginalText;
-    const value = original.trim().replace(/\s+/g, ' ');
+    const value = normalize(original);
     const pair = words.get(value);
     if (!pair) return;
     const leading = original.match(/^\s*/)[0];
@@ -252,6 +375,25 @@
 
   function apply() {
     document.documentElement.lang = language;
+    document.querySelectorAll('[lang]').forEach(element => {
+      element.setAttribute('lang', language);
+    });
+    const page = location.pathname.split('/').pop();
+    const pageTitle = page === 'about.html'
+      ? text('Artist Profile — #ENRICO.', 'Profilo artista — #ENRICO.')
+      : page === 'artworks.html'
+        ? text('Artworks — #ENRICO.', 'Opere — #ENRICO.')
+        : page === 'artwork.html'
+          ? text('Artwork — #ENRICO.', 'Opera — #ENRICO.')
+          : text('#ENRICO. — Art & Proportion', '#ENRICO. — Arte e proporzione');
+    if (page !== 'artwork.html' || !window.CMS_CONTENT) document.title = pageTitle;
+    const description = document.querySelector('meta[name="description"]');
+    if (description && page === 'about.html') {
+      description.content = text(
+        'Enrico Vucemillo — visual artist. Biography, artistic research, works, exhibitions and essays.',
+        'Enrico Vucemillo — artista visivo. Biografia, ricerca artistica, opere, mostre e approfondimenti.'
+      );
+    }
     const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
     let node;
     while ((node = walker.nextNode())) translateTextNode(node);
@@ -261,7 +403,7 @@
         if (!element.hasAttribute(attribute)) return;
         const key = `__siteOriginal_${attribute}`;
         if (!element[key]) element[key] = element.getAttribute(attribute);
-        const pair = words.get(element[key]);
+        const pair = words.get(normalize(element[key]));
         if (pair) element.setAttribute(attribute, pair[language]);
       });
     });
@@ -310,15 +452,13 @@
   document.addEventListener('DOMContentLoaded', () => {
     document.querySelectorAll('#languageToggle').forEach(button => {
       button.addEventListener('click', () => {
-        language = language === 'en' ? 'it' : 'en';
+        const nextLanguage = language === 'en' ? 'it' : 'en';
         try {
-          localStorage.setItem('enrico-language', language);
+          localStorage.setItem('enrico-language', nextLanguage);
         } catch (error) {
           console.warn('Unable to save the language preference', error);
         }
-        apply();
-        if (window.CMS_CONTENT) applyAbout(window.CMS_CONTENT);
-        document.dispatchEvent(new CustomEvent('site-language-change', { detail: { language } }));
+        location.reload();
       });
     });
     apply();

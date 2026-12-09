@@ -132,10 +132,12 @@
     document.querySelectorAll('.filter-tab').forEach(btn => {
       const filter = btn.getAttribute('data-filter');
       if (filter === 'all') {
-        btn.textContent = `All (${total})`;
+        btn.textContent = `${localized('All', 'Tutte')} (${total})`;
       } else {
         const c = counts[filter] || 0;
-        const label = filter.charAt(0).toUpperCase() + filter.slice(1);
+        const label = window.SITE_I18N
+          ? window.SITE_I18N.category(filter, filter)
+          : filter.charAt(0).toUpperCase() + filter.slice(1);
         btn.textContent = `${label} (${c})`;
       }
     });
@@ -145,6 +147,16 @@
     if (sidebarArtworksLink) {
       sidebarArtworksLink.textContent = total;
     }
+  }
+
+  function renderTrack(content) {
+    const track=document.querySelector('#track');
+    if(!track) return;
+    const isHome=location.pathname.endsWith('index.html')||location.pathname.endsWith('/');
+    const featured=new Set(content.featuredWorkIds||[]);
+    const list=(content.works||[]).filter(w=>w.visible!==false && (!isHome||featured.has(w.id)));
+    track.innerHTML=list.map(w=>card(w,isHome)).join('');
+    updateCounts(list);
   }
 
   async function load(){
@@ -172,16 +184,7 @@
       if(localPreview&&publishedContent&&!previewIsComplete){
         console.warn('CMS: anteprima locale incompleta; mostro il catalogo completo pubblicato');
       }
-      if(document.querySelector('#track')){
-        const track=document.querySelector('#track');
-        const isHome=location.pathname.endsWith('index.html')||location.pathname.endsWith('/');
-        const featured=new Set(d.featuredWorkIds||[]);
-        const list=(d.works||[]).filter(w=>w.visible!==false && (!isHome||featured.has(w.id)));
-        track.innerHTML=list.map(w=>card(w,isHome)).join('');
-
-        // Update dynamic counts after populating track
-        updateCounts(list);
-      }
+      renderTrack(d);
       renderArtworkDetail(d);
       if(d.site){
         const h=document.querySelector('.hero-content h1'); if(h) h.textContent=d.site.homeTitle||h.textContent;
@@ -198,7 +201,10 @@
         const title=section.querySelector('.page-section__title'); if(title) title.textContent=s.title;
         const prose=section.querySelector('.prose'); if(prose && typeof s.html==='string') prose.innerHTML=s.html;
       });
-      if(window.SITE_I18N) window.SITE_I18N.apply();
+      if(window.SITE_I18N) {
+        window.SITE_I18N.applyAbout(d);
+        window.SITE_I18N.apply();
+      }
     }catch(e){ console.warn('CMS: impossibile caricare i contenuti',e); }
   }
   function renderArtworkDetail(content) {
@@ -352,8 +358,5 @@
       container.querySelector('.artwork-detail__image').classList.add('image-missing');
     });
   }
-  window.addEventListener('site-language-change',()=>{
-    if(window.CMS_CONTENT) renderArtworkDetail(window.CMS_CONTENT);
-  });
   window.CMS_READY=load();
 })();
