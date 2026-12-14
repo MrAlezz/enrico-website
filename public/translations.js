@@ -420,9 +420,11 @@
     if (!document.querySelector('.about__bio') || !content) return;
     const bio = document.querySelector('.about__bio');
     const bioEnglish = [
-      'Enrico Vucemillo, also known in the art world as Vuce, is an Italian artist working in contemporary painting, whose research moves between abstraction, figuration, material experimentation and philosophical reflection.',
-      'Born in Padua, he developed his education between Italy and Germany, bringing together architecture, drawing, design and visual art. His work is also closely connected to Merano, where he developed an important part of his artistic practice.',
-      'His work is distinguished by the use of varied materials, layered surfaces and a creative process often rooted in memory and personal experience. The initial image is not simply reproduced: it is broken down, altered, reworked and transformed into a new visual reality.'
+      'Enrico Vucemillo, also known as Vuce, is a contemporary Italian artist. After early training in his family sculpture studio, he studied architecture and built a professional career between Italy and Germany while maintaining a close connection to drawing, painting and material experimentation.',
+      'Born in Padua in 1962, he developed his practice between Padua, Merano and Munich. He has collaborated with designer and architect R. Segers and Herbert Schultes’ studio; in Italy, he worked with architect Paolo Piva and contributed to teaching activities and drawing courses at IUAV University of Venice.',
+      'Vucemillo’s painting often begins with a personal experience, memory or perception. An initial image, sometimes drawn in charcoal, is dismantled, layered, fragmented and rebuilt through signs, colours and materials.',
+      'His research centres on the relationship between memory and reality, the transformation of images over time and what remains in consciousness. His work engages with the philosophical thought of Emanuele Severino and Martin Heidegger.',
+      'Vuce has exhibited and taken part in projects in Italy and abroad. In March 2023, he presented SIMUL at Galleria Spazio 6 in Verona, accompanied by a critical text by Gianluigi Guarneri.'
     ];
     const italianBio = content.site && Array.isArray(content.site.aboutBio) ? content.site.aboutBio : [];
     const bioContent = language === 'en' ? bioEnglish : italianBio;
