@@ -1000,47 +1000,12 @@ button:hover .icon-inline {
   font-weight: 600;
 }
 
-.artwork-detail__availability {
-  color: var(--text-muted);
-  font-size: 0.72rem;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-}
-
 .artwork-detail__side p {
   max-width: 32ch;
   margin: 0 0 0.9rem;
   color: var(--text-muted);
   font-size: 0.88rem;
   line-height: 1.55;
-}
-
-.artwork-license-contact {
-  color: var(--text-main);
-  font-size: 0.9rem;
-  font-weight: 600;
-  text-decoration: underline;
-  text-underline-offset: 4px;
-}
-
-.artwork-license-contact:hover {
-  color: var(--accent-crema);
-}
-
-.artwork-image-bank {
-  display: block;
-  margin-top: 1.5rem;
-  padding: 0.65rem 1.1rem;
-  border: 1px solid var(--border-light);
-  border-radius: 999px;
-  color: var(--text-main);
-  background: transparent;
-  font-size: 0.82rem;
-}
-
-.artwork-image-bank:hover {
-  border-color: var(--accent-crema);
-  color: var(--accent-crema);
 }
 
 .artwork-back {
@@ -1085,32 +1050,6 @@ button:hover .icon-inline {
   align-items: center;
   gap: 1rem 1.5rem;
   margin-top: 1rem;
-}
-
-.artwork-license-facts {
-  margin: 1.25rem 0 0;
-  padding-top: 0.25rem;
-  border-top: 1px solid var(--border-color);
-}
-
-.artwork-license-facts > div {
-  padding: 0.65rem 0 0.5rem;
-  border-bottom: 1px solid var(--border-color);
-}
-
-.artwork-license-facts dt {
-  margin-bottom: 0.25rem;
-  color: var(--text-muted);
-  font-size: 0.65rem;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-}
-
-.artwork-license-facts dd {
-  margin: 0;
-  color: var(--text-main);
-  font-size: 0.8rem;
-  line-height: 1.45;
 }
 
 .artwork-about {

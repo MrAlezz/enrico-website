@@ -52,62 +52,6 @@
           "en": "Painting",
           "it": "Pittura"
         },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "845x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
-        },
         "styles": "Non disponibile"
       }
     },
@@ -151,62 +95,6 @@
           "en": "Painting",
           "it": "Pittura"
         },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "893x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
-        },
         "styles": "Non disponibile"
       }
     },
@@ -249,62 +137,6 @@
         "medium": {
           "en": "Painting",
           "it": "Pittura"
-        },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "817x1345 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
         },
         "styles": [
           {
@@ -354,62 +186,6 @@
           "en": "Painting",
           "it": "Pittura"
         },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "1061x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
-        },
         "styles": "Non disponibile"
       }
     },
@@ -452,62 +228,6 @@
         "medium": {
           "en": "Painting",
           "it": "Pittura"
-        },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "1024x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
         },
         "styles": "Non disponibile"
       }
@@ -552,62 +272,6 @@
           "en": "Painting",
           "it": "Pittura"
         },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "840x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
-        },
         "styles": "Non disponibile"
       }
     },
@@ -650,62 +314,6 @@
         "medium": {
           "en": "Painting",
           "it": "Pittura"
-        },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "1062x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
         },
         "styles": "Non disponibile"
       }
@@ -750,62 +358,6 @@
           "en": "Painting",
           "it": "Pittura"
         },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "990x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
-        },
         "styles": "Non disponibile"
       }
     },
@@ -848,62 +400,6 @@
         "medium": {
           "en": "Painting",
           "it": "Pittura"
-        },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "846x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
         },
         "styles": "Non disponibile"
       }
@@ -948,62 +444,6 @@
           "en": "Painting",
           "it": "Pittura"
         },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "1062x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
-        },
         "styles": "Non disponibile"
       }
     },
@@ -1046,62 +486,6 @@
         "medium": {
           "en": "Painting",
           "it": "Pittura"
-        },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "1062x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
         },
         "styles": "Non disponibile"
       }
@@ -1146,62 +530,6 @@
           "en": "Painting",
           "it": "Pittura"
         },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "825x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
-        },
         "styles": "Non disponibile"
       }
     },
@@ -1244,62 +572,6 @@
         "medium": {
           "en": "Painting",
           "it": "Pittura"
-        },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "904x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
         },
         "styles": "Non disponibile"
       }
@@ -1344,62 +616,6 @@
           "en": "Painting",
           "it": "Pittura"
         },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "1171x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
-        },
         "styles": "Non disponibile"
       }
     },
@@ -1443,62 +659,6 @@
           "en": "Painting",
           "it": "Pittura"
         },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "1046x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
-        },
         "styles": "Non disponibile"
       }
     },
@@ -1539,62 +699,6 @@
         "medium": {
           "en": "Non disponibile",
           "it": "Non disponibile"
-        },
-        "availability": {
-          "en": "Non disponibile",
-          "it": "Non disponibile"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Non disponibile",
-            "it": "Non disponibile"
-          },
-          "price": {
-            "en": "Non disponibile",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Non disponibile",
-            "it": "Non disponibile"
-          },
-          "fileDimensions": {
-            "en": "Non disponibile",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "multiSupport": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "anyMedia": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "reselling": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "maxPrints": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "productsSale": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "instantDownload": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "restrictions": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            }
-          }
         },
         "styles": "Non disponibile"
       }
@@ -1637,62 +741,6 @@
           "en": "Non disponibile",
           "it": "Non disponibile"
         },
-        "availability": {
-          "en": "Non disponibile",
-          "it": "Non disponibile"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Non disponibile",
-            "it": "Non disponibile"
-          },
-          "price": {
-            "en": "Non disponibile",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Non disponibile",
-            "it": "Non disponibile"
-          },
-          "fileDimensions": {
-            "en": "Non disponibile",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "multiSupport": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "anyMedia": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "reselling": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "maxPrints": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "productsSale": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "instantDownload": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "restrictions": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            }
-          }
-        },
         "styles": "Non disponibile"
       }
     },
@@ -1734,62 +782,6 @@
           "en": "Non disponibile",
           "it": "Non disponibile"
         },
-        "availability": {
-          "en": "Non disponibile",
-          "it": "Non disponibile"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Non disponibile",
-            "it": "Non disponibile"
-          },
-          "price": {
-            "en": "Non disponibile",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Non disponibile",
-            "it": "Non disponibile"
-          },
-          "fileDimensions": {
-            "en": "Non disponibile",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "multiSupport": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "anyMedia": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "reselling": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "maxPrints": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "productsSale": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "instantDownload": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "restrictions": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            }
-          }
-        },
         "styles": "Non disponibile"
       }
     },
@@ -1830,62 +822,6 @@
         "medium": {
           "en": "Non disponibile",
           "it": "Non disponibile"
-        },
-        "availability": {
-          "en": "Non disponibile",
-          "it": "Non disponibile"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Non disponibile",
-            "it": "Non disponibile"
-          },
-          "price": {
-            "en": "Non disponibile",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Non disponibile",
-            "it": "Non disponibile"
-          },
-          "fileDimensions": {
-            "en": "Non disponibile",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "multiSupport": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "anyMedia": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "reselling": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "maxPrints": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "productsSale": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "instantDownload": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "restrictions": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            }
-          }
         },
         "styles": "Non disponibile"
       }
@@ -1930,62 +866,6 @@
           "en": "Painting",
           "it": "Pittura"
         },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "986x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
-        },
         "styles": "Non disponibile"
       }
     },
@@ -2028,62 +908,6 @@
         "medium": {
           "en": "Painting",
           "it": "Pittura"
-        },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "788x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
         },
         "styles": "Non disponibile"
       }
@@ -2128,62 +952,6 @@
           "en": "Painting",
           "it": "Pittura"
         },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "1082x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
-        },
         "styles": "Non disponibile"
       }
     },
@@ -2226,62 +994,6 @@
         "medium": {
           "en": "Painting",
           "it": "Pittura"
-        },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "998x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
         },
         "styles": [
           {
@@ -2331,62 +1043,6 @@
           "en": "Painting",
           "it": "Pittura"
         },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "935x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
-        },
         "styles": [
           {
             "en": "Figurative",
@@ -2435,62 +1091,6 @@
           "en": "Painting",
           "it": "Pittura"
         },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "916x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
-        },
         "styles": "Non disponibile"
       }
     },
@@ -2534,62 +1134,6 @@
           "en": "Painting",
           "it": "Pittura"
         },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "1181x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
-        },
         "styles": "Non disponibile"
       }
     },
@@ -2602,7 +1146,7 @@
       "description": "This abstract vertical composition centers on an irregular dark mass built from layered blacks and greys. Scratches and raised marks meet the reflective, patterned metal support, while small white and deep-blue accents emerge from the darker surface. The textured ground becomes part of the image, creating a tactile sense of depth and movement.",
       "descriptionIt": "Una composizione astratta verticale mette al centro una forma scura e irregolare, costruita da stratificazioni di nero e grigio. Graffi e rilievi si intrecciano con il supporto metallico riflettente e lavorato, mentre piccoli accenti bianchi e blu profondo emergono dalla superficie. Il fondo materico partecipa all’immagine e ne accentua la profondità e il movimento.",
       "image": "Images/Grafite/Esti gar einai meden d'ouk estin (Parmenide) L'essere è.PNG",
-      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/19012879/esti-gar-einai-meden-d-ouk-estin-parmenide-l-essere-e#licence",
+      "sourceUrl": "https://www.artmajeur.com/wcearte/en/artworks/19012879/esti-gar-einai-meden-d-ouk-estin-parmenide-l-essere-e",
       "visible": true,
       "artworkInfo": {
         "classification": {
@@ -2632,62 +1176,6 @@
         "medium": {
           "en": "Painting",
           "it": "Pittura"
-        },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "930x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
         },
         "styles": "Non disponibile"
       }
@@ -2732,62 +1220,6 @@
           "en": "Painting",
           "it": "Pittura"
         },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "1030x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
-        },
         "styles": "Non disponibile"
       }
     },
@@ -2830,62 +1262,6 @@
         "medium": {
           "en": "Painting",
           "it": "Pittura"
-        },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "1128x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
         },
         "styles": "Non disponibile"
       }
@@ -2930,62 +1306,6 @@
           "en": "Painting",
           "it": "Pittura"
         },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "982x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
-        },
         "styles": "Non disponibile"
       }
     },
@@ -3028,62 +1348,6 @@
         "medium": {
           "en": "Painting",
           "it": "Pittura"
-        },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "1011x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
         },
         "styles": "Non disponibile"
       }
@@ -3128,62 +1392,6 @@
           "en": "Painting",
           "it": "Pittura"
         },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "1113x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
-        },
         "styles": "Non disponibile"
       }
     },
@@ -3226,62 +1434,6 @@
         "medium": {
           "en": "Painting",
           "it": "Pittura"
-        },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "1181x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
         },
         "styles": "Non disponibile"
       }
@@ -3326,62 +1478,6 @@
           "en": "Painting",
           "it": "Pittura"
         },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "1091x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
-        },
         "styles": "Non disponibile"
       }
     },
@@ -3424,62 +1520,6 @@
         "medium": {
           "en": "Painting",
           "it": "Pittura"
-        },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "1101x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
         },
         "styles": "Non disponibile"
       }
@@ -3524,62 +1564,6 @@
           "en": "Painting",
           "it": "Pittura"
         },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "852x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
-        },
         "styles": "Non disponibile"
       }
     },
@@ -3622,62 +1606,6 @@
         "medium": {
           "en": "Painting",
           "it": "Pittura"
-        },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "1036x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
         },
         "styles": "Non disponibile"
       }
@@ -3722,62 +1650,6 @@
           "en": "Painting",
           "it": "Pittura"
         },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "1500x884 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
-        },
         "styles": "Non disponibile"
       }
     },
@@ -3820,62 +1692,6 @@
         "medium": {
           "en": "Painting",
           "it": "Pittura"
-        },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "1125x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
         },
         "styles": "Non disponibile"
       }
@@ -3920,62 +1736,6 @@
           "en": "Painting",
           "it": "Pittura"
         },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "1051x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
-        },
         "styles": "Non disponibile"
       }
     },
@@ -4018,62 +1778,6 @@
         "medium": {
           "en": "Painting",
           "it": "Pittura"
-        },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "1500x1012 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
         },
         "styles": [
           {
@@ -4123,62 +1827,6 @@
           "en": "Painting",
           "it": "Pittura"
         },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "1500x1125 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
-        },
         "styles": "Non disponibile"
       }
     },
@@ -4221,62 +1869,6 @@
         "medium": {
           "en": "Painting",
           "it": "Pittura"
-        },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "1055x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
         },
         "styles": "Non disponibile"
       }
@@ -4321,62 +1913,6 @@
           "en": "Painting",
           "it": "Pittura"
         },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "846x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
-        },
         "styles": "Non disponibile"
       }
     },
@@ -4419,62 +1955,6 @@
         "medium": {
           "en": "Painting",
           "it": "Pittura"
-        },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "875x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
         },
         "styles": "Non disponibile"
       }
@@ -4519,62 +1999,6 @@
           "en": "Painting",
           "it": "Pittura"
         },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "963x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
-        },
         "styles": "Non disponibile"
       }
     },
@@ -4617,62 +2041,6 @@
         "medium": {
           "en": "Painting",
           "it": "Pittura"
-        },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Non disponibile",
-            "it": "Non disponibile"
-          },
-          "price": {
-            "en": "Non disponibile",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Non disponibile",
-            "it": "Non disponibile"
-          },
-          "fileDimensions": {
-            "en": "Non disponibile",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "multiSupport": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "anyMedia": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "reselling": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "maxPrints": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "productsSale": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "instantDownload": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "restrictions": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            }
-          }
         },
         "styles": "Non disponibile"
       }
@@ -4717,62 +2085,6 @@
           "en": "Painting",
           "it": "Pittura"
         },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "819x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
-        },
         "styles": "Non disponibile"
       }
     },
@@ -4815,62 +2127,6 @@
         "medium": {
           "en": "Painting",
           "it": "Pittura"
-        },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "1074x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
         },
         "styles": "Non disponibile"
       }
@@ -4915,62 +2171,6 @@
           "en": "Painting",
           "it": "Pittura"
         },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "1437x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
-        },
         "styles": "Non disponibile"
       }
     },
@@ -5013,62 +2213,6 @@
         "medium": {
           "en": "Painting",
           "it": "Pittura"
-        },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "1059x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
         },
         "styles": "Non disponibile"
       }
@@ -5113,62 +2257,6 @@
           "en": "Painting",
           "it": "Pittura"
         },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "888x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
-        },
         "styles": "Non disponibile"
       }
     },
@@ -5211,62 +2299,6 @@
         "medium": {
           "en": "Painting",
           "it": "Pittura"
-        },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Non disponibile",
-            "it": "Non disponibile"
-          },
-          "price": {
-            "en": "Non disponibile",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Non disponibile",
-            "it": "Non disponibile"
-          },
-          "fileDimensions": {
-            "en": "Non disponibile",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "multiSupport": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "anyMedia": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "reselling": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "maxPrints": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "productsSale": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "instantDownload": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "restrictions": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            }
-          }
         },
         "styles": "Non disponibile"
       }
@@ -5311,62 +2343,6 @@
           "en": "Painting",
           "it": "Pittura"
         },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "1011x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
-        },
         "styles": "Non disponibile"
       }
     },
@@ -5410,62 +2386,6 @@
           "en": "Painting",
           "it": "Pittura"
         },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "962x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
-        },
         "styles": "Non disponibile"
       }
     },
@@ -5508,62 +2428,6 @@
         "medium": {
           "en": "Painting",
           "it": "Pittura"
-        },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "896x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
         },
         "styles": [
           {
@@ -5613,62 +2477,6 @@
           "en": "Painting",
           "it": "Pittura"
         },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "819x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
-        },
         "styles": "Non disponibile"
       }
     },
@@ -5711,62 +2519,6 @@
         "medium": {
           "en": "Painting",
           "it": "Pittura"
-        },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "1500x921 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
         },
         "styles": "Non disponibile"
       }
@@ -5811,62 +2563,6 @@
           "en": "Painting",
           "it": "Pittura"
         },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "856x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
-        },
         "styles": "Non disponibile"
       }
     },
@@ -5909,62 +2605,6 @@
         "medium": {
           "en": "Painting",
           "it": "Pittura"
-        },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "1149x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
         },
         "styles": "Non disponibile"
       }
@@ -6009,62 +2649,6 @@
           "en": "Painting",
           "it": "Pittura"
         },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "1003x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
-        },
         "styles": "Non disponibile"
       }
     },
@@ -6107,62 +2691,6 @@
         "medium": {
           "en": "Painting",
           "it": "Pittura"
-        },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "1073x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
         },
         "styles": "Non disponibile"
       }
@@ -6207,62 +2735,6 @@
           "en": "Painting",
           "it": "Pittura"
         },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "996x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
-        },
         "styles": "Non disponibile"
       }
     },
@@ -6306,62 +2778,6 @@
           "en": "Painting",
           "it": "Pittura"
         },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "846x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
-        },
         "styles": "Non disponibile"
       }
     },
@@ -6404,62 +2820,6 @@
         "medium": {
           "en": "Painting",
           "it": "Pittura"
-        },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "1018x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
         },
         "styles": [
           {
@@ -6509,62 +2869,6 @@
           "en": "Painting",
           "it": "Pittura"
         },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "999x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
-        },
         "styles": [
           {
             "en": "Figurative",
@@ -6613,62 +2917,6 @@
           "en": "Painting",
           "it": "Pittura"
         },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "1040x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
-        },
         "styles": "Non disponibile"
       }
     },
@@ -6711,62 +2959,6 @@
         "medium": {
           "en": "Painting",
           "it": "Pittura"
-        },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "1047x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
         },
         "styles": "Non disponibile"
       }
@@ -6811,62 +3003,6 @@
           "en": "Painting",
           "it": "Pittura"
         },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "1050x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
-        },
         "styles": "Non disponibile"
       }
     },
@@ -6909,62 +3045,6 @@
         "medium": {
           "en": "Painting",
           "it": "Pittura"
-        },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "1066x1165 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
         },
         "styles": "Non disponibile"
       }
@@ -7009,62 +3089,6 @@
           "en": "Painting",
           "it": "Pittura"
         },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Web Licence",
-            "it": "Licenza web"
-          },
-          "price": {
-            "en": "$32.45",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Using the image on a website or on the internet.",
-            "it": "Uso su siti web e internet"
-          },
-          "fileDimensions": {
-            "en": "897x1500 px",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "multiSupport": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "anyMedia": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "reselling": {
-              "en": "No",
-              "it": "No"
-            },
-            "maxPrints": {
-              "en": "0 (Zero)",
-              "it": "0 (Zero)"
-            },
-            "productsSale": {
-              "en": "No",
-              "it": "No"
-            },
-            "instantDownload": {
-              "en": "Yes",
-              "it": "Sì"
-            },
-            "restrictions": {
-              "en": "Small framing adjustments are permitted; changes that alter the artwork require the artist’s written authorization.",
-              "it": "Sono consentiti piccoli adattamenti di inquadratura; modifiche che alterano l’opera richiedono l’autorizzazione scritta dell’artista."
-            }
-          }
-        },
         "styles": "Non disponibile"
       }
     },
@@ -7108,62 +3132,6 @@
           "en": "Painting",
           "it": "Pittura"
         },
-        "availability": {
-          "en": "Not For Sale",
-          "it": "Non in vendita"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Non disponibile",
-            "it": "Non disponibile"
-          },
-          "price": {
-            "en": "Non disponibile",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Non disponibile",
-            "it": "Non disponibile"
-          },
-          "fileDimensions": {
-            "en": "Non disponibile",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "multiSupport": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "anyMedia": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "reselling": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "maxPrints": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "productsSale": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "instantDownload": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "restrictions": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            }
-          }
-        },
         "styles": "Non disponibile"
       }
     },
@@ -7204,62 +3172,6 @@
         "medium": {
           "en": "Non disponibile",
           "it": "Non disponibile"
-        },
-        "availability": {
-          "en": "Non disponibile",
-          "it": "Non disponibile"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Non disponibile",
-            "it": "Non disponibile"
-          },
-          "price": {
-            "en": "Non disponibile",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Non disponibile",
-            "it": "Non disponibile"
-          },
-          "fileDimensions": {
-            "en": "Non disponibile",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "multiSupport": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "anyMedia": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "reselling": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "maxPrints": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "productsSale": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "instantDownload": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "restrictions": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            }
-          }
         },
         "styles": "Non disponibile"
       }
@@ -7302,62 +3214,6 @@
           "en": "Non disponibile",
           "it": "Non disponibile"
         },
-        "availability": {
-          "en": "Non disponibile",
-          "it": "Non disponibile"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Non disponibile",
-            "it": "Non disponibile"
-          },
-          "price": {
-            "en": "Non disponibile",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Non disponibile",
-            "it": "Non disponibile"
-          },
-          "fileDimensions": {
-            "en": "Non disponibile",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "multiSupport": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "anyMedia": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "reselling": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "maxPrints": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "productsSale": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "instantDownload": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "restrictions": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            }
-          }
-        },
         "styles": "Non disponibile"
       }
     },
@@ -7399,62 +3255,6 @@
           "en": "Non disponibile",
           "it": "Non disponibile"
         },
-        "availability": {
-          "en": "Non disponibile",
-          "it": "Non disponibile"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Non disponibile",
-            "it": "Non disponibile"
-          },
-          "price": {
-            "en": "Non disponibile",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Non disponibile",
-            "it": "Non disponibile"
-          },
-          "fileDimensions": {
-            "en": "Non disponibile",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "multiSupport": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "anyMedia": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "reselling": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "maxPrints": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "productsSale": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "instantDownload": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "restrictions": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            }
-          }
-        },
         "styles": "Non disponibile"
       }
     },
@@ -7495,62 +3295,6 @@
         "medium": {
           "en": "Non disponibile",
           "it": "Non disponibile"
-        },
-        "availability": {
-          "en": "Non disponibile",
-          "it": "Non disponibile"
-        },
-        "imageLicense": {
-          "type": {
-            "en": "Non disponibile",
-            "it": "Non disponibile"
-          },
-          "price": {
-            "en": "Non disponibile",
-            "it": "Non disponibile"
-          },
-          "usage": {
-            "en": "Non disponibile",
-            "it": "Non disponibile"
-          },
-          "fileDimensions": {
-            "en": "Non disponibile",
-            "it": "Non disponibile"
-          },
-          "permissions": {
-            "worldwide": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "multiSupport": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "anyMedia": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "reselling": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "maxPrints": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "productsSale": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "instantDownload": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            },
-            "restrictions": {
-              "en": "Non disponibile",
-              "it": "Non disponibile"
-            }
-          }
         },
         "styles": "Non disponibile"
       }

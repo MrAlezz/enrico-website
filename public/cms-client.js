@@ -18,18 +18,6 @@
     if (value && typeof value.en === 'string') return value.en.trim() || unavailable;
     return unavailable;
   };
-  const artworkLicenseValue = (work, key) => {
-    const value = work.artworkInfo?.imageLicense?.[key];
-    if (typeof value === 'string') return value.trim() || unavailable;
-    if (value && typeof value.en === 'string') return value.en.trim() || unavailable;
-    return unavailable;
-  };
-  const artworkLicensePermission = (work, key) => {
-    const value = work.artworkInfo?.imageLicense?.permissions?.[key];
-    if (typeof value === 'string') return value.trim() || unavailable;
-    if (value && typeof value.en === 'string') return value.en.trim() || unavailable;
-    return unavailable;
-  };
   const techniqueDescriptions = {
     Oil: ['Pigments bound with oil are applied in layers to build color, texture and depth.', 'Pigmenti legati con olio vengono stesi a strati per costruire colore, materia e profondità.'],
     Ink: ['A fluid drawing medium that creates marks ranging from fine lines to expressive washes.', 'Un medium fluido che permette di ottenere segni sottili e campiture espressive.'],
@@ -229,22 +217,6 @@
     const medium=artworkInfoValue(work, 'medium');
     const styles=Array.isArray(work.artworkInfo?.styles) ? work.artworkInfo.styles : [];
     const styleLanguage=window.SITE_I18N?.language==='it'?'it':'en';
-    const licensePrice=artworkLicenseValue(work,'price');
-    const licenseType=artworkLicenseValue(work,'type');
-    const licenseDimensions=artworkLicenseValue(work,'fileDimensions');
-    const licenseUsage=artworkLicenseValue(work,'usage');
-    const availability=artworkInfoValue(work,'availability');
-    const licensePermissions=[
-      ['Worldwide use','Uso mondiale','worldwide'],
-      ['Multi-support use','Uso su più supporti','multiSupport'],
-      ['Any media','Qualsiasi tipo di media','anyMedia'],
-      ['Resale rights','Rivendita','reselling'],
-      ['Maximum prints','Numero massimo di stampe','maxPrints'],
-      ['Products for sale','Prodotti in vendita','productsSale'],
-      ['Immediate download','Download immediato','instantDownload'],
-      ['Restrictions','Restrizioni','restrictions']
-    ];
-    const licensePermissionMarkup=licensePermissions.map(([en,it,key])=>`<div><dt>${esc(localized(en,it))}</dt><dd>${esc(artworkLicensePermission(work,key))}</dd></div>`).join('');
     const artistBio=window.SITE_I18N?.language==='it'
       ? Array.isArray(content.site?.aboutBio)?content.site.aboutBio[0]||'':''
       : 'Italian artist Enrico Vucemillo, also known as Vuce, works across contemporary painting, material experimentation and philosophical inquiry.';
@@ -262,18 +234,6 @@
         <div class="artwork-detail__image"><img src="${esc(image)}" alt="${esc(title)}"><button class="artwork-zoom" type="button" aria-label="${esc(localized('Enlarge artwork', 'Ingrandisci opera'))}">+</button></div>
       </div>
       <aside class="artwork-detail__side">
-        <p class="artwork-detail__availability">${esc(availability)}</p>
-        <h2>${esc(localized('Image licence details', 'Dettagli licenza immagine'))}</h2>
-        <p>${esc(localized('If your usage is not covered by a standard licence, please contact us for a custom licence.', 'Se l’uso richiesto non rientra nella licenza standard, contattaci per una licenza personalizzata.'))}</p>
-        <a class="artwork-license-contact" href="index.html#contatti">${esc(localized('Contact us', 'Contattaci'))}</a>
-        <dl class="artwork-license-facts">
-          <div><dt>${esc(localized('Licence type', 'Tipo di licenza'))}</dt><dd>${esc(licenseType)}</dd></div>
-          <div><dt>${esc(localized('Licence price', 'Prezzo licenza'))}</dt><dd>${esc(licensePrice)}</dd></div>
-          <div><dt>${esc(localized('Image dimensions', 'Dimensioni immagine'))}</dt><dd>${esc(licenseDimensions)}</dd></div>
-          <div><dt>${esc(localized('Usage', 'Utilizzo'))}</dt><dd>${esc(licenseUsage)}</dd></div>
-          ${licensePermissionMarkup}
-        </dl>
-        <button class="artwork-image-bank" type="button" data-share-url="${esc(url)}">${esc(localized('View image', 'Visualizza immagine'))}</button>
         <div class="artwork-detail__actions">
           <button class="artwork-share" type="button" data-share-url="${esc(url)}">${esc(localized('Share artwork', 'Condividi opera'))}</button>
         </div>
@@ -294,7 +254,6 @@
           <div><dt>TECHNIQUES</dt><dd>${artworkTechniques(work)}<p class="artwork-about__fact-description">${esc(artworkTechniqueDescriptions(work))}</p></dd></div>
           <div><dt>DIMENSIONS</dt><dd>${esc(artworkInfoValue(work, 'dimensions'))}</dd></div>
           <div><dt>FRAMING</dt><dd>${esc(artworkInfoValue(work, 'framing'))}</dd></div>
-          <div><dt>AVAILABILITY</dt><dd>${esc(availability)}</dd></div>
         </dl>
       </div>
       <div class="artwork-about__styles">
@@ -352,8 +311,6 @@
       modal.classList.add('active');
     };
     container.querySelector('.artwork-zoom').addEventListener('click',openImage);
-    const imageBank=container.querySelector('.artwork-image-bank');
-    if(imageBank) imageBank.addEventListener('click',openImage);
     imageElement.addEventListener('error',()=>{
       container.querySelector('.artwork-detail__image').classList.add('image-missing');
     });
