@@ -22,6 +22,8 @@
     ['Open menu', 'Apri il menu'],
     ['Close menu', 'Chiudi menu'],
     ['Close image', 'Chiudi immagine'],
+    ['Artwork image', 'Immagine dell’opera'],
+    ['Go to artwork', 'Vai all’opera'],
     ['Previous artwork', 'Opera precedente'],
     ['Next artwork', 'Opera successiva'],
     ['Complete Collection', 'Collezione completa'],

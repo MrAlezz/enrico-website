@@ -2,13 +2,13 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>#ENRICO.</title>
   <meta name="description" content="#ENRICO. — The website of Enrico Vucemillo. Works, studies, and proportions: precision is a form of beauty.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-  
+    <link rel="stylesheet" href="assets/css/tokens.css">
     <link rel="stylesheet" href="assets/css/index.css">
 </head>
 <body>
@@ -36,7 +36,7 @@
   </aside>
 
   <!-- LIGHTBOX -->
-  <div class="lightbox-modal" id="lightboxModal">
+  <div class="lightbox-modal" id="lightboxModal" role="dialog" aria-modal="true" aria-label="Artwork image" tabindex="-1">
     <button class="lightbox-close" id="lightboxClose" aria-label="Close image">&times;</button>
     <img class="lightbox-content" id="lightboxImg" src="" alt="Enlarged artwork">
   </div>
@@ -133,7 +133,7 @@
     </div>
 
     <div class="slide-dots" id="slideDots"></div>
-    <a class="btn btn--solid" href="artworks.html" style="margin-top:2.5rem;">View all artworks</a>
+    <a class="btn btn--solid section-opere__all-link" href="artworks.html">View all artworks</a>
   </section>
 
   <!-- CONTACT -->
@@ -177,7 +177,7 @@
           <label for="message">Message</label>
           <textarea id="message" rows="5" required placeholder="Describe your request or inquiry..."></textarea>
         </div>
-        <button class="btn btn--solid" type="submit" style="margin-top: 0.5rem;">
+        <button class="btn btn--solid contact-form__submit" type="submit">
           Send Message
         </button>
       </form>
@@ -272,8 +272,11 @@
       function buildDots() {
         slideDotsContainer.innerHTML = '';
         getVisibleCards().forEach((_, idx) => {
-          const dot = document.createElement('div');
-          dot.classList.add('slide-dot');
+          const dot = document.createElement('button');
+          dot.type = 'button';
+          dot.className = 'slide-dot';
+          dot.setAttribute('aria-label', `${window.SITE_I18N?.text('Go to artwork', 'Vai all’opera') || 'Go to artwork'} ${idx + 1}`);
+          dot.setAttribute('aria-current', idx === 0 ? 'true' : 'false');
           dot.addEventListener('click', () => {
             track.scrollTo({ left: getStep() * idx, behavior: 'smooth' });
           });
@@ -291,9 +294,10 @@
           return;
         }
 
-        const activeIndex = Math.round(track.scrollLeft / step);
+        const activeIndex = Math.min(dots.length - 1, Math.max(0, Math.round(track.scrollLeft / step)));
         dots.forEach((dot, index) => {
           dot.classList.toggle('active', index === activeIndex);
+          dot.setAttribute('aria-current', index === activeIndex ? 'true' : 'false');
         });
 
         prevBtn.disabled = track.scrollLeft <= 10;
@@ -336,11 +340,13 @@
       function openSidebar() {
         sidebar.classList.add('active');
         sidebarOverlay.classList.add('active');
+        document.body.classList.add('menu-open');
       }
 
       function closeSidebar() {
         sidebar.classList.remove('active');
         sidebarOverlay.classList.remove('active');
+        document.body.classList.remove('menu-open');
       }
 
       menuToggleBtn.addEventListener('click', openSidebar);
@@ -375,17 +381,28 @@
       const lightboxImg = document.getElementById('lightboxImg');
       const lightboxClose = document.getElementById('lightboxClose');
 
+      let lightboxTrigger = null;
       function closeLightbox() {
         lightboxModal.classList.remove('active');
+        lightboxTrigger?.focus();
       }
 
       document.querySelectorAll('.work-image-wrapper').forEach(wrapper => {
-        wrapper.addEventListener('click', () => {
+        const openImage = () => {
           const img = wrapper.querySelector('.work-image');
           if (img && img.src && img.style.display !== 'none') {
+            lightboxTrigger = wrapper;
             lightboxImg.src = img.src;
             lightboxImg.alt = img.alt;
             lightboxModal.classList.add('active');
+            lightboxClose.focus();
+          }
+        };
+        wrapper.addEventListener('click', openImage);
+        wrapper.addEventListener('keydown', event => {
+          if (event.key === 'Enter' || event.key === ' ') {
+            event.preventDefault();
+            openImage();
           }
         });
       });

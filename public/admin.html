@@ -2,12 +2,12 @@
 <html lang="it">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>CMS Dashboard — #ENRICO.</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-
+    <link rel="stylesheet" href="assets/css/tokens.css">
     <link rel="stylesheet" href="assets/css/admin.css">
 </head>
 <body>
@@ -23,9 +23,9 @@
       <div class="github-login-divider"><span>oppure</span></div>
       <form id="adminFallbackForm" class="admin-fallback-form">
         <label for="fallbackUsername">Nome utente amministratore</label>
-        <input type="text" id="fallbackUsername" autocomplete="username" value="admin" required>
+        <input type="text" id="fallbackUsername" autocomplete="username" required>
         <label for="fallbackPassword">Password amministratore</label>
-        <input type="password" id="fallbackPassword" autocomplete="current-password" value="admin" required>
+        <input type="password" id="fallbackPassword" autocomplete="current-password" required>
         <button type="submit" class="btn btn--ghost">Accedi come Admin</button>
       </form>
       <p class="github-login-note" id="adminLoginError" role="alert"></p>
@@ -161,7 +161,7 @@
 
       <div class="panel-box">
         <h2>Pubblicazione GitHub</h2>
-        <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1rem;">
+        <p class="panel-box__description">
           L’accesso è autorizzato tramite OAuth. Il repository collegato è <strong>MrAlezz/enrico-website</strong>.
         </p>
         <div class="github-setup-links">
@@ -181,7 +181,7 @@
 
       <div class="panel-box" id="analyticsPanel">
         <h2>Analytics del dispositivo</h2>
-        <p style="color: var(--text-muted); font-size: 0.9rem;">
+        <p class="panel-box__description">
           Statistiche locali privacy-friendly su pagine visitate e opere aperte.
         </p>
         <div class="analytics-grid" id="analyticsStats"></div>
@@ -189,7 +189,7 @@
 
       <div class="panel-box">
         <h2>Codice HTML Generato (Anteprima Operativa)</h2>
-        <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1rem;">
+        <p class="panel-box__description">
           Codice HTML delle card generato automaticamente in base alle opere salvate:
         </p>
         <textarea class="code-output" id="generatedHtmlPreview" readonly></textarea>
@@ -201,7 +201,7 @@
   <!-- MODAL: AGGIUNGI / MODIFICA OPERA -->
   <div class="modal-backdrop" id="artworkModal">
     <div class="modal-box">
-      <h2 id="modalTitle" style="font-family: var(--font-display); font-size: 2.2rem; text-transform: uppercase; color: var(--accent-crema); margin-bottom: 1.5rem;">Nuova Opera</h2>
+      <h2 id="modalTitle" class="modal-title">Nuova Opera</h2>
       <form id="artworkForm">
         <input type="hidden" id="artId">
         <div class="form-grid">
@@ -242,7 +242,7 @@
           </div>
         </div>
 
-        <div style="display: flex; justify-content: flex-end; gap: 1rem; margin-top: 2rem;">
+        <div class="modal-actions">
           <button type="button" class="btn btn--ghost" id="closeModalBtn">Annulla</button>
           <button type="submit" class="btn btn--solid">Salva Opera</button>
         </div>
@@ -263,12 +263,8 @@
           if (!response.ok) throw new Error('Sessione GitHub non autenticata.');
           login.classList.add('hidden');
         } catch (error) {
-          if (sessionStorage.getItem('enricoFallbackAdminAuthenticated') === 'true') {
-            login.classList.add('hidden');
-          } else {
-            login.classList.remove('hidden');
-            loginError.textContent = 'Accedi con GitHub o con l’account amministratore.';
-          }
+          login.classList.remove('hidden');
+          loginError.textContent = 'Accedi con GitHub o con l’account amministratore.';
         }
       }
       await checkGithubSession();
@@ -287,20 +283,12 @@
           });
           const contentType = response.headers.get('content-type') || '';
           if (contentType.includes('text/html') || response.url.endsWith('/admin.html')) {
-            if (username === 'admin' && password === 'admin') {
-              sessionStorage.setItem('enricoFallbackAdminAuthenticated', 'true');
-              login.classList.add('hidden');
-              document.getElementById('adminFallbackForm').reset();
-              loginError.textContent = '';
-              return;
-            }
-            throw new Error('Nome utente o password non validi.');
+            throw new Error('Login amministratore non disponibile in questa anteprima.');
           }
           if (!response.ok) {
             const result = await response.json().catch(() => ({}));
             throw new Error(result.message || 'Credenziali non valide.');
           }
-          sessionStorage.setItem('enricoFallbackAdminAuthenticated', 'true');
           login.classList.add('hidden');
           document.getElementById('adminFallbackForm').reset();
         } catch (error) {

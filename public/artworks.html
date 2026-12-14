@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Artworks — #ENRICO.</title>
 <meta name="description" content="The complete artwork collection of Enrico Vucemillo.">
 
@@ -10,6 +10,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 
+  <link rel="stylesheet" href="assets/css/tokens.css">
   <link rel="stylesheet" href="assets/css/artworks.css">
 </head>
 
@@ -47,7 +48,7 @@
   <a class="sidebar-admin-link" href="admin.html" aria-label="Apri dashboard amministratore">Dashboard Admin</a>
 </aside>
 
-<div class="lightbox-modal" id="lightboxModal">
+<div class="lightbox-modal" id="lightboxModal" role="dialog" aria-modal="true" aria-label="Artwork image" tabindex="-1">
   <button class="lightbox-close" id="lightboxClose" aria-label="Close image">&times;</button>
   <img class="lightbox-content" id="lightboxImg" src="" alt="Enlarged artwork">
 </div>
@@ -164,11 +165,13 @@ document.addEventListener('DOMContentLoaded', async () => {
   const closeSidebar = () => {
     sidebar.classList.remove('active');
     overlay.classList.remove('active');
+    document.body.classList.remove('menu-open');
   };
 
   menuToggle.addEventListener('click', () => {
     sidebar.classList.add('active');
     overlay.classList.add('active');
+    document.body.classList.add('menu-open');
   });
 
   sidebarClose.addEventListener('click', closeSidebar);
@@ -191,18 +194,29 @@ document.addEventListener('DOMContentLoaded', async () => {
   const lightboxClose = document.getElementById('lightboxClose');
 
   document.querySelectorAll('.work-image-wrapper').forEach(wrapper => {
-    wrapper.addEventListener('click', () => {
+    const openImage = () => {
       const img = wrapper.querySelector('.work-image');
       if (img && img.style.display !== 'none' && img.src) {
+        lightboxTrigger = wrapper;
         modalImg.src = img.src;
         modalImg.alt = img.alt;
         modal.classList.add('active');
+        lightboxClose.focus();
+      }
+    };
+    wrapper.addEventListener('click', openImage);
+    wrapper.addEventListener('keydown', event => {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        openImage();
       }
     });
   });
 
+  let lightboxTrigger = null;
   const closeLightbox = () => {
     modal.classList.remove('active');
+    lightboxTrigger?.focus();
   };
 
   lightboxClose.addEventListener('click', closeLightbox);
@@ -273,7 +287,8 @@ document.addEventListener('DOMContentLoaded', async () => {
       const dot = document.createElement('button');
       dot.className = `slide-dot ${index === 0 ? 'active' : ''}`;
       dot.setAttribute('type', 'button');
-      dot.setAttribute('aria-label', `Go to slide ${index + 1}`);
+      dot.setAttribute('aria-label', `${window.SITE_I18N?.text('Go to artwork', 'Vai all’opera') || 'Go to artwork'} ${index + 1}`);
+      dot.setAttribute('aria-current', index === 0 ? 'true' : 'false');
       dot.addEventListener('click', () => {
         visibleCards[index].scrollIntoView({ behavior: 'smooth', inline: 'start', block: 'nearest' });
       });
@@ -286,7 +301,8 @@ document.addEventListener('DOMContentLoaded', async () => {
     if (visibleCards.length === 0) return;
 
     const scrollLeft = track.scrollLeft;
-    const cardWidth = visibleCards[0].offsetWidth + 40;
+    const gap = parseFloat(getComputedStyle(track).columnGap) || 0;
+    const cardWidth = visibleCards[0].offsetWidth + gap;
     const currentIndex = Math.min(visibleCards.length - 1, Math.max(0, Math.round(scrollLeft / cardWidth)));
 
     carouselCounter.textContent = `${String(currentIndex + 1).padStart(2, '0')} / ${String(visibleCards.length).padStart(2, '0')}`;
@@ -294,6 +310,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     const dots = slideDots.querySelectorAll('.slide-dot');
     dots.forEach((dot, idx) => {
       dot.classList.toggle('active', idx === currentIndex);
+      dot.setAttribute('aria-current', idx === currentIndex ? 'true' : 'false');
     });
   };
 

@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Artwork — #ENRICO.</title>
   <meta name="description" content="Artwork by Enrico Vucemillo.">
   <meta property="og:type" content="article">
@@ -12,17 +12,42 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tokens.css">
   <link rel="stylesheet" href="assets/css/artworks.css">
 </head>
 <body class="artwork-detail-body">
   <div class="scroll-progress" id="scrollProgress"></div>
-  <div class="lightbox-modal" id="lightboxModal">
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+  <aside class="sidebar" id="sidebar" aria-label="Mobile navigation">
+    <div class="sidebar-header">
+      <span class="sidebar-title">#ENRICO.</span>
+      <button type="button" class="sidebar-close-btn" id="sidebarCloseBtn" aria-label="Close menu">&times;</button>
+    </div>
+    <div class="sidebar-section">
+      <h3 class="sidebar-section-title">Navigation</h3>
+      <ul class="sidebar-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="artworks.html">Artworks</a></li>
+        <li><a href="about.html">Artist Profile</a></li>
+        <li><a href="index.html#contatti">Contact &amp; Info</a></li>
+      </ul>
+    </div>
+    <a class="sidebar-admin-link" href="admin.html" aria-label="Open admin dashboard">Dashboard Admin</a>
+  </aside>
+  <div class="lightbox-modal" id="lightboxModal" role="dialog" aria-modal="true" aria-label="Artwork image" tabindex="-1">
     <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close image">&times;</button>
     <img class="lightbox-content" id="lightboxImg" src="" alt="">
   </div>
 
   <header class="site-header">
     <div class="header-left">
+      <button type="button" class="menu-toggle-btn" id="menuToggleBtn" aria-label="Open menu">
+        <svg class="icon-inline" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
       <a class="detail-brand" href="index.html">#ENRICO.</a>
       <nav class="nav" aria-label="Main">
         <a href="artworks.html">Artworks</a>
@@ -51,14 +76,36 @@
   <script src="translations.js"></script>
   <script src="cms-client.js"></script>
   <script>
-    document.getElementById('lightboxClose').addEventListener('click', () => {
+    const sidebar = document.getElementById('sidebar');
+    const sidebarOverlay = document.getElementById('sidebarOverlay');
+    const openSidebar = () => {
+      sidebar.classList.add('active');
+      sidebarOverlay.classList.add('active');
+      document.body.classList.add('menu-open');
+    };
+    const closeSidebar = () => {
+      sidebar.classList.remove('active');
+      sidebarOverlay.classList.remove('active');
+      document.body.classList.remove('menu-open');
+    };
+    document.getElementById('menuToggleBtn').addEventListener('click', openSidebar);
+    document.getElementById('sidebarCloseBtn').addEventListener('click', closeSidebar);
+    sidebarOverlay.addEventListener('click', closeSidebar);
+    sidebar.querySelectorAll('a').forEach(link => link.addEventListener('click', closeSidebar));
+
+    const closeLightbox = () => {
       document.getElementById('lightboxModal').classList.remove('active');
-    });
+      document.querySelector('.artwork-zoom')?.focus();
+    };
+    document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
     document.getElementById('lightboxModal').addEventListener('click', event => {
-      if (event.target === event.currentTarget) event.currentTarget.classList.remove('active');
+      if (event.target === event.currentTarget) closeLightbox();
     });
     document.addEventListener('keydown', event => {
-      if (event.key === 'Escape') document.getElementById('lightboxModal').classList.remove('active');
+      if (event.key === 'Escape') {
+        closeLightbox();
+        closeSidebar();
+      }
     });
     window.addEventListener('scroll', () => {
       const progress = document.getElementById('scrollProgress');

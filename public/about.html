@@ -2,14 +2,14 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>About — #ENRICO.</title>
   <meta name="description" content="Enrico Vucemillo — visual artist. Biografia, ricerca artistica, opere, mostre e approfondimenti.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="assets/css/about.css">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/about.css">
 </head>
 <body id="top">
 
@@ -266,7 +266,7 @@
             </tbody>
           </table>
         </div>
-        <div class="prose" lang="it" style="margin-top: 2rem;">
+        <div class="prose prose--spaced" lang="it">
           <p>L'acciaio introduce una componente che non è esclusivamente pittorica: diventa parte integrante della struttura materiale dell'opera.</p>
           <p>Si crea così un dialogo tra:</p>
           <ul>
@@ -565,8 +565,8 @@
       const sidebar = document.getElementById('sidebar');
       const sidebarCloseBtn = document.getElementById('sidebarCloseBtn');
 
-      const openSidebar = () => { sidebar.classList.add('active'); sidebarOverlay.classList.add('active'); };
-      const closeSidebar = () => { sidebar.classList.remove('active'); sidebarOverlay.classList.remove('active'); };
+      const openSidebar = () => { sidebar.classList.add('active'); sidebarOverlay.classList.add('active'); document.body.classList.add('menu-open'); };
+      const closeSidebar = () => { sidebar.classList.remove('active'); sidebarOverlay.classList.remove('active'); document.body.classList.remove('menu-open'); };
 
       menuToggleBtn.addEventListener('click', openSidebar);
       sidebarCloseBtn.addEventListener('click', closeSidebar);

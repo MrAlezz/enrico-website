@@ -1,3 +1,5 @@
+import { secureCookie } from '../../utils/security';
+
 export const onRequestGet: PagesFunction = async context => {
   const clientId = context.env.GITHUB_OAUTH_CLIENT_ID;
   if (!clientId) {
@@ -12,11 +14,13 @@ export const onRequestGet: PagesFunction = async context => {
   authorizeUrl.searchParams.set('scope', 'repo');
   authorizeUrl.searchParams.set('state', state);
 
+  const secure = secureCookie();
   return new Response(null, {
     status: 302,
     headers: {
       Location: authorizeUrl.toString(),
-      'Set-Cookie': `github_oauth_state=${state}; Path=/; HttpOnly; SameSite=Lax; Max-Age=600`
+      'Set-Cookie': `github_oauth_state=${state}; Path=/; HttpOnly; SameSite=Lax; Max-Age=600${secure}`,
+      'Cache-Control': 'no-store'
     }
   });
 };

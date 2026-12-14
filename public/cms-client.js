@@ -14,60 +14,17 @@
   const unavailable = 'Non disponibile';
   const artworkInfoValue = (work, key) => {
     const value = work.artworkInfo?.[key];
-    if (typeof value === 'string') return value.trim() || unavailable;
-    if (value && typeof value.en === 'string') return value.en.trim() || unavailable;
-    return unavailable;
-  };
-  const techniqueDescriptions = {
-    Oil: ['Pigments bound with oil are applied in layers to build color, texture and depth.', 'Pigmenti legati con olio vengono stesi a strati per costruire colore, materia e profondità.'],
-    Ink: ['A fluid drawing medium that creates marks ranging from fine lines to expressive washes.', 'Un medium fluido che permette di ottenere segni sottili e campiture espressive.'],
-    Charcoal: ['A carbon-based drawing medium valued for deep blacks and a broad range of marks.', 'Un medium da disegno a base di carbonio, usato per neri intensi e segni di diversa ampiezza.'],
-    Chalk: ['A soft mineral drawing medium used for precise lines and broad tonal passages.', 'Un medium minerale morbido, adatto a linee precise e passaggi tonali ampi.'],
-    Graphite: ['A pencil-based medium suited to precise lines and gradual changes in tone.', 'Un medium a matita adatto a linee precise e sfumature tonali graduali.'],
-    'Conté': ['A compact drawing stick that produces dense, controlled marks.', 'Uno strumento compatto da disegno che produce segni densi e controllati.'],
-    Pigments: ['Color particles applied to create the work’s surface and tonal range.', 'Particelle di colore applicate per creare la superficie e la gamma tonale dell’opera.'],
-    Airbrush: ['A spray technique that lays down fine, even layers of color.', 'Una tecnica a spruzzo che applica strati di colore fini e uniformi.'],
-    Pencil: ['A graphite or colored core used for controlled lines and shading.', 'Una mina di grafite o colorata usata per tracciare linee e sfumature controllate.'],
-    Silverpoint: ['A fine metal stylus that leaves delicate marks on a prepared surface.', 'Una punta metallica sottile che lascia segni delicati su una superficie preparata.'],
-    Enamel: ['A durable coating used to add color and a distinct surface finish.', 'Un rivestimento resistente che aggiunge colore e una finitura caratteristica.'],
-    Acrylic: ['A water-based paint that dries quickly to a flexible, durable film.', 'Una pittura a base d’acqua che asciuga rapidamente formando una pellicola resistente e flessibile.'],
-    Pastel: ['A dry pigment medium applied directly to the surface in soft, textured strokes.', 'Un medium secco a pigmento, applicato direttamente con tratti morbidi e materici.'],
-    Lacquer: ['A coating that dries to a hard, smooth finish.', 'Un rivestimento che asciuga formando una finitura dura e liscia.'],
-    Wax: ['A binding medium that gives pigment a dense, tactile surface.', 'Un medium legante che conferisce al pigmento una superficie densa e materica.'],
-    Watercolor: ['A transparent water-based paint that allows the support to show through.', 'Una pittura trasparente a base d’acqua che lascia intravedere il supporto.']
-  };
-  const artworkTechniques = work => {
-    const techniques = artworkInfoValue(work, 'techniques');
-    if (techniques === unavailable) return esc(unavailable);
-    return esc(techniques);
-  };
-  const artworkTechniqueDescriptions = work => {
-    const techniques = artworkInfoValue(work, 'techniques');
-    if (techniques === unavailable) return unavailable;
-    const language = window.SITE_I18N?.language === 'it' ? 1 : 0;
-    const match = /^(?:Painting,\s*)?(.*?)(?:\s+on\s+.+)?$/i.exec(techniques);
-    const names = (match?.[1] || '').split(/\s*\/\s*/).map(name => name.trim()).filter(Boolean);
-    const descriptions = names
-      .map(name => techniqueDescriptions[name]?.[language])
-      .filter(Boolean);
-    return descriptions.length ? descriptions.join(' ') : unavailable;
-  };
-  const classificationDescription = value => {
-    if (value === unavailable) return unavailable;
-    if (value.includes('One Of A Kind')) {
-      return window.SITE_I18N?.language === 'it'
-        ? 'Opera originale unica, realizzata come esemplare singolo.'
-        : 'A unique original artwork, created as a one-of-a-kind piece.';
-    }
-    return window.SITE_I18N?.language === 'it'
-      ? 'Opera originale realizzata dall’artista.'
-      : 'An original artwork created by the artist.';
-  };
-  const styleDescriptions = {
-    Figurative: ['Recognizable subjects and forms provide a point of reference for the viewer.', 'Soggetti e forme riconoscibili offrono un riferimento a chi guarda.'],
-    Hyperrealism: ['Highly detailed imagery approaches the clarity and precision of a photograph.', 'Immagini ricche di dettagli si avvicinano alla nitidezza e precisione fotografica.'],
-    'Land Art': ['The landscape and natural materials become an integral part of the artistic work.', 'Il paesaggio e i materiali naturali diventano parte integrante dell’opera.'],
-    Surrealism: ['Unexpected combinations of images create a dreamlike world beyond ordinary logic.', 'Accostamenti inattesi creano un mondo onirico, oltre la logica quotidiana.']
+    const language = window.SITE_I18N?.language === 'it' ? 'it' : 'en';
+    const candidates = typeof value === 'string'
+      ? [value]
+      : value && typeof value === 'object'
+        ? [value[language], value.en, value.it]
+        : [];
+    return candidates.find(candidate =>
+      typeof candidate === 'string' &&
+      candidate.trim() &&
+      !/^(?:non disponibile|not available)$/i.test(candidate.trim())
+    )?.trim() || unavailable;
   };
   const workDetails = details => {
     if (!details || !window.SITE_I18N || window.SITE_I18N.language === 'it') return details || '';
@@ -89,7 +46,7 @@
     const description = workDescription(w);
     const detailUrl = `artwork.html?id=${encodeURIComponent(w.id)}`;
     return `<article class="work-card" id="${esc(w.id)}" data-category="${esc(w.category)}">
-      <div class="work-image-wrapper"><img class="work-image" src="${esc(w.image||'')}" alt="${esc(w.title)}" loading="lazy"><div class="work-fallback"><span>${esc(w.title)}</span></div></div>
+      <div class="work-image-wrapper" role="button" tabindex="0" aria-haspopup="dialog" aria-label="${esc(localized('Enlarge artwork', 'Ingrandisci opera'))}: ${esc(w.title)}"><img class="work-image" src="${esc(w.image||'')}" alt="${esc(w.title)}" loading="lazy"><div class="work-fallback"><span>${esc(w.title)}</span></div></div>
       <div class="work-info"><p class="panel__eyebrow">${esc(window.SITE_I18N ? window.SITE_I18N.category(w.category, w.technique) : w.technique||w.category)}</p><h3 class="panel__title">${esc(w.title)}</h3><a class="work-detail-link" href="${detailUrl}">${esc(localized('View artwork', 'Scopri l’opera'))} <span aria-hidden="true">↗</span></a><p class="panel__sub">${esc(workDetails(w.details))}</p>${description ? `<p class="work-desc">${esc(description)}</p>` : ''}<div><a class="btn btn--ghost" href="${home?'#contatti':'index.html#contatti'}">${esc(localized('Inquire', 'Richiedi informazioni'))}</a></div></div>
     </article>`;
   }
@@ -142,9 +99,10 @@
     if(!track) return;
     const isHome=location.pathname.endsWith('index.html')||location.pathname.endsWith('/');
     const featured=new Set(content.featuredWorkIds||[]);
-    const list=(content.works||[]).filter(w=>w.visible!==false && (!isHome||featured.has(w.id)));
+    const visibleWorks=(content.works||[]).filter(w=>w.visible!==false);
+    const list=visibleWorks.filter(w=>!isHome||featured.has(w.id));
     track.innerHTML=list.map(w=>card(w,isHome)).join('');
-    updateCounts(list);
+    updateCounts(visibleWorks);
   }
 
   async function load(){
@@ -207,67 +165,57 @@
     }
     const title=String(work.title||'');
     const image=String(work.image||'');
-    const details=workDetails(work.details);
     const category=window.SITE_I18N ? window.SITE_I18N.category(work.category,work.technique) : work.technique||work.category;
     const description=workDescription(work);
     const url=location.href;
-    const classification=artworkInfoValue(work, 'classification');
     const artist=artworkInfoValue(work, 'artist');
     const year=artworkInfoValue(work, 'year');
-    const medium=artworkInfoValue(work, 'medium');
-    const styles=Array.isArray(work.artworkInfo?.styles) ? work.artworkInfo.styles : [];
-    const styleLanguage=window.SITE_I18N?.language==='it'?'it':'en';
-    const artistBio=window.SITE_I18N?.language==='it'
-      ? Array.isArray(content.site?.aboutBio)?content.site.aboutBio[0]||'':''
-      : 'Italian artist Enrico Vucemillo, also known as Vuce, works across contemporary painting, material experimentation and philosophical inquiry.';
+    const styles=Array.isArray(work.artworkInfo?.styles)
+      ? work.artworkInfo.styles
+        .map(style => typeof style === 'string'
+          ? style.trim()
+          : style && typeof style === 'object'
+            ? String(style[window.SITE_I18N?.language==='it'?'it':'en'] || style.en || style.it || '').trim()
+            : '')
+        .filter(style => style && style !== unavailable)
+      : [];
+    const facts=[
+      [localized('Artist', 'Artista'), artist],
+      [localized('Year', 'Anno'), year],
+      [localized('Techniques', 'Tecniche'), artworkInfoValue(work, 'techniques')],
+      [localized('Dimensions', 'Dimensioni'), artworkInfoValue(work, 'dimensions')],
+      [localized('Framing', 'Cornice'), artworkInfoValue(work, 'framing')],
+      [localized('Style', 'Stile'), styles.join(', ')]
+    ].filter(([, value]) => value && value !== unavailable);
     const relatedWorks=(content.works||[])
       .filter(item=>item.id!==work.id&&item.visible!==false)
       .sort((a,b)=>Number(b.category===work.category)-Number(a.category===work.category))
       .slice(0,4);
-    const descriptionText=description||`${title} — ${category}${details?`, ${details}`:''}.`;
-    container.innerHTML=`<article class="artwork-detail">
+    const descriptionText=description||`${title} — ${category}${year!==unavailable?`, ${year}`:''}.`;
+    container.innerHTML=`<a class="artwork-back" href="artworks.html">← ${esc(localized('All artworks', 'Tutte le opere'))}</a>
+    <header class="artwork-detail__heading">
+      <p class="artwork-detail__kicker">${esc(category)}</p>
+      <h1 class="panel__title">${esc(title)}</h1>
+    </header>
+    <article class="artwork-detail">
       <div class="artwork-detail__main">
-        <a class="artwork-back" href="artworks.html">← ${esc(localized('All artworks', 'Tutte le opere'))}</a>
-        <p class="panel__eyebrow">${esc(artist)}</p>
-        <h1 class="panel__title">${esc(title)} ${year!==unavailable?`<span class="artwork-detail__year">(${esc(year)})</span>`:''}</h1>
-        <p class="panel__sub">${esc(medium)}</p>
         <div class="artwork-detail__image"><img src="${esc(image)}" alt="${esc(title)}"><button class="artwork-zoom" type="button" aria-label="${esc(localized('Enlarge artwork', 'Ingrandisci opera'))}">+</button></div>
       </div>
       <aside class="artwork-detail__side">
+        <h2 class="artwork-detail__side-kicker">${esc(localized('Artwork details', 'Dettagli opera'))}</h2>
+        <dl class="artwork-detail__summary">
+          ${facts.map(([label, value])=>`<div><dt>${esc(label)}</dt><dd>${esc(value)}</dd></div>`).join('')}
+        </dl>
         <div class="artwork-detail__actions">
+          <a class="artwork-inquiry" href="index.html#contatti">${esc(localized('Inquire about this work', 'Richiedi informazioni'))} <span aria-hidden="true">↗</span></a>
           <button class="artwork-share" type="button" data-share-url="${esc(url)}">${esc(localized('Share artwork', 'Condividi opera'))}</button>
         </div>
       </aside>
     </article>
-    <section class="artwork-about" aria-labelledby="artworkAboutTitle">
-      <h2 class="artwork-about__title" id="artworkAboutTitle">ABOUT THIS ARTWORK</h2>
-      <div class="artwork-about__grid">
-        <div class="artwork-about__description">
-          <h3 class="artwork-about__label">ARTWORK DESCRIPTION</h3>
-          <p>${esc(description || unavailable)}</p>
-        </div>
-        <dl class="artwork-about__facts">
-          <div><dt>ARTIST</dt><dd>${esc(artist)}</dd></div>
-          <div><dt>YEAR</dt><dd>${esc(year)}</dd></div>
-          <div><dt>MEDIUM</dt><dd>${esc(medium)}</dd></div>
-          <div><dt>CLASSIFICATION</dt><dd>${esc(classification)}<p class="artwork-about__fact-description">${esc(classificationDescription(classification))}</p></dd></div>
-          <div><dt>TECHNIQUES</dt><dd>${artworkTechniques(work)}<p class="artwork-about__fact-description">${esc(artworkTechniqueDescriptions(work))}</p></dd></div>
-          <div><dt>DIMENSIONS</dt><dd>${esc(artworkInfoValue(work, 'dimensions'))}</dd></div>
-          <div><dt>FRAMING</dt><dd>${esc(artworkInfoValue(work, 'framing'))}</dd></div>
-        </dl>
-      </div>
-      <div class="artwork-about__styles">
-        <h3>${esc(localized('Classification, techniques & styles', 'Classificazione, tecniche e stili'))}</h3>
-        ${styles.length
-          ? `<ul>${styles.map(style=>{const name=style[styleLanguage]||style.en||unavailable;const explanation=styleDescriptions[style.en]?.[styleLanguage]||unavailable;return `<li><strong>${esc(name)}</strong><span>${esc(explanation)}</span></li>`;}).join('')}</ul>`
-          : `<p>${esc(unavailable)}</p>`}
-      </div>
-    </section>
-    <section class="artwork-artist" aria-labelledby="artworkArtistTitle">
-      <h2 id="artworkArtistTitle">${esc(localized('About the artist', 'Informazioni sull’artista'))}</h2>
-      <p>${esc(artistBio||unavailable)}</p>
-      <a href="about.html">${esc(localized('View artist profile', 'Vai al profilo dell’artista'))} ↗</a>
-    </section>
+    ${description?`<section class="artwork-about" aria-labelledby="artworkAboutTitle">
+      <h2 class="artwork-about__title" id="artworkAboutTitle">${esc(localized('About this artwork', 'L’opera'))}</h2>
+      <p class="artwork-about__description">${esc(description)}</p>
+    </section>`:''}
     <section class="artwork-related" aria-labelledby="artworkRelatedTitle">
       <h2 id="artworkRelatedTitle">${esc(localized('More works from Vuce', 'Altre opere di Vuce'))}</h2>
       <div class="artwork-related__grid">
@@ -291,7 +239,11 @@
     share.addEventListener('click',async()=>{
       const shareData={title:`${title} — #ENRICO.`,text:descriptionText,url};
       if(navigator.share){
-        await navigator.share(shareData);
+        try {
+          await navigator.share(shareData);
+        } catch(error) {
+          if(error?.name !== 'AbortError') console.error('Unable to share artwork',error);
+        }
         return;
       }
       try{
@@ -303,12 +255,15 @@
       }
     });
     const imageElement=container.querySelector('.artwork-detail__image img');
+    imageElement.loading='eager';
+    imageElement.decoding='async';
     const openImage=()=>{
       const modal=document.querySelector('#lightboxModal');
       const modalImage=document.querySelector('#lightboxImg');
       modalImage.src=imageElement.src;
       modalImage.alt=imageElement.alt;
       modal.classList.add('active');
+      document.querySelector('#lightboxClose')?.focus();
     };
     container.querySelector('.artwork-zoom').addEventListener('click',openImage);
     imageElement.addEventListener('error',()=>{
