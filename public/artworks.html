@@ -3,8 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Artworks — #ENRICO.</title>
+<title>All Artworks — Enrico Vucemillo</title>
 <meta name="description" content="The complete artwork collection of Enrico Vucemillo.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="All Artworks — Enrico Vucemillo">
+<meta property="og:description" content="The complete artwork collection of Enrico Vucemillo.">
+<meta property="og:url" content="https://enricovucemillo.art/artworks.html">
+<meta property="og:image" content="https://enricovucemillo.art/Images/Altro/Sfondo.jpg">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -45,13 +50,7 @@
       <li><a href="#" class="sidebar-filter" data-filter="pigmenti">Pigmenti <span class="sidebar-count">06</span></a></li>
     </ul>
   </div>
-  <a class="sidebar-admin-link" href="admin.html" aria-label="Apri dashboard amministratore">Dashboard Admin</a>
 </aside>
-
-<div class="lightbox-modal" id="lightboxModal" role="dialog" aria-modal="true" aria-label="Artwork image" tabindex="-1">
-  <button class="lightbox-close" id="lightboxClose" aria-label="Close image">&times;</button>
-  <img class="lightbox-content" id="lightboxImg" src="" alt="Enlarged artwork">
-</div>
 
 <header class="site-header">
   <div class="header-left">
@@ -188,47 +187,8 @@ document.addEventListener('DOMContentLoaded', async () => {
     });
   });
 
-  /* LIGHTBOX */
-  const modal = document.getElementById('lightboxModal');
-  const modalImg = document.getElementById('lightboxImg');
-  const lightboxClose = document.getElementById('lightboxClose');
-
-  document.querySelectorAll('.work-image-wrapper').forEach(wrapper => {
-    const openImage = () => {
-      const img = wrapper.querySelector('.work-image');
-      if (img && img.style.display !== 'none' && img.src) {
-        lightboxTrigger = wrapper;
-        modalImg.src = img.src;
-        modalImg.alt = img.alt;
-        modal.classList.add('active');
-        lightboxClose.focus();
-      }
-    };
-    wrapper.addEventListener('click', openImage);
-    wrapper.addEventListener('keydown', event => {
-      if (event.key === 'Enter' || event.key === ' ') {
-        event.preventDefault();
-        openImage();
-      }
-    });
-  });
-
-  let lightboxTrigger = null;
-  const closeLightbox = () => {
-    modal.classList.remove('active');
-    lightboxTrigger?.focus();
-  };
-
-  lightboxClose.addEventListener('click', closeLightbox);
-  modal.addEventListener('click', (e) => {
-    if (e.target === modal) closeLightbox();
-  });
-
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') {
-      closeLightbox();
-      closeSidebar();
-    }
+    if (e.key === 'Escape') closeSidebar();
   });
 
   /* FILTRI E CAROUSEL / GRID */

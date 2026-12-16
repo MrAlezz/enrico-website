@@ -43,10 +43,10 @@
       .replace(/\s[xX]\s/g, ' × ');
   };
   function card(w, home){
-    const description = workDescription(w);
+    const description = home ? workDescription(w) : '';
     const detailUrl = `artwork.html?id=${encodeURIComponent(w.id)}`;
     return `<article class="work-card" id="${esc(w.id)}" data-category="${esc(w.category)}">
-      <div class="work-image-wrapper" role="button" tabindex="0" aria-haspopup="dialog" aria-label="${esc(localized('Enlarge artwork', 'Ingrandisci opera'))}: ${esc(w.title)}"><img class="work-image" src="${esc(w.image||'')}" alt="${esc(w.title)}" loading="lazy"><div class="work-fallback"><span>${esc(w.title)}</span></div></div>
+      <a class="work-image-wrapper" href="${detailUrl}" aria-label="${esc(localized('View artwork', 'Scopri l’opera'))}: ${esc(w.title)}"><img class="work-image" src="${esc(w.image||'')}" alt="${esc(w.title)}" loading="lazy"><div class="work-fallback"><span>${esc(w.title)}</span></div></a>
       <div class="work-info"><p class="panel__eyebrow">${esc(window.SITE_I18N ? window.SITE_I18N.category(w.category, w.technique) : w.technique||w.category)}</p><h3 class="panel__title">${esc(w.title)}</h3><a class="work-detail-link" href="${detailUrl}">${esc(localized('View artwork', 'Scopri l’opera'))} <span aria-hidden="true">↗</span></a><p class="panel__sub">${esc(workDetails(w.details))}</p>${description ? `<p class="work-desc">${esc(description)}</p>` : ''}<div><a class="btn btn--ghost" href="${home?'#contatti':'index.html#contatti'}">${esc(localized('Inquire', 'Richiedi informazioni'))}</a></div></div>
     </article>`;
   }
@@ -94,13 +94,26 @@
     }
   }
 
+  function shuffleWorks(works) {
+    const shuffled=[...works];
+    for(let index=shuffled.length-1;index>0;index--){
+      const swapIndex=Math.floor(Math.random()*(index+1));
+      [shuffled[index],shuffled[swapIndex]]=[shuffled[swapIndex],shuffled[index]];
+    }
+    return shuffled;
+  }
+
   function renderTrack(content) {
     const track=document.querySelector('#track');
     if(!track) return;
     const isHome=location.pathname.endsWith('index.html')||location.pathname.endsWith('/');
     const featured=new Set(content.featuredWorkIds||[]);
     const visibleWorks=(content.works||[]).filter(w=>w.visible!==false);
-    const list=visibleWorks.filter(w=>!isHome||featured.has(w.id));
+    const featuredWorks=visibleWorks.filter(w=>featured.has(w.id));
+    const homePool=featuredWorks.length>4?featuredWorks:visibleWorks;
+    const list=isHome
+      ? shuffleWorks(homePool).slice(0,4)
+      : visibleWorks;
     track.innerHTML=list.map(w=>card(w,isHome)).join('');
     updateCounts(visibleWorks);
   }
@@ -167,9 +180,12 @@
     const image=String(work.image||'');
     const category=window.SITE_I18N ? window.SITE_I18N.category(work.category,work.technique) : work.technique||work.category;
     const description=workDescription(work);
+    const technique=String(work.technique||category);
     const url=location.href;
     const artist=artworkInfoValue(work, 'artist');
-    const year=artworkInfoValue(work, 'year');
+    const yearValue=artworkInfoValue(work, 'year');
+    const year=yearValue===unavailable?'':yearValue;
+    const imageAlt=[title,technique,year].filter(Boolean).join(', ');
     const styles=Array.isArray(work.artworkInfo?.styles)
       ? work.artworkInfo.styles
         .map(style => typeof style === 'string'
@@ -199,7 +215,7 @@
     </header>
     <article class="artwork-detail">
       <div class="artwork-detail__main">
-        <div class="artwork-detail__image"><img src="${esc(image)}" alt="${esc(title)}"><button class="artwork-zoom" type="button" aria-label="${esc(localized('Enlarge artwork', 'Ingrandisci opera'))}">+</button></div>
+        <figure class="artwork-detail__image"><img src="${esc(image)}" alt="${esc(imageAlt)}"><figcaption class="artwork-detail__caption"><span>${esc([category,year].filter(Boolean).join(' · '))}</span><span>${esc(workDetails(work.details)||'')}</span></figcaption><button class="artwork-zoom" type="button" aria-label="${esc(localized('Enlarge artwork', 'Ingrandisci opera'))}">+</button></figure>
       </div>
       <aside class="artwork-detail__side">
         <h2 class="artwork-detail__side-kicker">${esc(localized('Artwork details', 'Dettagli opera'))}</h2>
@@ -210,22 +226,41 @@
           <a class="artwork-inquiry" href="index.html#contatti">${esc(localized('Inquire about this work', 'Richiedi informazioni'))} <span aria-hidden="true">↗</span></a>
           <button class="artwork-share" type="button" data-share-url="${esc(url)}">${esc(localized('Share artwork', 'Condividi opera'))}</button>
         </div>
+        ${description?`<section class="artwork-about" aria-labelledby="artworkAboutTitle">
+          <h2 class="artwork-about__title" id="artworkAboutTitle">${esc(localized('About this artwork', 'L’opera'))}</h2>
+          <p class="artwork-about__description">${esc(description)}</p>
+        </section>`:''}
       </aside>
     </article>
-    ${description?`<section class="artwork-about" aria-labelledby="artworkAboutTitle">
-      <h2 class="artwork-about__title" id="artworkAboutTitle">${esc(localized('About this artwork', 'L’opera'))}</h2>
-      <p class="artwork-about__description">${esc(description)}</p>
-    </section>`:''}
     <section class="artwork-related" aria-labelledby="artworkRelatedTitle">
       <h2 id="artworkRelatedTitle">${esc(localized('More works from Vuce', 'Altre opere di Vuce'))}</h2>
       <div class="artwork-related__grid">
-        ${relatedWorks.map(item=>`<a class="artwork-related__card" href="artwork.html?id=${encodeURIComponent(item.id)}">
-          ${item.image?`<img src="${esc(item.image)}" alt="${esc(item.title)}" loading="lazy">`:''}
-          <span>${esc(item.title)}</span>
-        </a>`).join('')}
+        ${relatedWorks.map(item=>{
+          const itemCategory=window.SITE_I18N ? window.SITE_I18N.category(item.category,item.technique) : item.technique||item.category;
+          const itemYear=artworkInfoValue(item,'year');
+          const itemAlt=[item.title,item.technique||itemCategory,itemYear!==unavailable?itemYear:''].filter(Boolean).join(', ');
+          const itemMeta=[itemCategory,itemYear!==unavailable?itemYear:''].filter(Boolean).join(' · ');
+          return `<a class="artwork-related__card" href="artwork.html?id=${encodeURIComponent(item.id)}">
+          ${item.image?`<img src="${esc(item.image)}" alt="${esc(itemAlt)}" loading="lazy">`:''}
+          <span>${esc(item.title)}</span><small>${esc(itemMeta)}</small>
+        </a>`;
+        }).join('')}
       </div>
       <a class="artwork-related__all" href="artworks.html">${esc(localized('View all artworks', 'Tutte le opere'))} ↗</a>
     </section>`;
+    const artworkTitle=container.querySelector('.artwork-detail__heading .panel__title');
+    const fitArtworkTitle=()=>{
+      artworkTitle.style.fontSize='';
+      const availableWidth=artworkTitle.clientWidth;
+      const titleWidth=artworkTitle.scrollWidth;
+      if(titleWidth>availableWidth){
+        const baseSize=parseFloat(getComputedStyle(artworkTitle).fontSize);
+        artworkTitle.style.fontSize=`${baseSize*availableWidth/titleWidth*0.98}px`;
+      }
+    };
+    fitArtworkTitle();
+    window.addEventListener('resize',fitArtworkTitle,{passive:true});
+    document.fonts?.ready.then(fitArtworkTitle);
     document.title=`${title} — #ENRICO.`;
     const metaDescription=document.querySelector('meta[name="description"]');
     if(metaDescription) metaDescription.content=descriptionText;
@@ -235,6 +270,8 @@
     if(ogDescription) ogDescription.content=descriptionText;
     const ogImage=document.querySelector('meta[property="og:image"]');
     if(ogImage && image) ogImage.content=new URL(image,location.href).href;
+    const ogUrl=document.querySelector('meta[property="og:url"]');
+    if(ogUrl) ogUrl.content=url;
     const share=container.querySelector('.artwork-share');
     share.addEventListener('click',async()=>{
       const shareData={title:`${title} — #ENRICO.`,text:descriptionText,url};
@@ -257,15 +294,28 @@
     const imageElement=container.querySelector('.artwork-detail__image img');
     imageElement.loading='eager';
     imageElement.decoding='async';
-    const openImage=()=>{
+    const openImage=trigger=>{
       const modal=document.querySelector('#lightboxModal');
       const modalImage=document.querySelector('#lightboxImg');
       modalImage.src=imageElement.src;
       modalImage.alt=imageElement.alt;
+      modal.dataset.returnFocus=trigger===imageElement?'image':'zoom';
       modal.classList.add('active');
+      document.body.classList.add('lightbox-open');
       document.querySelector('#lightboxClose')?.focus();
     };
-    container.querySelector('.artwork-zoom').addEventListener('click',openImage);
+    imageElement.setAttribute('role','button');
+    imageElement.setAttribute('tabindex','0');
+    imageElement.setAttribute('aria-haspopup','dialog');
+    imageElement.setAttribute('aria-label',`${localized('Enlarge artwork', 'Ingrandisci opera')}: ${title}`);
+    imageElement.addEventListener('click',()=>openImage(imageElement));
+    imageElement.addEventListener('keydown',event=>{
+      if(event.key==='Enter'||event.key===' '){
+        event.preventDefault();
+        openImage(imageElement);
+      }
+    });
+    container.querySelector('.artwork-zoom').addEventListener('click',event=>openImage(event.currentTarget));
     imageElement.addEventListener('error',()=>{
       container.querySelector('.artwork-detail__image').classList.add('image-missing');
     });

@@ -3,8 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>#ENRICO.</title>
+  <title>Enrico Vucemillo — Artist Portfolio</title>
   <meta name="description" content="#ENRICO. — The website of Enrico Vucemillo. Works, studies, and proportions: precision is a form of beauty.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Enrico Vucemillo — Artist Portfolio">
+  <meta property="og:description" content="#ENRICO. — The website of Enrico Vucemillo. Works, studies, and proportions: precision is a form of beauty.">
+  <meta property="og:url" content="https://enricovucemillo.art/">
+  <meta property="og:image" content="https://enricovucemillo.art/Images/Altro/Sfondo.jpg">
+  <meta property="og:image:alt" content="Enrico Vucemillo artist portfolio">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -32,7 +38,6 @@
         <li><a href="#contatti">Contact & Info</a></li>
       </ul>
     </div>
-    <a class="sidebar-admin-link" href="admin.html" aria-label="Apri dashboard amministratore">Dashboard Admin</a>
   </aside>
 
   <!-- LIGHTBOX -->
@@ -150,7 +155,7 @@
               Direct Email
             </dt>
             <dd>
-              <span id="emailText">info@enricovucemillo.art</span>
+              <a id="emailText" href="mailto:info@enricovucemillo.art">info@enricovucemillo.art</a>
               <button type="button" class="copy-email-btn" id="copyEmailBtn">Copy</button>
             </dd>
           </div>
@@ -176,6 +181,13 @@
         <div class="form-group">
           <label for="message">Message</label>
           <textarea id="message" rows="5" required placeholder="Describe your request or inquiry..."></textarea>
+        </div>
+        <div class="contact-form__consent">
+          <label for="privacyConsent">
+            <input type="checkbox" id="privacyConsent" required>
+            <span>I agree that the information in this message may be used to respond to my inquiry.</span>
+          </label>
+          <p class="contact-form__privacy">This form opens your email app. Your message is sent only after you confirm it there.</p>
         </div>
         <button class="btn btn--solid contact-form__submit" type="submit">
           Send Message
@@ -463,7 +475,7 @@
         const subject = encodeURIComponent(window.SITE_I18N.text('Inquiry from ', 'Richiesta da ') + name);
         const body = encodeURIComponent(message + '\n\n— ' + name + ' (' + email + ')');
 
-        showToast(window.SITE_I18N.text('Opening your email app...', 'Apertura del programma email...'));
+        showToast(window.SITE_I18N.text('Your email draft is ready; send it from your email app.', 'La bozza è pronta; inviala dal tuo programma email.'));
         window.location.href = `mailto:${emailText}?subject=${subject}&body=${body}`;
         contactForm.reset();
       });
