@@ -107,10 +107,47 @@
     ['Method', 'Metodo'],
     ['Technique', 'Tecnica'],
     ['Works', 'Opere'],
+    ['Artist Statement', 'Dichiarazione artistica'],
+    ['La ricerca di Enrico Vucemillo prende avvio da un ricordo, una percezione o un’immagine interiore. Attraverso disegno, pittura e stratificazione dei materiali, quell’immagine viene scomposta e ricostruita, facendo convivere frammenti e tempi diversi.', 'Enrico Vucemillo’s research begins with a memory, a perception or an inner image. Through drawing, painting and layered materials, that image is broken down and rebuilt, bringing fragments and different moments together.'],
+    ['Il lavoro indaga il rapporto tra memoria, realtà e permanenza dell’esperienza. Il dialogo con Emanuele Severino e Martin Heidegger attraversa opere in cui immagine, materia e segno rendono visibile il processo del ricordare e del trasformare.', 'His work explores the relationship between memory, reality and the persistence of experience. A dialogue with Emanuele Severino and Martin Heidegger informs works in which image, material and mark make the processes of remembering and transformation visible.'],
+    ['Year not recorded', 'Anno non indicato'],
+    ['Selected exhibitions', 'Mostre selezionate'],
+    ['Awards & publications', 'Premi e pubblicazioni'],
+    ['Awards and selections', 'Premi e selezioni'],
+    ['Publications and editorial selections', 'Pubblicazioni e selezioni editoriali'],
+    ['Professional profile references', 'Riferimenti professionali di profilo'],
+    ['Mostra collettiva di design e disegno.', 'Collective design and drawing exhibition.'],
+    ['Esposizione d’arte; sede non indicata nei materiali.', 'Art exhibition; venue not specified in the available materials.'],
+    ['Workshop artistico e sessione di disegno con la TUM.', 'Art workshop and drawing session with TUM.'],
+    ['Esposizione di opere.', 'Exhibition of artworks.'],
+    ['Esposizione.', 'Exhibition.'],
+    ['Partecipazione alla fiera; opera selezionata.', 'Fair participation; selected work.'],
+    ['Esposizione internazionale a cura di M. G. Todaro.', 'International exhibition curated by M. G. Todaro.'],
+    ['Mostra personale, agosto.', 'Solo exhibition, August.'],
+    ['Mostra d’arte, 9–10 settembre.', 'Art exhibition, 9–10 September.'],
+    ['Mostra collettiva.', 'Group exhibition.'],
+    ['Inviti: Biennale Arte Firenze, mostra collettiva in Luxembourg e artMUC München.', 'Invitations: Biennale Arte Firenze, a group exhibition in Luxembourg and artMUC Munich.'],
+    ['Voce riportata nel curriculum.', 'Entry listed in the CV.'],
+    ['Primo premio, Trapani.', 'First prize, Trapani.'],
+    ['Primo premio, Italia.', 'First prize, Italy.'],
+    ['Selezione, Edimburgo, Regno Unito.', 'Selection, Edinburgh, United Kingdom.'],
+    ['Opera selezionata.', 'Selected work.'],
+    ['Opera selezionata per la pubblicazione.', 'Work selected for publication.'],
+    ['Opera selezionata; Torino.', 'Selected work; Turin.'],
+    ['Artista selezionato.', 'Selected artist.'],
+    ['Voci editoriali segnalate per il 2023, 2024 e 2025.', 'Editorial entries listed for 2023, 2024 and 2025.'],
+    ['Pubblicazione indicata nel curriculum.', 'Publication listed in the CV.'],
+    ['Profilo digitale indicato nel curriculum; non è una mostra.', 'Digital profile listed in the CV; it is not an exhibition.'],
+    ['Awards and publications', 'Premi e pubblicazioni'],
+    ['Premi, selezioni editoriali e riferimenti professionali sono distinti dalle partecipazioni espositive, con anno e ruolo ove disponibili.', 'Awards, editorial selections and professional profile references are separated from exhibitions, with dates and roles included where available.'],
     ['Timeline', 'Cronologia'],
     ['Exhibitions', 'Mostre'],
     ['Critics', 'Critica'],
     ['Interview', 'Intervista'],
+    ['Il ricordo degli eterni', 'The memory of the eternal'],
+    ['Opera del ciclo dedicato a Emanuele Severino.', 'Work from the cycle dedicated to Emanuele Severino.'],
+    ['Rai Alto Adige — Percorsi Creativi', 'Rai Alto Adige — Percorsi Creativi'],
+    ['Intervista trasmessa il 20 ottobre 2025.', 'Interview broadcast on 20 October 2025.'],
     ['On this page', 'In questa pagina'],
     ['Interested in the work?', 'Ti interessa un’opera?'],
     ['View artwork', 'Scopri l’opera'],
@@ -282,59 +319,50 @@
   });
 
   const aboutEnglish = {
-    biography: `<p>To understand Vucemillo's work, it helps to consider three strands together: his architectural education, his painting practice, and his reflections on the relationship between individual experience and collective reality.</p>
-<h3>Artistic beginnings and education</h3>
-<p>Enrico Vucemillo's path has its roots in a family environment shaped by sculpture. His artistic education began in the family sculpture studio, where he encountered materials, hands-on techniques and the making of artworks from an early age.</p>
-<p>This early experience helps explain a quality that remains present in his more recent work: painting is not simply the application of colour to a surface, but a physical and visual construction.</p>
-<p>His personal biography also recalls his bond with his grandfather Lodovico, with whom he first worked with clay and explored the shaping of materials.</p>
-<p>His artistic sensibility also developed through the study of classical artists, visits to museums and an interest in the experimentation that marked Italian art in the 1970s. Important references in his development include:</p>
-<ul><li>Luciano Fabro</li><li>Jannis Kounellis</li><li>Mario Merz</li><li>Giulio Paolini</li><li>Michelangelo Pistoletto</li></ul>
-<p>These artists belong to a generation that challenged the traditional boundaries between painting and sculpture, introducing new materials, forms of expression and relationships between art and reality.</p>
-<p>Vucemillo later chose to study architecture, broadening his education and bringing a design perspective into his artistic sensibility. Architecture gave him tools to understand:</p>
-<ul><li>the structure of space;</li><li>the relationship between form and function;</li><li>the balance of proportions;</li><li>the composition of surfaces;</li><li>the relationship between different materials;</li><li>the distance between a design and its final outcome.</li></ul>
-<p>This education offers one way into his painting: even when an image appears free, abstract and spontaneous, its composition retains a structural dimension.</p>
-<h3>Professional experience in Germany and Italy</h3>
-<p>After graduating, Vucemillo began his professional career in Germany. He also worked in Munich with architecture and design professionals, including R. Segers and Herbert Schultes' studio, where aesthetics, function, research and innovation were closely connected. This exchange with different design methods enriched his creative approach.</p>
-<p>Later, in Italy, he contributed to teaching activities and drawing courses at IUAV University of Venice, including through his professional work with architect Paolo Piva.</p>
-<p>His practice therefore extends beyond painting in a narrow sense to include drawing, design, formal research and experimentation. These experiences are connected: architecture is not a separate chapter, but one of the forces shaping his artistic language. The ability to design and organize a visual structure can be seen in the arrangement of painted elements, the construction of surfaces and the relationship between positive and negative space.</p>`,
-    philosophy: `<blockquote>Precision is a form of beauty.</blockquote>
-<p>Enrico Vucemillo is a visual artist whose research sits at the intersection of geometric rigour, ontological philosophy and formal essentialism.</p>
-<p>Through a considered use of graphite, oil and mixed media on different supports, Vucemillo creates spaces for visual contemplation in which each proportion responds to a structural and aesthetic necessity.</p>
-<h3>The philosophy behind the painting</h3>
-<p>One of the most distinctive aspects of Vucemillo's work is the philosophical reflection that accompanies his visual research. This is not simply a matter of giving works philosophical titles: it concerns how he interprets experience, memory and the transformation of images.</p>
-<p>The Italian philosopher <strong>Emanuele Severino</strong> is an important reference for understanding this aspect. He developed a radical account of being and nothingness, challenging the traditional idea that things come from nothing and return to nothing. In his thought, becoming has a particular philosophical meaning: what appears and disappears in our experience cannot simply be understood as a passage from being to non-being.</p>
-<p>This complex reflection helps identify themes that recur in Vucemillo's titles and artistic research:</p>
-<ul><li>the relationship between what we see and what we remember;</li><li>the persistence of experience in consciousness;</li><li>the transformation of images over time;</li><li>the relationship between reality and representation;</li><li>the difference between immediate perception and memory;</li><li>the symbolic meaning of images.</li></ul>
-<p>Painting thus becomes a way to question reality rather than simply describe it. An image is no longer only something to look at: it carries a history, a perception, a transformation and layers of meaning. This makes the works that explicitly refer to Severino particularly significant.</p>
-<p>His painting does not necessarily seek to reproduce the visible world, but to interpret how the world is perceived, remembered and transformed by consciousness. To understand the works, it is useful to consider not only their colour and appearance, but also the process that produced them and the meanings they may hold.</p>`,
-    method: `<h3>Deconstructing the image: the heart of the practice</h3>
-<p>Vucemillo's creative process can be described through one central idea: <strong>the deconstruction of the image</strong>. It often begins with a personal experience, a memory or a sensation that gives rise to an initial mental image. This is first explored through drawing, sometimes in charcoal, and then transformed. The artist works on the initial image through:</p>
-<ul><li>breaking forms apart;</li><li>layering elements;</li><li>fragmenting images;</li><li>altering relationships between colours;</li><li>building up materials in layers;</li><li>adding marks and traces;</li><li>changing the original structure.</li></ul>
-<p>The result is neither a simple geometric abstraction nor a traditional figurative image. It is a composition in which recognizable elements can coexist with forms that seem to belong to a different dimension. The research focuses on the transformation of visual experience.</p>
-<p>A memory, for example, is not kept in the mind like a perfectly unchanged photograph: over time, some details fade, others emerge, it overlaps with later experiences and changes meaning. Painting can give form to this process. In this sense, Vucemillo's works can be read as <strong>maps of memory</strong>: surfaces on which different moments in time coexist.</p>
-<p>Fragmentation does not necessarily mean a loss of balance. It can instead be an attempt to find a new harmony among elements that initially seem dissonant. This reading is consistent with the critical text accompanying SIMUL at Galleria Spazio 6 in Verona.</p>`,
-    technique: `<h3>Painting as a language: colour, material and technique</h3>
-<p>Technically, Vucemillo works with a layered visual language in which traditional materials meet contemporary experimentation. Documented materials and techniques in his work include:</p>`,
-    works: `<h3>Selected works and their meanings</h3>
-<p>The CAM (Catalogo Arte Moderna) documents several works from the cycle dedicated to Emanuele Severino, offering a clearer view of the direction of Vucemillo's research.</p>`,
-    simul: `<h3>The SIMUL project and Galleria Spazio 6 in Verona</h3>
-<p>An important moment in Vucemillo's exhibition history is <strong>SIMUL</strong>, presented in March 2023 at Galleria Spazio 6 in Verona and accompanied by a critical text by Professor Gianluigi Guarneri.</p>
-<p>The title has a particular resonance: it suggests arriving together, sharing a condition and seeking connection. The critical text highlights a defining quality of Vucemillo's painting: the ability to build an image from fragments, dissonances, tonal layers and echoes of memory. His research is situated between a cultivated abstraction and a transformed figurative language.</p>
-<p>A central idea is <strong>simultaneity</strong>. A work does not necessarily depict a single instant; it can hold different temporalities, perceptions and suggestions at once. The painted surface becomes a space in which distinct experiences coexist.</p>
-<p>SIMUL can also be understood another way: a work is not an object completed solely by the artist's intention, but becomes complete through its encounter with the viewer. The viewer is invited to piece together the fragments and find a personal relationship with the images.</p>
-<p>Galleria Spazio 6 in Verona is an exhibition space devoted to painting, sculpture and photography, with a programme featuring Italian and international artists.</p>`,
-    exhibitions: `<p>Vucemillo's career includes experiences in Italy and abroad, documented in available artist profiles and in the CAM (Catalogo Arte Moderna).</p>`,
-    critics: `<p>Names cited in critical references to his biography include Aglani, Guarneri, Reiss and Sgarbi. Their presence in a list of references does not mean that each person directly reviewed or assessed every work.</p>
-<p>Among the documented contributions, the text by <strong>Gianluigi Guarneri</strong> for SIMUL is a concrete reference. It highlights Vucemillo's work with simultaneity, layers and the relationships between visual fragments.</p>
-<p>His public profile is also shaped by contributions to publications and reference books on contemporary art, as well as his digital presence on ArtMajeur. Under the name Vuce, his profile brings together selected works, biographical information and professional references, including selections for art publications and catalogues and a link to Agora Gallery in New York.</p>`,
-    interview: `<h3>Rai Alto Adige: the meaning of error</h3>
-<p>On 20 October 2025, Rai Alto Adige dedicated an episode of <em>Percorsi Creativi</em>, titled <strong>Errore</strong> (Error), to Enrico Vucemillo. The interview offers a more personal view of his artistic research.</p>
-<p>Error is considered both philosophically and practically. In traditional painting, it is often something to correct: an inaccuracy, a departure from the original plan or a technical difficulty. In contemporary artistic research, however, it can become a creative possibility.</p>
-<p>An unexpected mark can suggest a new direction. A form that differs from the original intention can lead to a more compelling composition. An unforeseen layer can open expressive possibilities that were not anticipated.</p>
-<p>This idea is directly connected to the deconstruction of the image. If the artist begins with an inner perception and gradually transforms it, each stage can introduce something new. The final work is not necessarily a faithful execution of an initial plan; it is the outcome of a process of inquiry, in which error becomes part of the creative method.</p>
-<p>This challenges the idea of the artist as someone who simply executes an image already fixed in the mind. The work emerges through a dialogue between intention, material, chance and transformation.</p>
-<p>The full interview is available on RaiPlay Sound.</p>`,
-    press: `<p>Sources and further reading for discovering Enrico Vucemillo and his work.</p>`
+    biography: `<h3>Artistic profile</h3>
+<p>Vuce, the artist name of Enrico Vucemillo, is an Italian artist working in contemporary painting across abstraction, figuration, material experimentation and philosophical reflection. His path developed between Italy and Germany, in dialogue with architecture, drawing and visual art; Merano is an important part of his artistic experience.</p>
+<p>His research often begins with memory and personal experience. An initial image is not simply reproduced: it is broken down, reworked and rebuilt through marks, colour and materials. Some works engage with Emanuele Severino’s thought and with themes such as time, being, becoming and myth.</p>
+<h3>Origins and education</h3>
+<p>Vucemillo’s artistic education began in his family’s sculpture studio, where he encountered clay, hands-on making and the construction of artworks. His bond with his grandfather Lodovico and his interest in Italian artistic experimentation of the 1970s accompanied this development. Artists cited as references include Luciano Fabro, Jannis Kounellis, Mario Merz, Giulio Paolini and Michelangelo Pistoletto.</p>
+<p>He later studied architecture, bringing an attention to structure, proportion, function and the organization of space into his artistic practice.</p>
+<h3>Professional experience</h3>
+<p>In Munich, Germany, he collaborated with R. Segers and Herbert Schultes’ studio. In Italy, he worked with architect Paolo Piva and contributed to teaching activities and drawing courses at IUAV in Venice. Drawing, design and visual art remain connected in his practice.</p>
+<h3>Philosophy and creative process</h3>
+<p>Emanuele Severino’s thought is an explicit reference in some works; Martin Heidegger’s reflections offer a further context for considering existence and experience. Memory and reality are not treated as fixed images: recollection changes, accumulates details and overlaps with later moments.</p>
+<p>The work often begins with an experience, memory or perception, translated into an image through drawing, sometimes in charcoal. Fragmentation, overlays, shifts in colour and layers of material transform the starting point into a new composition. The process explores balances between mark, material and structure rather than simply reproducing the initial image.</p>
+<h3>Materials and techniques</h3>
+<p>Documented materials include oil, acrylic, graphite, charcoal, pigments, lacquer, pencil and silverpoint. Techniques, supports and dimensions vary from work to work and are listed in the individual artwork records. Some works also include metal supports or components.</p>
+<h3>Works and cycles</h3>
+<p><em>La nascita del Mito</em> (2024) connects painting and philosophy through myth as a way of interpreting reality. <em>Lo squartamento del Mito</em> (2024) suggests a reading based on fragmentation and the tensions within the image. <em>(ἀρχή) Archè</em> (2023) evokes principle and origin; <em>Il ricordo degli eterni</em> (2021) brings memory and eternity together in dialogue with Severino’s thought. These are interpretive readings; technical details appear in each work’s record.</p>
+<h3>SIMUL</h3>
+<p>In March 2023, Vucemillo presented <em>SIMUL</em> at Galleria Spazio 6 in Verona, accompanied by a critical text by Gianluigi Guarneri. The project reflects on simultaneity: fragments, layers and echoes of memory bring different perceptions and moments together. The viewer’s encounter with the work contributes to reconstructing the image.</p>
+<h3>Selected exhibitions and invitations</h3>
+<div class="card-grid" aria-label="Selected exhibitions and invitations">
+  <article class="info-card"><div class="info-card__meta">1994 · Venice · Italy</div><h4 class="info-card__title">Design and drawing</h4><p class="info-card__text">Collective design and drawing exhibition.</p></article>
+  <article class="info-card"><div class="info-card__meta">2005 · Milan · Italy</div><h4 class="info-card__title">Art exhibition</h4><p class="info-card__text">Art exhibition; the venue is not specified in the available materials.</p></article>
+  <article class="info-card"><div class="info-card__meta">2009 · Munich · Germany</div><h4 class="info-card__title">TUM · Workshop</h4><p class="info-card__text">Art workshop and drawing session with TUM.</p></article>
+  <article class="info-card"><div class="info-card__meta">2012 · Bolzano · Italy</div><h4 class="info-card__title">Chamber of Commerce</h4><p class="info-card__text">Exhibition of artworks at the Chamber of Commerce.</p></article>
+  <article class="info-card"><div class="info-card__meta">2015 · Verona · Italy</div><h4 class="info-card__title">LABA Academy</h4><p class="info-card__text">Exhibition at LABA Academy.</p></article>
+  <article class="info-card"><div class="info-card__meta">2018 · Rome · Italy</div><h4 class="info-card__title">Usability Led Colors</h4><p class="info-card__text">Exhibition project presenting the artworks.</p></article>
+  <article class="info-card"><div class="info-card__meta">2020 · Rome / Paris</div><h4 class="info-card__title">Via Margutta · ArtExpo</h4><p class="info-card__text">Galleria Via Margutta in Rome and ArtExpo Paris, with a selected work.</p></article>
+  <article class="info-card"><div class="info-card__meta">2021 · Haute-Savoie / Parma · France · Italy</div><h4 class="info-card__title">Group and solo shows</h4><p class="info-card__text">International exhibition in Haute-Savoie, curated by M. G. Todaro; solo exhibition at Galleria Italia, Parma, in August.</p></article>
+  <article class="info-card"><div class="info-card__meta">2023 · Gabicce Monte · Cremona · Verona</div><h4 class="info-card__title">Exhibitions and SIMUL</h4><p class="info-card__text">Gabicce Monte, 9–10 September; Spazio Gabetti, Cremona; <em>SIMUL</em> project at Galleria Spazio 6, Verona.</p></article>
+  <article class="info-card"><div class="info-card__meta">2025 · Brescia · Arezzo · Italy</div><h4 class="info-card__title">Italian group shows</h4><p class="info-card__text">Group exhibitions in Brescia and Arezzo.</p></article>
+  <article class="info-card"><div class="info-card__meta">2025 · Florence · Luxembourg · Munich</div><h4 class="info-card__title">Invitations</h4><p class="info-card__text">Invitations to Biennale Arte Firenze, a group exhibition in Luxembourg and artMUC, Munich.</p></article>
+  <article class="info-card"><div class="info-card__meta">2026 · Venice · Italy</div><h4 class="info-card__title">Venice Biennale</h4><p class="info-card__text">Exhibition at Spazio Berlendis.</p></article>
+</div>
+<h3>Awards, selections and publications</h3>
+<div class="card-grid" aria-label="Awards, selections and publications">
+  <article class="info-card"><div class="info-card__meta">2021 · Trapani · Italy</div><h4 class="info-card__title">S. Tusa Award</h4><p class="info-card__text">First prize at the S. Tusa Award.</p></article>
+  <article class="info-card"><div class="info-card__meta">2021 · Italy</div><h4 class="info-card__title">Artist of the Year</h4><p class="info-card__text">First prize, Artist of the Year.</p></article>
+  <article class="info-card"><div class="info-card__meta">2022 · Edinburgh · Scotland</div><h4 class="info-card__title">Tusa Award</h4><p class="info-card__text">Listed in the Tusa Award selection.</p></article>
+  <article class="info-card"><div class="info-card__meta">2020 · Selections</div><h4 class="info-card__title">Art Now</h4><p class="info-card__text">Selections for <em>Città di New York</em> and <em>Artist of the Year</em>.</p></article>
+  <article class="info-card"><div class="info-card__meta">2021 · De Agostini</div><h4 class="info-card__title">Atlante d’Arte</h4><p class="info-card__text">Work selected for <em>Atlante d’Arte</em>, De Agostini.</p></article>
+  <article class="info-card"><div class="info-card__meta">2021 · Mondadori</div><h4 class="info-card__title">Mondadori Annual</h4><p class="info-card__text">Included in <em>Annuario Mondadori Arte Contemporanea</em>.</p></article>
+  <article class="info-card"><div class="info-card__meta">2023–2025 · Mondadori</div><h4 class="info-card__title">Catalogo Arte Moderna</h4><p class="info-card__text">References in <em>Catalogo Arte Moderna</em> (CAM), Mondadori.</p></article>
+  <article class="info-card"><div class="info-card__meta">2023–2024 · Mondadori</div><h4 class="info-card__title">L’arte in cucina</h4><p class="info-card__text"><em>L’arte in cucina. Gli artisti incontrano gli chef</em>, Mondadori.</p></article>
+  <article class="info-card"><div class="info-card__meta">2021 · New York · United States</div><h4 class="info-card__title">Agora Gallery</h4><p class="info-card__text">Digital profile at Agora Gallery; not listed as an exhibition.</p></article>
+</div>`
   };
 
   const categories = {
@@ -422,18 +450,17 @@
   }
 
   function applyAbout(content) {
-    if (!document.querySelector('.about__bio') || !content) return;
+    if (!content) return;
     const bio = document.querySelector('.about__bio');
-    const bioEnglish = [
-      'Enrico Vucemillo, also known as Vuce, is a contemporary Italian artist. After early training in his family sculpture studio, he studied architecture and built a professional career between Italy and Germany while maintaining a close connection to drawing, painting and material experimentation.',
-      'Born in Padua in 1962, he developed his practice between Padua, Merano and Munich. He has collaborated with designer and architect R. Segers and Herbert Schultes’ studio; in Italy, he worked with architect Paolo Piva and contributed to teaching activities and drawing courses at IUAV University of Venice.',
-      'Vucemillo’s painting often begins with a personal experience, memory or perception. An initial image, sometimes drawn in charcoal, is dismantled, layered, fragmented and rebuilt through signs, colours and materials.',
-      'His research centres on the relationship between memory and reality, the transformation of images over time and what remains in consciousness. His work engages with the philosophical thought of Emanuele Severino and Martin Heidegger.',
-      'Vuce has exhibited and taken part in projects in Italy and abroad. In March 2023, he presented SIMUL at Galleria Spazio 6 in Verona, accompanied by a critical text by Gianluigi Guarneri.'
-    ];
-    const italianBio = content.site && Array.isArray(content.site.aboutBio) ? content.site.aboutBio : [];
-    const bioContent = language === 'en' ? bioEnglish : italianBio;
-    if (bioContent.length) bio.innerHTML = bioContent.map(paragraph => `<p>${escapeHtml(paragraph)}</p>`).join('');
+    if (bio) {
+      const bioEnglish = [
+        'Vuce, the artist name of Enrico Vucemillo, is an Italian contemporary artist working across painting, architecture and material experimentation.',
+        'His work explores memory, images and experience through fragmentation, colour and layered materials.'
+      ];
+      const italianBio = content.site && Array.isArray(content.site.aboutBio) ? content.site.aboutBio : [];
+      const bioContent = language === 'en' ? bioEnglish : italianBio;
+      if (bioContent.length) bio.innerHTML = bioContent.map(paragraph => `<p>${escapeHtml(paragraph)}</p>`).join('');
+    }
 
     (content.aboutSections || []).forEach(sectionData => {
       const section = document.getElementById(sectionData.id);

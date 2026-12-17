@@ -26,28 +26,22 @@
       !/^(?:non disponibile|not available)$/i.test(candidate.trim())
     )?.trim() || unavailable;
   };
-  const workDetails = details => {
-    if (!details || !window.SITE_I18N || window.SITE_I18N.language === 'it') return details || '';
-    return details
-      .replace(/\bOlio su\b/gi, 'Oil on')
-      .replace(/\bGrafite su\b/gi, 'Graphite on')
-      .replace(/\bAerografo su\b/gi, 'Airbrush on')
-      .replace(/\bPigmenti su\b/gi, 'Pigments on')
-      .replace(/\bTela\b/gi, 'canvas')
-      .replace(/\bCartone\b/gi, 'cardboard')
-      .replace(/\bCarta\b/gi, 'paper')
-      .replace(/\bLegno\b/gi, 'wood')
-      .replace(/\bMetallo\b/gi, 'metal')
-      .replace(/\bAltro substrato\b/gi, 'other substrate')
-      .replace(/\s—\s/g, ' — ')
-      .replace(/\s[xX]\s/g, ' × ');
+  const formattedDimensions = work => {
+    const dimensions = artworkInfoValue(work, 'dimensions');
+    const match = /^(?:Height|Altezza)\s*([\d.,]+)\s*cm\s*,?\s*(?:Width|larghezza)\s*([\d.,]+)\s*cm$/i.exec(dimensions);
+    if (!match) return dimensions;
+    return `${localized('Height', 'Altezza')} ${match[1]} cm × ${localized('width', 'larghezza')} ${match[2]} cm`;
   };
   function card(w, home){
     const description = home ? workDescription(w) : '';
     const detailUrl = `artwork.html?id=${encodeURIComponent(w.id)}`;
+    const year = artworkInfoValue(w, 'year');
+    const yearLabel = year === unavailable ? localized('Year not recorded', 'Anno non indicato') : year;
+    const techniques = artworkInfoValue(w, 'techniques');
+    const dimensions = formattedDimensions(w);
     return `<article class="work-card" id="${esc(w.id)}" data-category="${esc(w.category)}">
       <a class="work-image-wrapper" href="${detailUrl}" aria-label="${esc(localized('View artwork', 'Scopri l’opera'))}: ${esc(w.title)}"><img class="work-image" src="${esc(w.image||'')}" alt="${esc(w.title)}" loading="lazy"><div class="work-fallback"><span>${esc(w.title)}</span></div></a>
-      <div class="work-info"><p class="panel__eyebrow">${esc(window.SITE_I18N ? window.SITE_I18N.category(w.category, w.technique) : w.technique||w.category)}</p><h3 class="panel__title">${esc(w.title)}</h3><a class="work-detail-link" href="${detailUrl}">${esc(localized('View artwork', 'Scopri l’opera'))} <span aria-hidden="true">↗</span></a><p class="panel__sub">${esc(workDetails(w.details))}</p>${description ? `<p class="work-desc">${esc(description)}</p>` : ''}<div><a class="btn btn--ghost" href="${home?'#contatti':'index.html#contatti'}">${esc(localized('Inquire', 'Richiedi informazioni'))}</a></div></div>
+      <div class="work-info"><p class="panel__eyebrow">${esc([window.SITE_I18N ? window.SITE_I18N.category(w.category, w.technique) : w.technique||w.category, yearLabel].filter(Boolean).join(' · '))}</p><h3 class="panel__title">${esc(w.title)}</h3><a class="work-detail-link" href="${detailUrl}">${esc(localized('View artwork', 'Scopri l’opera'))} <span aria-hidden="true">↗</span></a><p class="panel__sub">${techniques !== unavailable ? `<span class="work-metadata__techniques">${esc(techniques)}</span>` : ''}${dimensions !== unavailable ? `<span class="work-metadata__dimensions">${esc(dimensions)}</span>` : ''}</p>${description ? `<p class="work-desc">${esc(description)}</p>` : ''}<div><a class="btn btn--ghost" href="${home?'#contatti':'index.html#contatti'}">${esc(localized('Inquire', 'Richiedi informazioni'))}</a></div></div>
     </article>`;
   }
 
@@ -183,8 +177,9 @@
     const technique=String(work.technique||category);
     const url=location.href;
     const artist=artworkInfoValue(work, 'artist');
-    const yearValue=artworkInfoValue(work, 'year');
+    const yearValue=artworkInfoValue(work,'year');
     const year=yearValue===unavailable?'':yearValue;
+    const yearLabel=year||localized('Year not recorded','Anno non indicato');
     const imageAlt=[title,technique,year].filter(Boolean).join(', ');
     const styles=Array.isArray(work.artworkInfo?.styles)
       ? work.artworkInfo.styles
@@ -197,9 +192,9 @@
       : [];
     const facts=[
       [localized('Artist', 'Artista'), artist],
-      [localized('Year', 'Anno'), year],
+      [localized('Year', 'Anno'), yearLabel],
       [localized('Techniques', 'Tecniche'), artworkInfoValue(work, 'techniques')],
-      [localized('Dimensions', 'Dimensioni'), artworkInfoValue(work, 'dimensions')],
+      [localized('Dimensions', 'Dimensioni'), formattedDimensions(work)],
       [localized('Framing', 'Cornice'), artworkInfoValue(work, 'framing')],
       [localized('Style', 'Stile'), styles.join(', ')]
     ].filter(([, value]) => value && value !== unavailable);
@@ -215,7 +210,7 @@
     </header>
     <article class="artwork-detail">
       <div class="artwork-detail__main">
-        <figure class="artwork-detail__image"><img src="${esc(image)}" alt="${esc(imageAlt)}"><figcaption class="artwork-detail__caption"><span>${esc([category,year].filter(Boolean).join(' · '))}</span><span>${esc(workDetails(work.details)||'')}</span></figcaption><button class="artwork-zoom" type="button" aria-label="${esc(localized('Enlarge artwork', 'Ingrandisci opera'))}">+</button></figure>
+        <figure class="artwork-detail__image"><img src="${esc(image)}" alt="${esc(imageAlt)}"><figcaption class="artwork-detail__caption"><span>${esc([category,yearLabel].filter(Boolean).join(' · '))}</span></figcaption><button class="artwork-zoom" type="button" aria-label="${esc(localized('Enlarge artwork', 'Ingrandisci opera'))}">+</button></figure>
       </div>
       <aside class="artwork-detail__side">
         <h2 class="artwork-detail__side-kicker">${esc(localized('Artwork details', 'Dettagli opera'))}</h2>
